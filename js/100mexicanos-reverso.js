@@ -8,6 +8,7 @@ let crossedOutIds = new Set();
 let wrongGuessesThisItem = new Set();
 let strikes = 0;
 let roundActive = false;
+let lastBoardCorrect = false;
 let dataFilePath = '';
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -53,6 +54,7 @@ function startNewRound() {
     wrongGuessesThisItem.clear();
     currentRoundIndex = 0;
     roundActive = true;
+    lastBoardCorrect = false;
 
     roundDeck = [...reversoBank];
     shuffleArray(roundDeck);
@@ -71,6 +73,7 @@ function loadRoundItem() {
     currentItem = roundDeck[currentRoundIndex];
     wrongGuessesThisItem.clear();
     roundActive = true;
+    lastBoardCorrect = false;
 
     const displayBox = document.querySelector('.question-display');
     if (displayBox) {
@@ -136,6 +139,7 @@ function handleQuestionGuess(guessedItem, button) {
     if (guessedItem.id === currentItem.id) {
         crossedOutIds.add(guessedItem.id);
         roundActive = false;
+        lastBoardCorrect = true;
 
         const displayBox = document.querySelector('.question-display');
         if (displayBox) {
@@ -161,17 +165,30 @@ function handleQuestionGuess(guessedItem, button) {
 }
 
 function nextQuestion() {
+    if (roundDeck.length === 0) return;
+
+    // If the user is already on (or past) the last board and clicks Next Question
+    if (currentRoundIndex >= roundDeck.length - 1) {
+        alert("You've seen all the game boards! Click OK to start a new round.");
+        startNewRound();
+        return;
+    }
+
     if (roundActive && currentItem) {
         setFeedback('Moving to the next set of clues...');
     }
 
+    resetStrikes();
     currentRoundIndex++;
     loadRoundItem();
 }
 
 function finishRound() {
+    const shouldCelebrate = lastBoardCorrect;
+
     roundActive = false;
     currentItem = null;
+    lastBoardCorrect = false;
 
     const displayBox = document.querySelector('.question-display');
     if (displayBox) {
@@ -183,7 +200,10 @@ function finishRound() {
         'Round complete! You have seen every past subjunctive prompt in this round.';
     setFeedback('Click "New Round" to shuffle and play again without repeats.');
     refreshBankButtonStates();
-    launchConfetti();
+
+    if (shouldCelebrate) {
+        launchConfetti();
+    }
 }
 
 function resetStrikes() {

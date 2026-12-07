@@ -77,17 +77,28 @@
     vertical-align: top;
 }
 
-.pronoun-chart thead tr {
-    background-color: #f0f4ff;
+/* Standard table header styling with left-aligned text */
+#pronounChart thead tr {
+    background-color: var(--uwm-black-light);
+    border-bottom: 2px solid var(--uwm-gold);
 }
 
-.pronoun-chart thead th {
-    font-weight: 600;
-    text-align: center;
+#pronounChart thead th {
+    color: var(--white-primary);
+    font-weight: 700;
+    text-align: left;
     font-size: 0.9rem;
 }
 
-.pronoun-chart .col-person {
+#pronounChart th.col-person {
+    background-color: var(--uwm-black-light);
+    color: var(--white-primary);
+    text-align: left;
+    vertical-align: top;
+    width: 16%;
+}
+
+.pronoun-chart td.col-person {
     width: 16%;
     font-size: 0.8rem;
     font-weight: 600;
@@ -97,10 +108,6 @@
     text-align: center;
     vertical-align: middle;
     background-color: #f8f8f8;
-}
-
-.pronoun-chart th.col-person {
-    background-color: #f0f4ff;
 }
 
 .pronoun-chart td:nth-child(2),
@@ -211,7 +218,8 @@
         padding-top: 0;
     }
 
-    .pronoun-chart .col-person {
+    #pronounChart th.col-person,
+    .pronoun-chart td.col-person {
         width: 20%;
         font-size: 0.7rem;
     }

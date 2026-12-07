@@ -127,7 +127,7 @@
     display: flex;
     justify-content: center;
     gap: 2rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
     padding: 1rem;
 }
 
@@ -239,11 +239,11 @@
 }
 
 .bank-question-btn:hover:not(:disabled) {
-    background-color: var(--uwm-gold);
+    background-color: var(--uwm-blue-accessible);
     border-color: var(--uwm-blue-accessible);
-    color: var(--uwm-black);
+    color: var(--uwm-bg-white);
     transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .bank-question-btn:disabled {

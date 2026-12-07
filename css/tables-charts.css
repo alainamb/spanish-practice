@@ -27,10 +27,20 @@ thead th {
 
 /* Shared Row States */
 tbody tr:nth-child(even) {
-    background-color: #fafafa;
+    background-color: var(--uwm-bg-white);
 }
 
-tbody tr:hover {
+/* Default row hover (for tables without .col-hover-table) */
+table:not(.col-hover-table) tbody tr:hover {
+    background-color: #f5f7f9;
+}
+
+/* Column hover on 1st through 5th column */
+.col-hover-table:has(td:nth-child(1):hover) td:nth-child(1),
+.col-hover-table:has(td:nth-child(2):hover) td:nth-child(2),
+.col-hover-table:has(td:nth-child(3):hover) td:nth-child(3),
+.col-hover-table:has(td:nth-child(4):hover) td:nth-child(4),
+.col-hover-table:has(td:nth-child(5):hover) td:nth-child(5) {
     background-color: #f5f7f9;
 }
 
