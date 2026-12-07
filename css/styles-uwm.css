@@ -456,60 +456,6 @@ h4 {
     text-align: center;
 }
 
-/* Tables */
-table {
-    border-collapse: collapse;
-    width: 100%;
-    margin: 0 0 1rem 0;
-    font-size: 0.95rem;
-    background-color: var(--uwm-bg-white);
-}
-
-th, td {
-    border: 1px solid var(--uwm-border);
-    padding: 12px;
-    text-align: left;
-    vertical-align: top;
-}
-
-thead tr {
-    background-color: #f0f4ff;
-}
-
-th {
-    font-weight: 600;
-}
-
-tbody tr:nth-child(even) {
-    background-color: #fafafa;
-}
-
-tbody tr:hover {
-    background-color: #f5f7f9;
-}
-
-/* Column widths for 4-column pronoun/reference tables */
-.col-person   { width: 28%; }
-.col-pronoun  { width: 14%; }
-.col-meaning  { width: 30%; }
-.col-example  { width: 28%; }
-
-/* Equal-width columns, for tables like the definite article reference table */
-.equal-width-table {
-    table-layout: fixed;
-}
-
-.equal-width-table th,
-.equal-width-table td {
-    width: 25%;
-}
-
-/* Column width control for 4-column pronoun tables */
-.reference-table .col-person   { width: 28%; }
-.reference-table .col-pronoun  { width: 14%; }
-.reference-table .col-meaning  { width: 30%; }
-.reference-table .col-example  { width: 28%; }
-
 /* Conversation starters */
 .conversation-display {
     text-align: center;

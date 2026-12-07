@@ -1,0 +1,145 @@
+/* Base Tables */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0 0 1rem 0;
+    font-size: 0.95rem;
+    background-color: var(--uwm-bg-white);
+}
+
+th, td {
+    border: 1px solid var(--uwm-border);
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Shared Table Header Style (from .three-column-table) */
+thead tr {
+    background-color: var(--uwm-black-light);
+    border-bottom: 2px solid var(--uwm-gold);
+}
+
+thead th {
+    color: var(--white-primary);
+    font-weight: 700;
+}
+
+/* Shared Row States */
+tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+tbody tr:hover {
+    background-color: #f5f7f9;
+}
+
+/* Equal-Width Columns */
+.equal-width-table {
+    table-layout: fixed;
+}
+
+.equal-width-table th,
+.equal-width-table td {
+    width: 25%;
+}
+
+/* 3-Column Verb Table*/
+.three-column-table {
+    margin-bottom: 1.5rem;
+    font-size: 0.92rem;
+    border: 1px solid var(--uwm-border);
+}
+
+.three-column-table thead,
+.three-column-table tbody {
+    display: block;
+    width: 100%;
+}
+
+.three-column-table tr {
+    display: grid;
+    grid-template-columns: 18% 18% 64%;
+    align-items: stretch;
+    width: 100%;
+}
+
+.three-column-table tbody tr {
+    border-top: 1px solid var(--uwm-border);
+}
+
+.three-column-table th,
+.three-column-table td {
+    border: none;
+    border-right: 1px solid var(--uwm-border);
+    padding: 0.65rem 0.75rem;
+    line-height: 1.45;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+.three-column-table th:last-child,
+.three-column-table td:last-child {
+    border-right: none;
+}
+
+@media (max-width: 480px) {
+    .three-column-table {
+        font-size: 0.85rem;
+    }
+
+    .three-column-table th,
+    .three-column-table td {
+        padding: 0.5rem;
+    }
+}
+
+/* 4-Column Pronoun Table Widths */
+.col-person,
+.reference-table .col-person     { width: 28%; }
+
+.col-pronoun,
+.reference-table .col-pronoun     { width: 14%; }
+
+.col-meaning,
+.reference-table .col-meaning   { width: 30%; }
+
+.col-example,
+.reference-table .col-example    { width: 28%; }
+
+/* 4-Column Subjunctive Comparison Table */
+.subjunctive-comparison-table {
+    table-layout: fixed;
+    margin-bottom: 1.5rem;
+}
+
+.subjunctive-comparison-table th,
+.subjunctive-comparison-table td {
+    padding: 0.65rem 0.75rem;
+    line-height: 1.45;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 480px) {
+    .subjunctive-comparison-table {
+        font-size: 0.85rem;
+    }
+
+    .subjunctive-comparison-table th,
+    .subjunctive-comparison-table td {
+        padding: 0.5rem;
+    }
+}
+
+/* 4-Column Subjunctive Comparison Table Widths */
+.col-infinitive,
+.reference-table .col-infinitive     { width: 18%; }
+
+.col-pret-ellxs-ustedes,
+.reference-table .col-pret-ellxs-ustedes     { width: 18%; }
+
+.col-ra-ras,
+.reference-table .col-ra-ras   { width: 32%; }
+
+.col-se-ses,
+.reference-table .col-se-ses    { width: 32%; }

@@ -1,0 +1,401 @@
+{
+    "present": {
+        "modes": [
+            { "id": "influence_emotion_doubt", "label": "Influence, Emotions, Doubt" },
+            { "id": "existence", "label": "Existence? / Inexistence" },
+            { "id": "qualifying", "label": "Qualifying Actions" },
+            { "id": "all", "label": "All together" }
+        ],
+        "items": [
+            {
+                "topic": "influence_emotion_doubt",
+                "prompt": "Quiero que __________ (tú, estudiar) más antes del examen.",
+                "english": "I want you to study more before the exam.",
+                "trigger_type": "Will and influence / direct",
+                "conjugation": "Regular subjunctive",
+                "verb_form": "estudies",
+                "completed": "Quiero que estudies más antes del examen.",
+                "explanation": "'Quiero que' expresses will/influence and the subject switches from 'yo' to 'tú'. For an -ar verb like 'estudiar', start from 'estudio', drop '-o', and add '-es' → 'estudies'."
+            },
+            {
+                "topic": "influence_emotion_doubt",
+                "prompt": "Es importante que __________ (nosotrxs, llegar) a tiempo.",
+                "english": "It's important that we arrive on time.",
+                "trigger_type": "Will and influence / impersonal",
+                "conjugation": "-gar spelling change",
+                "verb_form": "lleguemos",
+                "completed": "Es importante que lleguemos a tiempo.",
+                "explanation": "'Es importante que' triggers the subjunctive. 'Llegar' ends in '-gar', so 'g' changes to 'gu' before '-emos' to keep the hard /g/ sound → 'lleguemos'."
+            },
+            {
+                "topic": "influence_emotion_doubt",
+                "prompt": "Te recomiendo que __________ (hacer) una lista de prioridades.",
+                "english": "I recommend that you make a list of priorities.",
+                "trigger_type": "Will and influence / indirect",
+                "conjugation": "Irregular yo",
+                "verb_form": "hagas",
+                "completed": "Te recomiendo que hagas una lista de prioridades.",
+                "explanation": "'Recomiendo que' with a subject change ('yo' to 'tú') takes the subjunctive. 'Hacer' has an irregular present yo form ('hago'), so its subjunctive stem is 'hag-' → 'hagas'."
+            },
+            {
+                "topic": "influence_emotion_doubt",
+                "prompt": "Me alegro de que elle __________ (sentirse) mejor hoy.",
+                "english": "I'm glad that they are feeling better today.",
+                "trigger_type": "Emotion",
+                "conjugation": "Stem change e:ie / i",
+                "verb_form": "se sienta",
+                "completed": "Me alegro de que elle se sienta mejor hoy.",
+                "explanation": "'Me alegro de que' expresses emotion and triggers the subjunctive. 'Sentirse' is a stem-changing verb ('siento') that takes 'se sienta' for singular 'elle'."
+            },
+            {
+                "topic": "influence_emotion_doubt",
+                "prompt": "Es una lástima que ellos no __________ (poder) venir a la reunión.",
+                "english": "It's a shame that they can't come to the meeting.",
+                "trigger_type": "Emotion",
+                "conjugation": "Stem change o:ue",
+                "verb_form": "puedan",
+                "completed": "Es una lástima que ellos no puedan venir a la reunión.",
+                "explanation": "'Es una lástima que' expresses emotion and triggers the subjunctive. From 'puedo', drop '-o' and add '-an' → 'puedan'."
+            },
+            {
+                "topic": "influence_emotion_doubt",
+                "prompt": "Dudo que la tienda __________ (abrir) tan temprano los domingos.",
+                "english": "I doubt that the store opens so early on Sundays.",
+                "trigger_type": "Denial / doubt",
+                "conjugation": "Regular subjunctive",
+                "verb_form": "abra",
+                "completed": "Dudo que la tienda abra tan temprano los domingos.",
+                "explanation": "'Dudo que' expresses doubt and triggers the subjunctive. For 'la tienda' (third person singular), an -ir verb like 'abrir' takes '-a' → 'abra'."
+            },
+            {
+                "topic": "influence_emotion_doubt",
+                "prompt": "Yo creo que el tren __________ (salir) de este andén.",
+                "english": "I think the train leaves from this platform.",
+                "trigger_type": "Belief / certainty",
+                "conjugation": "Present indicative",
+                "verb_form": "sale",
+                "completed": "Yo creo que el tren sale de este andén.",
+                "explanation": "The affirmative 'Creo que' expresses what the speaker believes/knows to be true rather than doubt, so it uses the indicative ('sale'), not the subjunctive."
+            },
+            {
+                "topic": "influence_emotion_doubt",
+                "prompt": "No es probable que __________ (nosotrxs, ir) al concierto esta noche.",
+                "english": "It isn't likely that we'll go to the concert tonight.",
+                "trigger_type": "Denial / doubt",
+                "conjugation": "Irregular subjunctive",
+                "verb_form": "vayamos",
+                "completed": "No es probable que vayamos al concierto esta noche.",
+                "explanation": "'No es probable que' expresses low probability and doubt and triggers the subjunctive. 'Ir' is completely irregular in the subjunctive; the 'nosotrxs' form is 'vayamos'."
+            },
+            {
+                "topic": "influence_emotion_doubt",
+                "prompt": "Ojalá __________ (tú, tener) un buen viaje de regreso.",
+                "english": "I hope you have a good trip back.",
+                "trigger_type": "Emotion",
+                "conjugation": "Irregular yo",
+                "verb_form": "tengas",
+                "completed": "Ojalá que tú tengas un buen viaje de regreso.",
+                "explanation": "'Ojalá (que)' expresses hope/desire and triggers the subjunctive. Based on 'tengo', the 'tú' subjunctive form is 'tengas'."
+            },
+            {
+                "topic": "influence_emotion_doubt",
+                "prompt": "Me sorprende que usted __________ (saber) hablar tres idiomas.",
+                "english": "It surprises me that you know how to speak three languages.",
+                "trigger_type": "Emotion",
+                "conjugation": "Irregular yo",
+                "verb_form": "sepa",
+                "completed": "Me sorprende que usted sepa hablar tres idiomas.",
+                "explanation": "'Me sorprende que' expresses emotion and triggers the subjunctive. 'Saber' is irregular in the present subjunctive ('sepa', 'sepas', 'sepa'...)."
+            },
+            {
+                "topic": "existence",
+                "prompt": "Busco un trabajo que __________ (ser) flexible y justo.",
+                "english": "I'm looking for a job that is flexible and fair.",
+                "trigger_type": "Existence?",
+                "conjugation": "Irregular subjunctive",
+                "verb_form": "sea",
+                "completed": "Busco un trabajo que sea flexible y justo.",
+                "explanation": "'Un trabajo' is indefinite (looking for any job with those qualities, not a specific known one), so the subjunctive is used. 'Ser' has the subjunctive form 'sea'."
+            },
+            {
+                "topic": "existence",
+                "prompt": "Busco el informe que __________ (estar) en la carpeta roja.",
+                "english": "I'm looking for the report that is in the red folder.",
+                "trigger_type": "Existence.",
+                "conjugation": "Present indicative",
+                "verb_form": "está",
+                "completed": "Busco el informe que está en la carpeta roja.",
+                "explanation": "'El informe' refers to a specific report assumed to exist/be known, so the indicative ('está') is used rather than the subjunctive."
+            },
+            {
+                "topic": "existence",
+                "prompt": "No hay nadie aquí que __________ (entender) el error.",
+                "english": "There's nobody here who understands the error.",
+                "trigger_type": "Inexistence",
+                "conjugation": "Stem change e:ie",
+                "verb_form": "entienda",
+                "completed": "No hay nadie aquí que entienda el error.",
+                "explanation": "With 'no hay nadie' (stating inexistence), the subjunctive is used in the relative clause. 'Entender' stem-changes e:ie from 'entiendo' → 'entienda'."
+            },
+            {
+                "topic": "existence",
+                "prompt": "No conozco a ningún estudiante que __________ (querer) cambiar de horario.",
+                "english": "I don't know any student who wants to change their schedule.",
+                "trigger_type": "Inexistence",
+                "conjugation": "Stem change e:ie",
+                "verb_form": "quiera",
+                "completed": "No conozco a ningún estudiante que quiera cambiar de horario.",
+                "explanation": "Negating existence ('No conozco a ningún...') triggers the subjunctive. 'Querer' stem-changes e:ie ('quiero') → 'quiera'."
+            },
+            {
+                "topic": "existence",
+                "prompt": "Necesitamos un espacio donde lxs actores __________ (poder) ensayar.",
+                "english": "We need a space where the actors can rehearse.",
+                "trigger_type": "Existence?",
+                "conjugation": "Stem change o:ue",
+                "verb_form": "puedan",
+                "completed": "Necesitamos un espacio donde lxs actores puedan ensayar.",
+                "explanation": "'Un espacio' is indefinite/hypothetical, so the subjunctive is used. For plural 'lxs actores', 'poder' takes 'puedan'."
+            },
+            {
+                "topic": "existence",
+                "prompt": "No tengo ningún libro que __________ (tratar) sobre ese tema.",
+                "english": "I don't have any book that deals with that topic.",
+                "trigger_type": "Inexistence",
+                "conjugation": "Regular subjunctive",
+                "verb_form": "trate",
+                "completed": "No tengo ningún libro que trate sobre ese tema.",
+                "explanation": "'No tengo ningún libro' states inexistence, triggering the subjunctive. For an -ar verb like 'tratar', singular 'que' takes 'trate'."
+            },
+            {
+                "topic": "existence",
+                "prompt": "¿Hay alguien que __________ (conocer) un buen taller mecánico?",
+                "english": "Is there anyone who knows a good auto shop?",
+                "trigger_type": "Existence?",
+                "conjugation": "Irregular yo",
+                "verb_form": "conozca",
+                "completed": "¿Hay alguien que conozca un buen taller mecánico?",
+                "explanation": "Asking whether someone exists who fits that description points to uncertainty/indefiniteness, so the subjunctive is used. 'Conocer' has yo form 'conozco' → 'conozca'."
+            },
+            {
+                "topic": "existence",
+                "prompt": "Aquí está la persona que __________ (hablar) portugués.",
+                "english": "Here is the person who speaks Portuguese.",
+                "trigger_type": "Existence.",
+                "conjugation": "Present indicative",
+                "verb_form": "habla",
+                "completed": "Aquí está la persona que habla portugués.",
+                "explanation": "The person is identified and present ('Aquí está la persona'), so the indicative ('habla') is used."
+            },
+            {
+                "topic": "qualifying",
+                "prompt": "Te mando el enlace para que __________ (tú, ver) las fotos.",
+                "english": "I'm sending you the link so that you can see the photos.",
+                "trigger_type": "Qualifying purpose",
+                "conjugation": "Irregular yo",
+                "verb_form": "veas",
+                "completed": "Te mando el enlace para que veas las fotos.",
+                "explanation": "'Para que' expresses purpose and triggers the subjunctive. 'Ver' has yo form 'veo', so the 'tú' subjunctive form is 'veas'."
+            },
+            {
+                "topic": "qualifying",
+                "prompt": "No salimos a menos que __________ (dejar) de llover.",
+                "english": "We're not going out unless it stops raining.",
+                "trigger_type": "Qualifying condition",
+                "conjugation": "Regular subjunctive",
+                "verb_form": "deje",
+                "completed": "No salimos a menos que deje de llover.",
+                "explanation": "'A menos que' (unless) always triggers the subjunctive. For 'dejar' (referring to the rain/weather), the singular form is 'deje'."
+            },
+            {
+                "topic": "qualifying",
+                "prompt": "Te aviso en cuanto __________ (yo, llegar) a casa.",
+                "english": "I'll let you know as soon as I get home.",
+                "trigger_type": "Unfulfilled future",
+                "conjugation": "-gar spelling change",
+                "verb_form": "llegue",
+                "completed": "Te aviso en cuanto llegue a casa.",
+                "explanation": "'Te aviso' points to a future action that hasn't happened yet, so 'en cuanto' takes the subjunctive. 'Llegar' spells 'g' as 'gu' before '-e' → 'llegue'."
+            },
+            {
+                "topic": "qualifying",
+                "prompt": "Siempre __________ (desayunar) café cuando __________ (leer) las noticias.",
+                "english": "I always have coffee for breakfast when I read the news.",
+                "trigger_type": "Habitual action",
+                "conjugation": "Present indicative",
+                "verb_form": "desayuno / leo",
+                "completed": "Siempre desayuno café cuando leo las noticias.",
+                "explanation": "Because 'siempre' describes an established, repeated habit rather than a future unfulfilled event, both verbs use the present indicative ('desayuno' and 'leo')."
+            },
+            {
+                "topic": "qualifying",
+                "prompt": "Cerramos la puerta antes de que __________ (entrar) el aire frío.",
+                "english": "We close the door before the cold air comes in.",
+                "trigger_type": "Qualifying condition",
+                "conjugation": "Regular subjunctive",
+                "verb_form": "entre",
+                "completed": "Cerramos la puerta antes de que entre el aire frío.",
+                "explanation": "'Antes de que' triggers the subjunctive. For 'el aire frío', 'entrar' takes the present subjunctive ending '-e' → 'entre'."
+            },
+            {
+                "topic": "qualifying",
+                "prompt": "Esperamos aquí hasta que __________ (nosotrxs, terminar) de empacar.",
+                "english": "We'll wait here until we finish packing.",
+                "trigger_type": "Unfulfilled future",
+                "conjugation": "Regular subjunctive",
+                "verb_form": "terminemos",
+                "completed": "Esperamos aquí hasta que nosotrxs terminemos de empacar.",
+                "explanation": "Because we haven't finished packing yet, 'hasta que' takes the subjunctive. For 'nosotrxs' with 'terminar', the form is 'terminemos'."
+            },
+            {
+                "topic": "qualifying",
+                "prompt": "Puedes quedarte sin que nadie te __________ (molestar).",
+                "english": "You can stay without anyone bothering you.",
+                "trigger_type": "Qualifying condition",
+                "conjugation": "Regular subjunctive",
+                "verb_form": "moleste",
+                "completed": "Puedes quedarte sin que nadie te moleste.",
+                "explanation": "'Sin que' triggers the subjunctive. With singular 'nadie', 'molestar' takes the subjunctive form 'moleste'."
+            },
+            {
+                "topic": "qualifying",
+                "prompt": "Vamos a empezar cuando __________ (tú, estar) listx.",
+                "english": "We're going to start when you're ready.",
+                "trigger_type": "Unfulfilled future",
+                "conjugation": "Irregular subjunctive",
+                "verb_form": "estés",
+                "completed": "Vamos a empezar cuando tú estés listx.",
+                "explanation": "Starting hasn't happened yet ('Vamos a empezar'), so 'cuando' triggers the subjunctive. The 'tú' subjunctive form of 'estar' is 'estés'."
+            }
+        ]
+    },
+    "past": {
+    "modes": [
+        { "id": "shifted_rules", "label": "Shifted Present Rules" },
+        { "id": "new_usages", "label": "New Past Usages" },
+        { "id": "all", "label": "All together" }
+    ],
+    "items": [
+        {
+            "topic": "shifted_rules",
+            "prompt": "Me molestaba que __________ (tú, ir) sin avisarme.",
+            "english": "It bothered me that you went without letting me know.",
+            "trigger_type": "Emotion",
+            "conjugation": "Irregular preterite stem (-ra)",
+            "verb_form": "fueras",
+            "completed": "Me molestaba que fueras sin avisarme.",
+            "explanation": "'Me molestaba' sets the emotion in the past and triggers the past subjunctive. From preterite 'fueron', drop '-ron' and add '-ras' for 'tú' → 'fueras' (or 'fueses' with -se)."
+        },
+        {
+            "topic": "shifted_rules",
+            "prompt": "La profesora pidió que __________ (nosotrxs, entregar) el borrador el viernes.",
+            "english": "The teacher asked that we turn in the draft on Friday.",
+            "trigger_type": "Will and influence / direct",
+            "conjugation": "Past subjunctive (-ra)",
+            "verb_form": "entregáramos",
+            "completed": "La profesora pidió que entregáramos el borrador el viernes.",
+            "explanation": "'Pidió que' expresses influence in the past with a subject switch. From preterite 'entregaron', drop '-ron' and add '-áramos' (with accent) for 'nosotrxs' → 'entregáramos'."
+        },
+        {
+            "topic": "shifted_rules",
+            "prompt": "No había nadie en la sala que __________ (entender) lo que pasó.",
+            "english": "There was nobody in the room who understood what happened.",
+            "trigger_type": "Inexistence",
+            "conjugation": "Preterite stem change (-ra)",
+            "verb_form": "entendiera",
+            "completed": "No había nadie en la sala que entendiera lo que pasó.",
+            "explanation": "'No había nadie' states inexistence in the past, triggering the past subjunctive. From preterite 'entendieron', drop '-ron' and add '-a' → 'entendiera'."
+        },
+        {
+            "topic": "shifted_rules",
+            "prompt": "Salimos temprano para que __________ (ellos, poder) tomar el primer tren.",
+            "english": "We left early so that they could catch the first train.",
+            "trigger_type": "Qualifying purpose",
+            "conjugation": "Irregular preterite stem (-ra)",
+            "verb_form": "pudieran",
+            "completed": "Salimos temprano para que pudieran tomar el primer tren.",
+            "explanation": "'Para que' expresses purpose in a past-tense context. From preterite 'pudieron', drop '-ron' and add '-an' for 'ellos' → 'pudieran'."
+        },
+        {
+            "topic": "shifted_rules",
+            "prompt": "Dudábamos que __________ (llegar) a tiempo con tanto tráfico.",
+            "english": "We doubted that they would arrive on time with so much traffic.",
+            "trigger_type": "Denial / doubt",
+            "conjugation": "Past subjunctive (-ra)",
+            "verb_form": "llegaran",
+            "completed": "Dudábamos que llegaran a tiempo con tanto tráfico.",
+            "explanation": "'Dudábamos que' expresses past doubt and triggers the past subjunctive. From preterite 'llegaron', drop '-ron' and add '-an' → 'llegaran'."
+        },
+        {
+            "topic": "shifted_rules",
+            "prompt": "Buscábamos un lugar donde __________ (poder) descansar un rato.",
+            "english": "We were looking for a place where we could rest for a while.",
+            "trigger_type": "Existence?",
+            "conjugation": "Irregular preterite stem (-ra)",
+            "verb_form": "pudiéramos",
+            "completed": "Buscábamos un lugar donde pudiéramos descansar un rato.",
+            "explanation": "Looking for an indefinite place in the past triggers the past subjunctive. From preterite 'pudieron', drop '-ron' and add '-iéramos' → 'pudiéramos'."
+        },
+        {
+            "topic": "new_usages",
+            "prompt": "Caminan por los pasillos como si __________ (ser) las únicas personas usándolos.",
+            "english": "They walk down the hallways as if they were the only people using them.",
+            "trigger_type": "como si (as if)",
+            "conjugation": "Irregular preterite stem (-ra)",
+            "verb_form": "fueran",
+            "completed": "Caminan por los pasillos como si fueran las únicas personas usándolos.",
+            "explanation": "'Como si' always takes the past subjunctive even when the main verb ('caminan') is in the present. From preterite 'fueron', drop '-ron' and add '-an' → 'fueran'."
+        },
+        {
+            "topic": "new_usages",
+            "prompt": "Si __________ (yo, tener) más tiempo libre, aprendería a tocar guitarra.",
+            "english": "If I had more free time, I would learn to play the guitar.",
+            "trigger_type": "Hypothetical",
+            "conjugation": "Irregular preterite stem (-ra)",
+            "verb_form": "tuviera",
+            "completed": "Si tuviera más tiempo libre, aprendería a tocar guitarra.",
+            "explanation": "A hypothetical 'si' clause paired with the conditional ('aprendería') uses the past subjunctive. From preterite 'tuvieron', drop '-ron' and add '-a' → 'tuviera'."
+        },
+        {
+            "topic": "new_usages",
+            "prompt": "__________ (querer, yo) pedir una mesa cerca de la ventana, por favor.",
+            "english": "I would like to ask for a table near the window, please.",
+            "trigger_type": "Politeness",
+            "conjugation": "Irregular preterite stem (-ra)",
+            "verb_form": "Quisiera",
+            "completed": "Quisiera pedir una mesa cerca de la ventana, por favor.",
+            "explanation": "'Quisiera' uses the past subjunctive of 'querer' (from preterite 'quisieron') to soften a request politely."
+        },
+        {
+            "topic": "new_usages",
+            "prompt": "Actuaba como si no __________ (saber) nada sobre el cambio de planes.",
+            "english": "She acted as if she didn't know anything about the change of plans.",
+            "trigger_type": "como si (as if)",
+            "conjugation": "Irregular preterite stem (-ra)",
+            "verb_form": "supiera",
+            "completed": "Actuaba como si no supiera nada sobre el cambio de planes.",
+            "explanation": "'Como si' triggers the past subjunctive. From preterite 'supieron', drop '-ron' and add '-a' → 'supiera'."
+        },
+        {
+            "topic": "new_usages",
+            "prompt": "Si __________ (nosotrxs, vivir) más cerca, nos visitaríamos más seguido.",
+            "english": "If we lived closer, we would visit each other more often.",
+            "trigger_type": "Hypothetical",
+            "conjugation": "Past subjunctive (-ra)",
+            "verb_form": "viviéramos",
+            "completed": "Si viviéramos más cerca, nos visitaríamos más seguido.",
+            "explanation": "Hypothetical 'si' + conditional ('visitaríamos') uses the past subjunctive. From preterite 'vivieron', drop '-ron' and add '-áramos' → 'viviéramos'."
+        },
+        {
+            "topic": "new_usages",
+            "prompt": "__________ (querer, yo) confirmar si la cita sigue en pie mañana.",
+            "english": "I would like to confirm whether the appointment is still on tomorrow.",
+            "trigger_type": "Politeness",
+            "conjugation": "Irregular preterite stem (-ra)",
+            "verb_form": "Quisiera",
+            "completed": "Quisiera confirmar si la cita sigue en pie mañana.",
+            "explanation": "Using 'quisiera' makes a question or request sound polite and courteous in Spanish."
+        }
+    ]
+    }
+}
