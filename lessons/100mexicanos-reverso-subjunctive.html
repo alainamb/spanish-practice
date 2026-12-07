@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverso 100 Mexicanos VIP: Past Subjunctive Practice</title>
+    <link href="../css/styles-uwm.css" rel="stylesheet">
+    <link href="../css/100mexicanos.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-title-section">
+                <h1 class="nav-title">Spanish Practice</h1>
+                <p class="nav-tagline">Improve your Spanish with practice activities</p>
+            </div>
+            <div class="nav-items">
+                <a href="../index.html" class="nav-item">Home</a>
+                <a href="../lessons.html" class="nav-item">Lessons</a>
+                <a href="../elements-of-culture.html" class="nav-item">Elements of Culture</a>
+                <a href="../resources.html" class="nav-item">Helpful Resources</a>
+                <a href="../about.html" class="nav-item">About</a>
+                <a href="../contact.html" class="nav-item">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main>
+            <div id="home" class="page active">
+                <div class="activity-container">
+                    <h2>Reverso 100 Mexicanos VIP: Past Subjunctive Practice</h2>
+
+                    <h3>Introduction</h3>
+                    <div class="introduction-section">
+                        <p>Maybe you've played 100 Mexicanos VIP the traditional way. In this activity, we're going reverso... where you see the top 5 answers, and you have to pick from a bank of survey questions, which one applies to the answers.</p>
+                        <p>Here you'll practice hypothetical situations using the <strong>past subjunctive</strong> in <em>si</em>-clauses paired with the <strong>conditional</strong> (<code>si + -ra, ... -ría</code>). Pay close attention to irregular past subjunctive stems (like <em>fuera</em> for both <em>ser</em> and <em>ir</em>, <em>tuviera</em>, <em>pudiera</em>, <em>hiciera</em>, <em>supiera</em>, and <em>estuviera</em>) as well as how the verb agrees with different subjects (<em>yo</em>, <em>tú</em>, singular nouns like <em>el día</em> or <em>mi perro</em>, and plural subjects like <em>ellos</em>, <em>nosotros</em>, or <em>los animales</em>).</p>
+                    </div>
+
+                    <h3>How to Play</h3>
+                    <div class="instructions-section">
+                        <ul>
+                            <li>Click <strong>Start Game</strong> to shuffle a new round of clue sets (no problem repeats within the same round).</li>
+                            <li>Read the top 5 conditional (<code>-ría</code>) answers displayed on the board.</li>
+                            <li>Choose the matching past subjunctive <code>si</code>-question from the question bank.</li>
+                            <li>When you guess right, that question gets <strong>crossed out</strong> in the bank, and you can click <strong>Next Question</strong> to see the next 5 answers.</li>
+                            <li>Use the remaining past subjunctive questions in the bank as you progress through the round, or click <strong>New Round</strong> anytime to reshuffle.</li>
+                        </ul>
+                    </div>
+
+                    <h3>Game Board</h3>
+                    <div class="game-container">
+                        <div class="round-header">
+                            <span class="round-progress" id="roundProgress">Question Bank: Loading...</span>
+                            <span class="round-feedback" id="roundFeedback">Click "Start Game" to begin.</span>
+                        </div>
+
+                        <div class="question-display reverso-question-display">
+                            <p class="question-text" id="questionText">Click "Start Game" to begin!</p>
+                        </div>
+
+                        <div class="answer-board">
+                            <div class="answer-slot" id="slot1">
+                                <span class="slot-number">1</span>
+                                <span class="slot-answer">Clue Answer 1</span>
+                            </div>
+                            <div class="answer-slot" id="slot2">
+                                <span class="slot-number">2</span>
+                                <span class="slot-answer">Clue Answer 2</span>
+                            </div>
+                            <div class="answer-slot" id="slot3">
+                                <span class="slot-number">3</span>
+                                <span class="slot-answer">Clue Answer 3</span>
+                            </div>
+                            <div class="answer-slot" id="slot4">
+                                <span class="slot-number">4</span>
+                                <span class="slot-answer">Clue Answer 4</span>
+                            </div>
+                            <div class="answer-slot" id="slot5">
+                                <span class="slot-number">5</span>
+                                <span class="slot-answer">Clue Answer 5</span>
+                            </div>
+                        </div>
+
+                        <div id="grammarNote" class="grammar-note hidden"></div>
+
+                        <div class="strikes-container">
+                            <div class="strike" id="strike1">✗</div>
+                            <div class="strike" id="strike2">✗</div>
+                            <div class="strike" id="strike3">✗</div>
+                        </div>
+
+                        <div class="question-bank-section">
+                            <div class="question-bank-title">Past Subjunctive Question Bank</div>
+                            <div class="question-bank-grid" id="questionBank">
+                                <!-- Question bank buttons generated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <div class="game-controls">
+                            <button class="btn btn-primary" id="startBtn" onclick="startGame()">Start Game</button>
+                            <button class="btn btn-primary hidden" id="nextBtn" onclick="nextQuestion()">Next Question</button>
+                            <button class="btn btn-secondary hidden" id="restartBtn" onclick="startNewRound()">New Round</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Developed for the Spanish courses taught at UW-Milwaukee's School of Continuing Education by Alaina Brandt</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="../js/100mexicanos-reverso.js" data-json-file="../data/100mexicanos-reverso-subjunctive.json"></script>
+</body>
+</html>

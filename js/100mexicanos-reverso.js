@@ -1,0 +1,271 @@
+// Reverso 100 Mexicanos VIP - Past Subjunctive Game Engine
+
+let reversoBank = [];
+let roundDeck = [];
+let currentRoundIndex = 0;
+let currentItem = null;
+let crossedOutIds = new Set();
+let wrongGuessesThisItem = new Set();
+let strikes = 0;
+let roundActive = false;
+let dataFilePath = '';
+
+document.addEventListener('DOMContentLoaded', function () {
+    const scriptTag = document.querySelector('script[data-json-file]');
+    if (scriptTag) {
+        dataFilePath = scriptTag.getAttribute('data-json-file');
+    }
+
+    if (dataFilePath) {
+        loadReversoData();
+    } else {
+        console.error('No data file path specified. Add data-json-file attribute to script tag.');
+    }
+});
+
+async function loadReversoData() {
+    try {
+        const response = await fetch(dataFilePath);
+        const data = await response.json();
+        reversoBank = data.reversoQs || [];
+        renderQuestionBank();
+        updateProgressDisplay();
+    } catch (error) {
+        console.error('Error loading reverso data:', error);
+        setFeedback('Could not load question bank data.');
+    }
+}
+
+function startGame() {
+    if (reversoBank.length === 0) {
+        alert('Data is still loading. Please wait a moment and try again.');
+        return;
+    }
+
+    startNewRound();
+    document.getElementById('startBtn').classList.add('hidden');
+    document.getElementById('nextBtn').classList.remove('hidden');
+    document.getElementById('restartBtn').classList.remove('hidden');
+}
+
+function startNewRound() {
+    crossedOutIds.clear();
+    wrongGuessesThisItem.clear();
+    currentRoundIndex = 0;
+    roundActive = true;
+
+    roundDeck = [...reversoBank];
+    shuffleArray(roundDeck);
+
+    resetStrikes();
+    renderQuestionBank();
+    loadRoundItem();
+}
+
+function loadRoundItem() {
+    if (currentRoundIndex >= roundDeck.length) {
+        finishRound();
+        return;
+    }
+
+    currentItem = roundDeck[currentRoundIndex];
+    wrongGuessesThisItem.clear();
+    roundActive = true;
+
+    const displayBox = document.querySelector('.question-display');
+    if (displayBox) {
+        displayBox.classList.remove('answered');
+    }
+
+    document.getElementById('questionText').textContent =
+        'Which past subjunctive question matches these top 5 answers?';
+    document.getElementById('grammarNote').classList.add('hidden');
+    document.getElementById('grammarNote').textContent = '';
+
+    renderClueSlots(currentItem.topAnswers);
+    updateProgressDisplay();
+    setFeedback('Select the matching past subjunctive question from the bank below.');
+    refreshBankButtonStates();
+}
+
+function renderClueSlots(topAnswers) {
+    for (let i = 1; i <= 5; i++) {
+        const slot = document.getElementById(`slot${i}`);
+        const answerSpan = slot.querySelector('.slot-answer');
+        slot.classList.add('clue-slot');
+        slot.classList.remove('revealed');
+        answerSpan.textContent = topAnswers[i - 1] || '';
+    }
+}
+
+function renderQuestionBank() {
+    const container = document.getElementById('questionBank');
+    if (!container) return;
+
+    container.innerHTML = '';
+
+    reversoBank.forEach((item) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'bank-question-btn';
+        btn.dataset.id = item.id;
+        btn.textContent = item.question;
+        btn.onclick = () => handleQuestionGuess(item, btn);
+        container.appendChild(btn);
+    });
+
+    refreshBankButtonStates();
+}
+
+function refreshBankButtonStates() {
+    const buttons = document.querySelectorAll('.bank-question-btn');
+    buttons.forEach((btn) => {
+        const id = btn.dataset.id;
+        const isCrossedOut = crossedOutIds.has(id);
+        const isWrongForCurrent = wrongGuessesThisItem.has(id);
+
+        btn.classList.toggle('crossed-out', isCrossedOut);
+        btn.classList.toggle('wrong-guess', isWrongForCurrent && !isCrossedOut);
+        btn.disabled = !roundActive || isCrossedOut || isWrongForCurrent;
+    });
+}
+
+function handleQuestionGuess(guessedItem, button) {
+    if (!roundActive || !currentItem) return;
+
+    if (guessedItem.id === currentItem.id) {
+        crossedOutIds.add(guessedItem.id);
+        roundActive = false;
+
+        const displayBox = document.querySelector('.question-display');
+        if (displayBox) {
+            displayBox.classList.add('answered');
+        }
+
+        document.getElementById('questionText').textContent = currentItem.question;
+        if (currentItem.grammarNote) {
+            const noteEl = document.getElementById('grammarNote');
+            noteEl.textContent = currentItem.grammarNote;
+            noteEl.classList.remove('hidden');
+        }
+
+        setFeedback('¡Correcto! That question is now crossed out. Click "Next Question" for the next 5 clues.');
+        refreshBankButtonStates();
+        launchConfetti();
+    } else {
+        wrongGuessesThisItem.add(guessedItem.id);
+        addStrike();
+        setFeedback('Not quite—check the verb conjugation/subject and try another question.');
+        refreshBankButtonStates();
+    }
+}
+
+function nextQuestion() {
+    if (roundActive && currentItem) {
+        setFeedback('Moving to the next set of clues...');
+    }
+
+    currentRoundIndex++;
+    loadRoundItem();
+}
+
+function finishRound() {
+    roundActive = false;
+    currentItem = null;
+
+    const displayBox = document.querySelector('.question-display');
+    if (displayBox) {
+        displayBox.classList.remove('answered');
+    }
+
+    updateProgressDisplay();
+    document.getElementById('questionText').textContent =
+        'Round complete! You have seen every past subjunctive prompt in this round.';
+    setFeedback('Click "New Round" to shuffle and play again without repeats.');
+    refreshBankButtonStates();
+    launchConfetti();
+}
+
+function resetStrikes() {
+    strikes = 0;
+    for (let i = 1; i <= 3; i++) {
+        const strike = document.getElementById(`strike${i}`);
+        strike.classList.remove('active');
+    }
+}
+
+function addStrike() {
+    if (strikes >= 3) return;
+    strikes++;
+
+    const strike = document.getElementById(`strike${strikes}`);
+    strike.classList.add('active');
+
+    if (strikes === 3) {
+        roundActive = false;
+        setFeedback('Three strikes on this clue! Click "Next Question" to continue.');
+        refreshBankButtonStates();
+    }
+}
+
+function updateProgressDisplay() {
+    const progressEl = document.getElementById('roundProgress');
+    if (!progressEl) return;
+
+    if (roundDeck.length === 0) {
+        progressEl.textContent = `Question Bank: ${reversoBank.length} items`;
+        return;
+    }
+
+    const displayNum = Math.min(currentRoundIndex + 1, roundDeck.length);
+    progressEl.textContent = `Clue Set ${displayNum} of ${roundDeck.length} • Crossed Out: ${crossedOutIds.size}/${reversoBank.length}`;
+}
+
+function setFeedback(message) {
+    const feedbackEl = document.getElementById('roundFeedback');
+    if (feedbackEl) {
+        feedbackEl.textContent = message;
+    }
+}
+
+function shuffleArray(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+    }
+}
+
+function launchConfetti() {
+    if (typeof confetti !== 'function') return;
+
+    const duration = 2000;
+    const animationEnd = Date.now() + duration;
+    const defaults = { startVelocity: 30, spread: 360, ticks: 60, zIndex: 9999 };
+
+    function randomInRange(min, max) {
+        return Math.random() * (max - min) + min;
+    }
+
+    const interval = setInterval(function () {
+        const timeLeft = animationEnd - Date.now();
+
+        if (timeLeft <= 0) {
+            return clearInterval(interval);
+        }
+
+        const particleCount = 45 * (timeLeft / duration);
+
+        confetti(Object.assign({}, defaults, {
+            particleCount,
+            origin: { x: randomInRange(0.1, 0.3), y: Math.random() - 0.2 }
+        }));
+        confetti(Object.assign({}, defaults, {
+            particleCount,
+            origin: { x: randomInRange(0.7, 0.9), y: Math.random() - 0.2 }
+        }));
+    }, 250);
+}
+
+window.startGame = startGame;
+window.startNewRound = startNewRound;
+window.nextQuestion = nextQuestion;

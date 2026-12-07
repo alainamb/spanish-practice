@@ -1,4 +1,4 @@
-/* 100 Mexicanos activity - specific styling */
+/* 100 Mexicanos Shared Activity Styles (VIP & Reverso) */
 
 /* Game container */
 .game-container {
@@ -9,6 +9,30 @@
     margin-bottom: 1rem;
 }
 
+/* Round / status bar */
+.round-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+    padding: 0.75rem 1rem;
+    background-color: var(--uwm-bg-white);
+    border: 1px solid var(--uwm-border);
+    border-radius: 8px;
+}
+
+.round-progress {
+    font-weight: 700;
+    color: var(--uwm-text);
+}
+
+.round-feedback {
+    font-weight: 600;
+    color: var(--uwm-blue-accessible);
+}
+
 /* Question display */
 .question-display {
     background-color: var(--uwm-bg-white);
@@ -17,10 +41,21 @@
     padding: 2rem;
     text-align: center;
     margin-bottom: 2rem;
-    min-height: 80px;
+    min-height: 40px;
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+/* Reverso-specific question display outline */
+.question-display.reverso-question-display {
+    border-color: var(--uwm-blue-accessible);
+    transition: border-width 0.2s ease, border-color 0.2s ease;
+}
+
+.question-display.reverso-question-display.answered {
+    border-width: 4px;
+    border-color: var(--uwm-blue-accessible);
 }
 
 .question-text {
@@ -50,12 +85,16 @@
     display: flex;
     align-items: center;
     gap: 1rem;
-    min-height: 55px;
+    min-height: 40px;
     transition: all 0.3s ease;
 }
 
-.answer-slot.revealed {
+.answer-slot.revealed,
+.answer-slot.clue-slot {
     background-color: var(--uwm-gold);
+}
+
+.answer-slot.revealed {
     transform: rotateY(360deg);
 }
 
@@ -66,7 +105,8 @@
     min-width: 25px;
 }
 
-.answer-slot.revealed .slot-number {
+.answer-slot.revealed .slot-number,
+.answer-slot.clue-slot .slot-number {
     color: var(--uwm-black);
 }
 
@@ -77,7 +117,8 @@
     flex: 1;
 }
 
-.answer-slot.revealed .slot-answer {
+.answer-slot.revealed .slot-answer,
+.answer-slot.clue-slot .slot-answer {
     color: var(--uwm-black);
 }
 
@@ -112,7 +153,7 @@
     transform: scale(1.1);
 }
 
-/* Answer buttons grid - 4 columns */
+/* Traditional VIP answer buttons grid - 4 columns */
 .answer-buttons {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -163,6 +204,85 @@
     color: var(--uwm-bg-white);
 }
 
+/* Reverso Question Bank */
+.question-bank-section {
+    margin-bottom: 2rem;
+}
+
+.question-bank-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--uwm-text);
+    margin-bottom: 0.75rem;
+    text-align: center;
+}
+
+.question-bank-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+}
+
+.bank-question-btn {
+    padding: 0.85rem 1rem;
+    border: 2px solid var(--uwm-blue-accessible);
+    background-color: var(--uwm-bg-white);
+    color: var(--uwm-text);
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    border-radius: 8px;
+    line-height: 1.35;
+}
+
+.bank-question-btn:hover:not(:disabled) {
+    background-color: var(--uwm-gold);
+    border-color: var(--uwm-blue-accessible);
+    color: var(--uwm-black);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.bank-question-btn:disabled {
+    cursor: not-allowed;
+}
+
+.bank-question-btn.crossed-out {
+    text-decoration: line-through;
+    opacity: 0.48;
+    background-color: var(--uwm-gray-lightest);
+    border-color: var(--uwm-border);
+    color: var(--uwm-text);
+}
+
+.bank-question-btn.crossed-out::after {
+    content: " ✓";
+    font-weight: 700;
+    color: #15803d;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.bank-question-btn.wrong-guess {
+    background-color: #fee2e2;
+    border-color: #dc2626;
+    color: #991b1b;
+}
+
+/* Grammar note box after solving a clue */
+.grammar-note {
+    background-color: var(--uwm-bg-white);
+    border-left: 4px solid var(--uwm-blue-accessible);
+    border-radius: 6px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    color: var(--uwm-text);
+}
+
 /* Game controls */
 .game-controls {
     display: flex;
@@ -174,6 +294,10 @@
 @media (max-width: 900px) {
     .answer-buttons {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    .question-bank-grid {
+        grid-template-columns: 1fr;
     }
 }
 
