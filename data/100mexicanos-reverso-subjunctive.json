@@ -1,18 +1,6 @@
 {
   "reversoQs": [
     {
-      "id": "dia-mas-horas",
-      "question": "Si el día tuviera más horas...",
-      "grammarNote": "Tuviera (3rd person singular past subjunctive of tener, matching 'el día') + conditional (-ría) for what I'd do.",
-      "topAnswers": [
-        "Dormiría más",
-        "Aprendería un nuevo idioma",
-        "Viviría más sanamente.",
-        "Leería un libro cada día",
-        "Pasaría más tiempo con mi familia"
-      ]
-    },
-    {
       "id": "fuera-presidente-ser",
       "question": "Si yo fuera presidente del país...",
       "grammarNote": "Fuera (past subjunctive of ser, 'if I were') + conditional (-ría) for what I'd do.",
@@ -22,6 +10,30 @@
         "Crearía más empleos",
         "Invertiría en transporte público",
         "Escucharía más a los ciudadanos"
+      ]
+    },
+    {
+      "id": "importaran-todos-nuestros-votos",
+      "question": "Si todos nuestros votos importaran de verdad...",
+      "grammarNote": "Importaran (3rd person plural past subjunctive of importar, matching 'todos nuestros votos') + conditional (-ría/-rían) for what would happen.",
+      "topAnswers": [
+        "Habría menos corrupción",
+        "Las personas tendrían más igualdad de oportunidades",
+        "La educación y la salud estarían completamente cubiertas",
+        "El medio ambiente sería más limpio",
+        "Habría menos guerras"
+      ]
+    },
+    {
+      "id": "tuviera-una-maquina-del-tiempo",
+      "question": "Si la humanidad tuviera una máquina del tiempo...",
+      "grammarNote": "Tuviera (3rd person singular past subjunctive of tener, matching 'la humanidad') + conditional (-ríamos) for what we'd do.",
+      "topAnswers": [
+        "Visitaríamos civilizaciones antiguas",
+        "Corregiríamos errores históricos",
+        "Conoceríamos el futuro",
+        "Hablaríamos con personas del pasado",
+        "Tendríamos cuidado de no cambiar el presente"
       ]
     },
     {
@@ -49,32 +61,20 @@
       ]
     },
     {
-      "id": "tuvieran-mas-dinero-ellos",
-      "question": "Si las personas tuvieran más dinero...",
-      "grammarNote": "Tuvieran (3rd person plural past subjunctive of tener, matching 'ellos') + conditional (-rían) for what they'd do.",
+      "id": "pudieran-hablar-los-animales",
+      "question": "Si los animales pudieran hablar...",
+      "grammarNote": "Pudieran (3rd person plural past subjunctive of poder, matching 'los animales') + conditional (-rían) for what they'd do.",
       "topAnswers": [
-        "Comprarían una casa más grande",
-        "Ayudarían a su familia",
-        "Abrirían su propio negocio",
-        "Pagarían todas sus deudas",
-        "Invertirían en un mejor futuro"
-      ]
-    },
-    {
-      "id": "hiciera-buen-tiempo-clima",
-      "question": "Si hiciera buen tiempo todo el año...",
-      "grammarNote": "Hiciera (3rd person singular past subjunctive of hacer in weather expression) + conditional (-ríamos) for what we'd do.",
-      "topAnswers": [
-        "Saldríamos a caminar todos los días",
-        "Iríamos más seguido al parque",
-        "Pasaríamos más tiempo afuera con amigos",
-        "Usaríamos menos ropa pesada",
-        "Haríamos más actividades al aire libre"
+        "Nos dirían qué sienten realmente",
+        "Pedirían mejor comida",
+        "Quejarían sobre toda la basura",
+        "Contarían chismes del vecindario",
+        "Nos darían los mejores consejos"
       ]
     },
     {
       "id": "supiera-hablar-cinco-idiomas",
-      "question": "Si un persona supiera hablar cinco idiomas...",
+      "question": "Si una persona supiera hablar cinco idiomas...",
       "grammarNote": "Supieras (2nd person singular past subjunctive of saber from supieron) + conditional (-ría) for what they (singular) would do.",
       "topAnswers": [
         "Conseguiría un trabajo increíble",
@@ -82,6 +82,18 @@
         "Viajaría sin miedo a perderte",
         "Entendería películas sin subtítulos",
         "Haría conexiones interesantes y fuertes por todo el mundo"
+      ]
+    },
+    {
+      "id": "hablara-mas-español-yo",
+      "question": "Si yo hablara español todos los días...",
+      "grammarNote": "Hablara (1st person singular past subjunctive of hablar) + conditional (-ría) for what I'd do.",
+      "topAnswers": [
+        "Pensaría más rápido en español",
+        "Cometería menos errores al hablar",
+        "Ganaría mucha más confianza",
+        "Entendería mejor las conversaciones rápidas",
+        "Hablaría con mayor fluidez"
       ]
     },
     {
@@ -109,6 +121,54 @@
       ]
     },
     {
+      "id": "tuvieran-mas-dinero-ellos",
+      "question": "Si las personas tuvieran más dinero...",
+      "grammarNote": "Tuvieran (3rd person plural past subjunctive of tener, matching 'ellos') + conditional (-rían) for what they'd do.",
+      "topAnswers": [
+        "Comprarían una casa más grande",
+        "Ayudarían a su familia",
+        "Abrirían su propio negocio",
+        "Pagarían todas sus deudas",
+        "Invertirían en un mejor futuro"
+      ]
+    },
+    {
+      "id": "dia-mas-horas",
+      "question": "Si el día tuviera más horas...",
+      "grammarNote": "Tuviera (3rd person singular past subjunctive of tener, matching 'el día') + conditional (-ría) for what I'd do.",
+      "topAnswers": [
+        "Dormiría más",
+        "Aprendería un nuevo idioma",
+        "Viviría más sanamente.",
+        "Leería un libro cada día",
+        "Pasaría más tiempo con mi familia"
+      ]
+    },
+    {
+      "id": "tuviera-menos-reuniones-gente",
+      "question": "Si la gente tuviera menos reuniones...",
+      "grammarNote": "Tuviera (3rd person singular past subjunctive of tener, matching 'la gente') + conditional (-ría) for what people would do.",
+      "topAnswers": [
+        "Trabajaría de forma más relajada",
+        "Se comunicaría solo por chat",
+        "Tomaría descansos más largos durante el día",
+        "Lograría los objetivos del trabajo más rápido",
+        "Organizaría mejor el día"
+      ]
+    },
+    {
+      "id": "hicieran-menos-tarea-estudiantes",
+      "question": "Si lxs estudiantes hicieran menos tarea...",
+      "grammarNote": "Hicieran (3rd person plural past subjunctive of hacer, matching 'lxs estudiantes') + conditional (-rían) for what they'd do.",
+      "topAnswers": [
+        "Ellxs tendrían menos estrés",
+        "Dormirían más entre semana",
+        "Pasarían más tiempo viendo sus teléfonos",
+        "Tendrían más tiempo para estudiar con calma",
+        "Saldrían más con amigos"
+      ]
+    },
+    {
       "id": "fueramos-a-ciudad-nosotros",
       "question": "Si fuéramos a la ciudad durante el fin de semana...",
       "grammarNote": "Fuéramos (1st person plural past subjunctive of ir, 'if we went', with accent on fuéramos) + conditional (-ríamos) for what we'd do.",
@@ -122,7 +182,7 @@
     },
     {
       "id": "fueramos-al-campo-nosotros",
-      "question": "Si fuéramos al campo...",
+      "question": "Si fuéramos al campo durante el fin de semana...",
       "grammarNote": "Fuéramos (1st person plural past subjunctive of ir, 'if we went', with accent on fuéramos) + conditional (-ríamos) for what we'd do.",
       "topAnswers": [
         "Montaríamos a caballo por los senderos",
@@ -142,30 +202,6 @@
         "Perdería un poco de tiempo explorando calles a pie",
         "Tomaría muchas fotos para recordar el viaje",
         "Aprendería sobre las costumbres del lugar"
-      ]
-    },
-    {
-      "id": "pudieran-hablar-los-animales",
-      "question": "Si los animales pudieran hablar...",
-      "grammarNote": "Pudieran (3rd person plural past subjunctive of poder, matching 'los animales') + conditional (-rían) for what they'd do.",
-      "topAnswers": [
-        "Nos dirían qué sienten realmente",
-        "Pedirían mejor comida",
-        "Quejarían sobre toda la basura",
-        "Contarían chismes del vecindario",
-        "Nos darían los mejores consejos"
-      ]
-    },
-    {
-      "id": "hicieran-menos-tarea-estudiantes",
-      "question": "Si lxs estudiantes hicieran menos tarea...",
-      "grammarNote": "Hicieran (3rd person plural past subjunctive of hacer, matching 'lxs estudiantes') + conditional (-rían) for what they'd do.",
-      "topAnswers": [
-        "Ellxs tendrían menos estrés",
-        "Dormirían más entre semana",
-        "Pasarían más tiempo viendo sus teléfonos",
-        "Tendrían más tiempo para estudiar con calma",
-        "Saldrían más con amigos"
       ]
     },
     {
@@ -193,51 +229,15 @@
       ]
     },
     {
-      "id": "tuviera-una-maquina-del-tiempo",
-      "question": "Si la humanidad tuviera una máquina del tiempo...",
-      "grammarNote": "Tuviera (3rd person singular past subjunctive of tener, matching 'la humanidad') + conditional (-ríamos) for what we'd do.",
+      "id": "hiciera-buen-tiempo-clima",
+      "question": "Si hiciera buen tiempo todo el año...",
+      "grammarNote": "Hiciera (3rd person singular past subjunctive of hacer in weather expression) + conditional (-ríamos) for what we'd do.",
       "topAnswers": [
-        "Visitaríamos civilizaciones antiguas",
-        "Corregiríamos errores históricos",
-        "Conoceríamos el futuro",
-        "Hablaríamos con personas del pasado",
-        "Tendríamos cuidado de no cambiar el presente"
-      ]
-    },
-    {
-      "id": "hablara-mas-español-yo",
-      "question": "Si yo hablara español todos los días...",
-      "grammarNote": "Hablara (1st person singular past subjunctive of hablar) + conditional (-ría) for what I'd do.",
-      "topAnswers": [
-        "Pensaría más rápido en español",
-        "Cometería menos errores al hablar",
-        "Ganaría mucha más confianza",
-        "Entendería mejor las conversaciones rápidas",
-        "Hablaría con mayor fluidez"
-      ]
-    },
-    {
-      "id": "tuviera-menos-reuniones-gente",
-      "question": "Si la gente tuviera menos reuniones...",
-      "grammarNote": "Tuviera (3rd person singular past subjunctive of tener, matching 'la gente') + conditional (-ría) for what people would do.",
-      "topAnswers": [
-        "Trabajaría de forma más relajada",
-        "Se comunicaría solo por chat",
-        "Tomaría descansos más largos durante el día",
-        "Lograría los objetivos del trabajo más rápido",
-        "Organizaría mejor el día"
-      ]
-    },
-    {
-      "id": "importaran-todos-nuestros-votos",
-      "question": "Si todos nuestros votos importaran de verdad...",
-      "grammarNote": "Importaran (3rd person plural past subjunctive of importar, matching 'todos nuestros votos') + conditional (-ría/-rían) for what would happen.",
-      "topAnswers": [
-        "Habría menos corrupción",
-        "Las personas tendrían más igualdad de oportunidades",
-        "La educación y la salud estarían completamente cubiertas",
-        "El medio ambiente sería más limpio",
-        "Habría menos guerras"
+        "Saldríamos a caminar todos los días",
+        "Iríamos más seguido al parque",
+        "Pasaríamos más tiempo afuera con amigos",
+        "Usaríamos menos ropa pesada",
+        "Haríamos más actividades al aire libre"
       ]
     }
   ]
