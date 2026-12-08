@@ -159,7 +159,7 @@ function handleQuestionGuess(guessedItem, button) {
     } else {
         wrongGuessesThisItem.add(guessedItem.id);
         addStrike();
-        setFeedback('Not quite—check the verb conjugation/subject and try another question.');
+        setFeedback('Not quite. Check the verb conjugation/subject and try another question.');
         refreshBankButtonStates();
     }
 }
