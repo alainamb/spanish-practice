@@ -10,6 +10,7 @@ let strikes = 0;
 let roundActive = false;
 let lastBoardCorrect = false;
 let dataFilePath = '';
+let nextBtnFeedbackTimeout = null;
 
 document.addEventListener('DOMContentLoaded', function () {
     const scriptTag = document.querySelector('script[data-json-file]');
@@ -86,6 +87,7 @@ function loadRoundItem() {
     document.getElementById('grammarNote').textContent = '';
 
     renderClueSlots(currentItem.topAnswers);
+    pulseBoardTransition();
     updateProgressDisplay();
     setFeedback('Select the matching past subjunctive question from the bank below.');
     refreshBankButtonStates();
@@ -181,6 +183,43 @@ function nextQuestion() {
     resetStrikes();
     currentRoundIndex++;
     loadRoundItem();
+    triggerNextButtonFeedback();
+}
+
+function triggerNextButtonFeedback() {
+    const nextBtn = document.getElementById('nextBtn');
+    if (!nextBtn) return;
+
+    if (!nextBtn.dataset.originalText) {
+        nextBtn.dataset.originalText = nextBtn.textContent.trim() || 'Next Question';
+    }
+
+    clearTimeout(nextBtnFeedbackTimeout);
+
+    // Restart CSS transition cleanly even on rapid clicks
+    nextBtn.classList.remove('loaded-flash');
+    void nextBtn.offsetWidth;
+
+    nextBtn.textContent = 'Loaded!';
+    nextBtn.classList.add('loaded-flash');
+
+    nextBtnFeedbackTimeout = setTimeout(() => {
+        nextBtn.classList.remove('loaded-flash');
+        nextBtn.textContent = nextBtn.dataset.originalText;
+    }, 650);
+}
+
+function pulseBoardTransition() {
+    const boardTargets = [
+        document.querySelector('.question-display'),
+        document.querySelector('.clues-board') // optional: remove if not using this class
+    ].filter(Boolean);
+
+    boardTargets.forEach((el) => {
+        el.classList.remove('board-fade-in');
+        void el.offsetWidth;
+        el.classList.add('board-fade-in');
+    });
 }
 
 function finishRound() {
