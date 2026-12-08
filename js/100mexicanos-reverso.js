@@ -169,19 +169,28 @@ function handleQuestionGuess(guessedItem, button) {
 function nextQuestion() {
     if (roundDeck.length === 0) return;
 
-    // If the user is already on (or past) the last board and clicks Next Question
-    if (currentRoundIndex >= roundDeck.length - 1) {
-        alert("You've seen all the game boards! Click OK to start a new round.");
+    // If the round is already finished, clicking Next starts a fresh round
+    if (!currentItem && currentRoundIndex >= roundDeck.length) {
         startNewRound();
         return;
     }
 
-    if (roundActive && currentItem) {
+    // If the current board wasn't solved (e.g., 3 strikes or skipped), queue it to retry later
+    if (currentItem && !crossedOutIds.has(currentItem.id) && !lastBoardCorrect) {
+        roundDeck.push(currentItem);
+        setFeedback('Missed board queued for a retry later in this round. Moving on...');
+    } else if (roundActive && currentItem) {
         setFeedback('Moving to the next set of clues...');
     }
 
     resetStrikes();
     currentRoundIndex++;
+
+    if (currentRoundIndex >= roundDeck.length) {
+        finishRound();
+        return;
+    }
+
     loadRoundItem();
     triggerNextButtonFeedback();
 }
@@ -223,7 +232,7 @@ function pulseBoardTransition() {
 }
 
 function finishRound() {
-    const shouldCelebrate = lastBoardCorrect;
+    const shouldCelebrate = lastBoardCorrect || crossedOutIds.size === reversoBank.length;
 
     roundActive = false;
     currentItem = null;
@@ -236,8 +245,8 @@ function finishRound() {
 
     updateProgressDisplay();
     document.getElementById('questionText').textContent =
-        'Round complete! You have seen every past subjunctive prompt in this round.';
-    setFeedback('Click "New Round" to shuffle and play again without repeats.');
+        'Round complete! You have completed every past subjunctive board in this round.';
+    setFeedback('Click "New Round" to shuffle and play again.');
     refreshBankButtonStates();
 
     if (shouldCelebrate) {
@@ -277,7 +286,8 @@ function updateProgressDisplay() {
     }
 
     const displayNum = Math.min(currentRoundIndex + 1, roundDeck.length);
-    progressEl.textContent = `Clue Set ${displayNum} of ${roundDeck.length} • Crossed Out: ${crossedOutIds.size}/${reversoBank.length}`;
+    const remainingBoards = Math.max(roundDeck.length - currentRoundIndex, 0);
+    progressEl.textContent = `Board ${displayNum} of ${roundDeck.length} (${remainingBoards} left in queue) • Solved: ${crossedOutIds.size}/${reversoBank.length}`;
 }
 
 function setFeedback(message) {
