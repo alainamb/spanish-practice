@@ -490,7 +490,7 @@
                 {
                     "text": "¿Quién fue realmente Malinche? La mujer detrás del mito que cada época quiso construir",
                     "style": "lead-bold",
-                    "translation": "Who was Malinche really? The woman behind the myth that each era wanted to construct",
+                    "translation": "Who was the real Malinche? The woman behind the myth told in each era",
                     "verbs": [
                         {
                             "match": "fue",
@@ -512,12 +512,12 @@
                 {
                     "text": "Adaptado del artículo de Pepe Herrera",
                     "style": "plain",
-                    "translation": "Adapted from the article by Pepe Herrera",
+                    "translation": "Adapted from an article by Pepe Herrera",
                     "verbs": []
                 },
                 {
                     "text": "Malintzin, o la Malinche, fue una intérprete y mediadora fundamental entre los pueblos indígenas y los españoles, en particular Hernán Cortés, y después de la Independencia de México comenzó a ser considerada una traidora a su pueblo.",
-                    "translation": "Malintzin, or La Malinche, was a key interpreter and mediator between Indigenous peoples and the Spaniards, in particular Hernán Cortés, and after Mexico's Independence she began to be considered a traitor to her people.",
+                    "translation": "Malintzin, or La Malinche, was a key figure in the relationship between Indigenous peoples and the Spaniards. She was an interpreter and mediator who worked particularly closely with Hernán Cortés, and after Mexico's Independence she began to be seen as a traitor to her people.",
                     "verbs": [
                         {
                             "match": "fue",
@@ -543,7 +543,7 @@
                 },
                 {
                     "text": "Malinche fue una mujer indígena esclavizada y, según las crónicas, fue entregada a los españoles. Se sabe que conocía el popoloca, el náhuatl, el maya chontal y el maya yucateco, y posteriormente aprendió español. Además, dominaba el lenguaje señorial utilizado en el náhuatl y conocía las reglas políticas que se empleaban ante los gobernantes mexicas. Sus conocimientos lingüísticos y culturales ayudan a explicar por qué pudo desempeñar un papel tan importante como intermediaria.",
-                    "translation": "Malinche was an enslaved Indigenous woman and, according to the chronicles, was given to the Spaniards. It is known that she knew Popoloca, Nahuatl, Chontal Maya, and Yucatec Maya, and later learned Spanish. In addition, she mastered the noble language used in Nahuatl and knew the political rules applied before Mexica rulers. Her linguistic and cultural knowledge helps explain why she was able to play such an important role as an intermediary.",
+                    "translation": "Malinche was an enslaved Indigenous woman who, according to historical accounts, was given to the Spaniards. Records show that she spoke the Popoloca, Nahuatl, Chontal Maya, and Yucatec Maya languages, and that she later learned Spanish. In addition, she was fluent in the noble register used in Nahuatl and knew the political protocols expected before Mexica rulers. Her linguistic and cultural knowledge helps explain why she was able to play such an important role as an intermediary.",
                     "verbs": [
                         {
                             "match": "fue",
@@ -619,7 +619,7 @@
                 },
                 {
                     "text": "Marina fue el nombre que recibió al ser bautizada por los españoles. Posteriormente, los hablantes de náhuatl pronunciaron Marina como Malina, ya que el sonido de la “r” no existía en esa lengua, y añadieron el sufijo honorífico “-tzin”. De ahí surgieron los nombres Malintzin y, posteriormente, Malinche.",
-                    "translation": "Marina was the name she received upon being baptized by the Spaniards. Later, Nahuatl speakers pronounced Marina as Malina, since the “r” sound did not exist in that language, and added the honorific suffix “-tzin.” From there emerged the names Malintzin and, later, Malinche.",
+                    "translation": "Marina was the Christian name she received when she was baptized by the Spaniards. Nahuatl speakers pronounced Marina as Malina, since the “r” sound did not exist in that language, and added the honorific suffix “-tzin.” From there the names Malintzin and later Malinche emerged.",
                     "verbs": [
                         {
                             "match": "fue",
@@ -665,7 +665,7 @@
                 },
                 {
                     "text": "Durante el siglo XX Malinche comenzó a convertirse en un símbolo utilizado para interpretar la identidad nacional. Su imagen como traidora durante la Conquista comenzó a utilizarse para representar una actitud más amplia: la preferencia por lo extranjero frente a lo propio. De esta manera surgió y se consolidó el concepto de malinchismo, relacionado con la idea de que una persona o un grupo rechaza o menosprecia lo nacional y valora más aquello que proviene del extranjero.",
-                    "translation": "During the 20th century, Malinche began to become a symbol used to interpret national identity. Her image as a traitor during the Conquest began to be used to represent a broader attitude: the preference for what is foreign over what is one's own. In this way the concept of malinchismo emerged and was consolidated, related to the idea that a person or a group rejects or devalues what is national and values more what comes from abroad.",
+                    "translation": "During the 20th century, Malinche became a symbol used to interpret national identity. Her image as a traitor during the Conquest was used to represent a broader attitude: the preference for what is foreign over what is one's own. This is how the concept of “malinchismo” was born and then consolidated into the national psyche, the idea that people and groups devalue or reject their own nationality and values more what comes from abroad.",
                     "verbs": [
                         {
                             "match": "comenzó",
@@ -736,7 +736,7 @@
                 },
                 {
                     "text": "Frente a esta larga tradición que había convertido a Malinche en símbolo de traición y extranjerización, desde finales del siglo XX y durante el XXI, su figura comenzó a ser reivindicada. Movimientos feministas cuestionaron la interpretación tradicional que la presentaba únicamente como una mujer que había traicionado a su pueblo. Desde esta mirada, Malinche podía entenderse como una mujer que sobrevivió en un contexto de violencia y que utilizó sus conocimientos lingüísticos y culturales para desenvolverse dentro de un complejo proceso político.",
-                    "translation": "Faced with this long tradition that had turned Malinche into a symbol of betrayal and foreignization, from the late 20th century and during the 21st, her figure began to be vindicated. Feminist movements questioned the traditional interpretation that presented her solely as a woman who had betrayed her people. From this perspective, Malinche could be understood as a woman who survived in a context of violence and who used her linguistic and cultural knowledge to navigate within a complex political process.",
+                    "translation": "Despite a long tradition that had turned Malinche into a symbol of betrayal and foreignization, starting in the late 20th and during the 21st century, her figure finally got some vindication. Feminist movements questioned traditional, one-dimensional interpretations that represented her as just a woman who had betrayed her people. These perspectives contextualized Malinche as a survivor who used her linguistic and cultural knowledge to navigate complex political processes.",
                     "verbs": [
                         {
                             "match": "había",
