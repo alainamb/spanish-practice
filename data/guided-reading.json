@@ -310,7 +310,7 @@
             "paragraphs": [
                 {
                     "text": "Que linda está la mañana, En que vengo a saludarte, Venimos todos con gusto, Y placer a felicitarte",
-                    "translation": "How lovely the morning is, on which I come to greet you; we all come with joy and pleasure to congratulate you.",
+                    "translation": "What a lovely morning on which I come to greet you, filled with joy and pleasure, we come to wish you well.",
                     "verbs": [
                         {
                             "match": "está",
@@ -341,7 +341,7 @@
                 },
                 {
                     "text": "El día en que tú naciste, Nacieron todas las flores, En la pila del bautismo, Cantaron los ruiseñores",
-                    "translation": "The day that you were born, all the flowers were born; by the baptismal font, the nightingales sang.",
+                    "translation": "On the day that you were born, so were all the flowers, and alongside your baptismal fountain, nightingales sang.",
                     "verbs": [
                         {
                             "match": "naciste",
@@ -362,7 +362,7 @@
                 },
                 {
                     "text": "Ya viene amaneciendo, Ya la luz del día nos vio, Levántate de mañana, Mira que ya amaneció",
-                    "translation": "Dawn is already breaking, the daylight has already seen us; get up early in the morning, look, it has already dawned.",
+                    "translation": "Dawn is already breaking, daylight is upon us; get up early, the morning greets you, look, your day has already dawned.",
                     "verbs": [
                         {
                             "match": "viene",
@@ -398,7 +398,7 @@
                 },
                 {
                     "text": "De las estrellas del cielo, Quisiera bajarte dos, Una para saludarte, La otra para decirte adiós",
-                    "translation": "From the stars in the sky, I would like to bring down two for you—one to greet you, the other to say goodbye to you.",
+                    "translation": "From all the stars in the sky, I would like to catch two for you, one for when I greet you, and another for when we say goodbye.",
                     "verbs": [
                         {
                             "match": "Quisiera",
@@ -424,7 +424,7 @@
                 },
                 {
                     "text": "Volaron cuatro palomas, Por toditas las ciudades, Hoy por ser tu cumpleaños, Te deseamos felicidades",
-                    "translation": "Four doves flew across all the cities; today, because it is your birthday, we wish you happiness.",
+                    "translation": "Four doves have flown through all our cities today because it's your birthday, and so we wish you happiness.",
                     "verbs": [
                         {
                             "match": "Volaron",
@@ -445,7 +445,7 @@
                 },
                 {
                     "text": "Con jazmines y flores, Este día voy a adornar, Hoy por ser día de tu santo, Te venimos a cantar",
-                    "translation": "With jasmine and flowers, I am going to adorn this day; today, because it is your saint's day, we come to sing to you.",
+                    "translation": "With jasmine and flowers, I will adorn this day because it's your saint's day, and so we came to sing to you.",
                     "verbs": [
                         {
                             "match": "voy",
