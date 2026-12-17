@@ -13,7 +13,7 @@
             "paragraphs": [
                 {
                     "text": "El 2 de junio de este año, el pueblo de México de forma democrática y pacífica dijo fuerte y claro: es tiempo de transformación y es tiempo de mujeres.",
-                    "translation": "On June 2 of this year, the people of Mexico democratically and peacefully said loud and clear: it is time for transformation and it is time for women.",
+                    "translation": "On June 2nd of this year the message of the people of Mexico was loud and clear. Democratically and peacefully they said: it is time for transformation and it is the time of women.",
                     "verbs": [
                         {
                             "match": "dijo",
@@ -34,7 +34,7 @@
                 },
                 {
                     "text": "Hoy, 1° de octubre de 2024 inicia el segundo piso de la Cuarta Transformación de la vida pública y también hoy después de 200 años de la república y de 300 años de la colonia, porque previo a ello no tenemos registros claros, es decir después de al menos 500 años, por primera vez llegamos las mujeres a conducir los destinos de nuestra hermosa nación. Digo llegamos, porque no llego sola, llegamos todas.",
-                    "translation": "Today, October 1, 2024, the second stage of the Fourth Transformation of public life begins, and also today, after 200 years of the republic and 300 years of the colonial period—because prior to that we do not have clear records, that is, after at least 500 years—for the first time we women arrive to guide the destiny of our beautiful nation. I say we arrive, because I do not arrive alone, we all arrive.",
+                    "translation": "Today, on October 1st, 2024 begins the second stage of the Fourth Transformation of our society, and also today, after the 200 years of the republic and the 300 years of the colonial period, because prior to that records aren't as clear, but that is to say, after at least 500 years, we women have come to the point at which we will lead in defining the destiny of our beautiful nation. I say that we've come to this point, because I did not get here alone, we got here together.",
                     "verbs": [
                         {
                             "match": "inicia",
@@ -85,7 +85,7 @@
                 },
                 {
                     "text": "México es un país maravilloso con un pueblo extraordinario, somos una gran nación. Aquí crecieron culturas originarias que dieron al mundo el maíz, el cacao, el jitomate, que construyeron pirámides monumentales, que entendieron los astros, la vida y la muerte como parte de un cambio constante, que nos dieron y siguen dando lenguas vivas como ninguna otra, que tejieron y tejen textiles con manos de mujeres artesanas que entrelazan con el alma y con la vida, con culturas como la Maya que crearon el cero como parte de la matemática, o la Mexica que creó el método más sustentable de cultivo que se conoce: la chinampa. México es el país que le dio al mundo a Hidalgo, que inició con unos cuantos el Grito de Independencia y al poco tiempo fueron miles que demandaban justicia, él que abolió la esclavitud, él que supo conducir con certeza a su pueblo por el camino de la libertad y se convirtió en padre de la patria.",
-                    "translation": "Mexico is a wonderful country with an extraordinary people; we are a great nation. Here Indigenous cultures grew that gave corn, cacao, and tomato to the world, that built monumental pyramids, that understood the stars, life, and death as part of constant change, that gave us and continue giving living languages like no other, that wove and weave textiles with the hands of artisan women who interweave with soul and life, with cultures like the Maya that created zero as part of mathematics, or the Mexica that created the most sustainable farming method known: the chinampa. Mexico is the country that gave Hidalgo to the world, who began the Cry of Independence with a few and in a short time they were thousands demanding justice, he who abolished slavery, he who knew how to guide his people with certainty along the path of freedom and became father of the homeland.",
+                    "translation": "Mexico is a wonderful country with extraordinary people, ours is a great nation. Here, Indigenous cultures developed, people who gave corn, cacao, and jitomate to the world, who built monumental pyramids, who understood the stars, life, and death as a part of constant change, who gave us and continue to give rich living languages like no others, who wove and weave textiles by the hands of artisan women who sew with soul and life, cultures like the Maya who invented zero as part of mathematics, or the Mexica who created the most sustainable farming method known: the chinampa. Mexico is the country that brought Hidalgo to the world, whose Cry of Independence began with just a few and grew in a short time to thousands demanding justice, he who abolished slavery, he who guideded his people with certainty along the path toward freedom, and became father of the country.",
                     "verbs": [
                         {
                             "match": "es",
@@ -211,7 +211,7 @@
                 },
                 {
                     "text": "Soy madre, abuela, científica y mujer de fe, y a partir de hoy, por voluntad del pueblo de México, la Presidenta constitucional de los Estados Unidos Mexicanos.",
-                    "translation": "I am a mother, grandmother, scientist, and woman of faith, and starting today, by the will of the people of Mexico, the constitutional President of the United Mexican States.",
+                    "translation": "I am a mother, grandmother, scientist, and woman of faith, and starting today, by the will of the people of Mexico, I am the constitutional President of the United Mexican States.",
                     "verbs": [
                         {
                             "match": "Soy",
@@ -222,7 +222,7 @@
                 },
                 {
                     "text": "Gobernaré para todos y para todas, y tengan la certeza de que pondré mi conocimiento, mi fuerza, mi historia y mi vida misma al servicio del pueblo y de la patria.",
-                    "translation": "I will govern for everyone, men and women alike, and be certain that I will put my knowledge, my strength, my history, and my very life at the service of the people and the homeland.",
+                    "translation": "I will govern for everyone, men and women alike, and you can go forward with the certainty that I will put my knowledge, my strength, my experience, and my very life at the service of the people and our country.",
                     "verbs": [
                         {
                             "match": "Gobernaré",
@@ -243,7 +243,7 @@
                 },
                 {
                     "text": "Tengo la certeza de que consolidaremos juntas y juntos un México cada día más próspero, libre, democrático, soberano y justo. No les voy a defraudar. Les convoco a seguir haciendo historia.",
-                    "translation": "I am certain that together we will build a Mexico that is every day more prosperous, free, democratic, sovereign, and just. I am not going to let you down. I call on you to keep making history.",
+                    "translation": "I am certain that together we will build a Mexico that each day is more prosperous, free, democratic, sovereign, and just. I am not going to let you down. I call on you to keep making history.",
                     "verbs": [
                         {
                             "match": "Tengo",
