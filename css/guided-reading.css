@@ -1,0 +1,146 @@
+/* Guided Reading Activity Styles (Translations & Verb Identification) */
+
+.activity-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+.btn-mode-toggle {
+    border-color: var(--uwm-blue-accessible);
+    background-color: var(--uwm-bg-white);
+    color: var(--uwm-blue-accessible);
+}
+
+.btn-mode-toggle:hover,
+.btn-mode-toggle:focus {
+    background-color: var(--uwm-gray-lightest);
+    color: #1e40af;
+    border-color: #1e40af;
+}
+
+.btn-mode-toggle.is-active {
+    border-color: var(--uwm-blue-accessible);
+    background-color: var(--uwm-blue-accessible);
+    color: var(--uwm-bg-white);
+    box-shadow: 0 0 0 2px rgba(39, 114, 155, 0.25);
+}
+
+/* Paragraph grouping & italicized paragraph translation */
+.activity-paragraph-group {
+    margin-bottom: 1.15rem;
+}
+
+.activity-paragraph-group:last-child {
+    margin-bottom: 0;
+}
+
+.activity-p {
+    margin: 0;
+    line-height: 1.65;
+}
+
+.activity-p--lead-bold {
+    font-weight: 700;
+}
+
+.paragraph-translation {
+    margin: 0.45rem 0 0 0.25rem;
+    padding-left: 0.85rem;
+    border-left: 3px solid var(--uwm-blue-accessible);
+    color: var(--uwm-black-light);
+    font-size: 0.96rem;
+    line-height: 1.5;
+}
+
+/* Verb highlighting & compact type + subject tags */
+.verb-mark {
+    display: inline;
+}
+
+.verb-mark--primary mark {
+    background-color: var(--uwm-gold);
+    color: var(--uwm-black);
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-weight: 600;
+}
+
+.verb-mark--primary .verb-tag {
+    display: inline-block;
+    margin-left: 3px;
+    margin-right: 2px;
+    padding: 1px 6px;
+    font-style: normal;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.3;
+    border-radius: 999px;
+    background-color: var(--uwm-blue-accessible);
+    color: var(--uwm-bg-white);
+    vertical-align: baseline;
+}
+
+.verb-mark--secondary mark {
+    background-color: var(--uwm-gray-lightest);
+    color: var(--uwm-black-light);
+    padding: 1px 4px;
+    border-radius: 3px;
+    border: 1px solid var(--uwm-gray-lighter);
+}
+
+.verb-mark--secondary .verb-tag {
+    display: inline-block;
+    margin-left: 3px;
+    margin-right: 2px;
+    padding: 1px 5px;
+    font-style: normal;
+    font-size: 0.72rem;
+    font-weight: 500;
+    line-height: 1.3;
+    border-radius: 999px;
+    background-color: var(--uwm-gray-lightest);
+    color: var(--uwm-black-light);
+    border: 1px solid var(--uwm-gray-lighter);
+    vertical-align: baseline;
+}
+
+.verb-legend {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    background-color: var(--uwm-bg-white);
+    border: 1px solid var(--uwm-border);
+    border-radius: 6px;
+    font-size: 0.88rem;
+    color: var(--uwm-black-light);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+}
+
+.verb-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.legend-swatch--primary {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    background-color: var(--uwm-gold);
+    border: 1px solid #d49b00;
+}
+
+.legend-swatch--secondary {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    background-color: var(--uwm-gray-lightest);
+    border: 1px solid var(--uwm-gray-lighter);
+}

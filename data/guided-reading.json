@@ -1,0 +1,816 @@
+{
+    "activities": [
+        {
+            "id": "sheinbaum-inauguration",
+            "title": "Sheinbaum Speech - Verb Identification",
+            "primaryLabel": "Lesson focus: Present (ser & -AR) highlighted prominently; other verb forms muted",
+            "primaryRules": {
+                "types": [
+                    "Present"
+                ],
+                "onlySerForPresent": true
+            },
+            "paragraphs": [
+                {
+                    "text": "El 2 de junio de este año, el pueblo de México de forma democrática y pacífica dijo fuerte y claro: es tiempo de transformación y es tiempo de mujeres.",
+                    "translation": "On June 2 of this year, the people of Mexico democratically and peacefully said loud and clear: it is time for transformation and it is time for women.",
+                    "verbs": [
+                        {
+                            "match": "dijo",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "es",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "es",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        }
+                    ]
+                },
+                {
+                    "text": "Hoy, 1° de octubre de 2024 inicia el segundo piso de la Cuarta Transformación de la vida pública y también hoy después de 200 años de la república y de 300 años de la colonia, porque previo a ello no tenemos registros claros, es decir después de al menos 500 años, por primera vez llegamos las mujeres a conducir los destinos de nuestra hermosa nación. Digo llegamos, porque no llego sola, llegamos todas.",
+                    "translation": "Today, October 1, 2024, the second stage of the Fourth Transformation of public life begins, and also today, after 200 years of the republic and 300 years of the colonial period—because prior to that we do not have clear records, that is, after at least 500 years—for the first time we women arrive to guide the destiny of our beautiful nation. I say we arrive, because I do not arrive alone, we all arrive.",
+                    "verbs": [
+                        {
+                            "match": "inicia",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "tenemos",
+                            "type": "Present",
+                            "subject": "nosotros/as"
+                        },
+                        {
+                            "match": "es",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "llegamos",
+                            "type": "Present",
+                            "subject": "nosotros/as"
+                        },
+                        {
+                            "match": "conducir",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "Digo",
+                            "type": "Present",
+                            "subject": "yo"
+                        },
+                        {
+                            "match": "llegamos",
+                            "type": "Present",
+                            "subject": "nosotros/as"
+                        },
+                        {
+                            "match": "llego",
+                            "type": "Present",
+                            "subject": "yo"
+                        },
+                        {
+                            "match": "llegamos",
+                            "type": "Present",
+                            "subject": "nosotros/as"
+                        }
+                    ]
+                },
+                {
+                    "text": "México es un país maravilloso con un pueblo extraordinario, somos una gran nación. Aquí crecieron culturas originarias que dieron al mundo el maíz, el cacao, el jitomate, que construyeron pirámides monumentales, que entendieron los astros, la vida y la muerte como parte de un cambio constante, que nos dieron y siguen dando lenguas vivas como ninguna otra, que tejieron y tejen textiles con manos de mujeres artesanas que entrelazan con el alma y con la vida, con culturas como la Maya que crearon el cero como parte de la matemática, o la Mexica que creó el método más sustentable de cultivo que se conoce: la chinampa. México es el país que le dio al mundo a Hidalgo, que inició con unos cuantos el Grito de Independencia y al poco tiempo fueron miles que demandaban justicia, él que abolió la esclavitud, él que supo conducir con certeza a su pueblo por el camino de la libertad y se convirtió en padre de la patria.",
+                    "translation": "Mexico is a wonderful country with an extraordinary people; we are a great nation. Here Indigenous cultures grew that gave corn, cacao, and tomato to the world, that built monumental pyramids, that understood the stars, life, and death as part of constant change, that gave us and continue giving living languages like no other, that wove and weave textiles with the hands of artisan women who interweave with soul and life, with cultures like the Maya that created zero as part of mathematics, or the Mexica that created the most sustainable farming method known: the chinampa. Mexico is the country that gave Hidalgo to the world, who began the Cry of Independence with a few and in a short time they were thousands demanding justice, he who abolished slavery, he who knew how to guide his people with certainty along the path of freedom and became father of the homeland.",
+                    "verbs": [
+                        {
+                            "match": "es",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "somos",
+                            "type": "Present",
+                            "subject": "nosotros/as"
+                        },
+                        {
+                            "match": "crecieron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "dieron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "construyeron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "entendieron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "dieron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "siguen",
+                            "type": "Present",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "dando",
+                            "type": "Gerund",
+                            "subject": "gerund"
+                        },
+                        {
+                            "match": "tejieron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "tejen",
+                            "type": "Present",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "entrelazan",
+                            "type": "Present",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "crearon",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "creó",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "conoce",
+                            "type": "Present",
+                            "subject": "se / impersonal"
+                        },
+                        {
+                            "match": "es",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "dio",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "inició",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "fueron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "demandaban",
+                            "type": "Imperfect",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "abolió",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "supo",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "conducir",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "convirtió",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        }
+                    ]
+                },
+                {
+                    "text": "Soy madre, abuela, científica y mujer de fe, y a partir de hoy, por voluntad del pueblo de México, la Presidenta constitucional de los Estados Unidos Mexicanos.",
+                    "translation": "I am a mother, grandmother, scientist, and woman of faith, and starting today, by the will of the people of Mexico, the constitutional President of the United Mexican States.",
+                    "verbs": [
+                        {
+                            "match": "Soy",
+                            "type": "Present",
+                            "subject": "yo"
+                        }
+                    ]
+                },
+                {
+                    "text": "Gobernaré para todos y para todas, y tengan la certeza de que pondré mi conocimiento, mi fuerza, mi historia y mi vida misma al servicio del pueblo y de la patria.",
+                    "translation": "I will govern for everyone, men and women alike, and be certain that I will put my knowledge, my strength, my history, and my very life at the service of the people and the homeland.",
+                    "verbs": [
+                        {
+                            "match": "Gobernaré",
+                            "type": "Future",
+                            "subject": "yo"
+                        },
+                        {
+                            "match": "tengan",
+                            "type": "Command",
+                            "subject": "ustedes"
+                        },
+                        {
+                            "match": "pondré",
+                            "type": "Future",
+                            "subject": "yo"
+                        }
+                    ]
+                },
+                {
+                    "text": "Tengo la certeza de que consolidaremos juntas y juntos un México cada día más próspero, libre, democrático, soberano y justo. No les voy a defraudar. Les convoco a seguir haciendo historia.",
+                    "translation": "I am certain that together we will build a Mexico that is every day more prosperous, free, democratic, sovereign, and just. I am not going to let you down. I call on you to keep making history.",
+                    "verbs": [
+                        {
+                            "match": "Tengo",
+                            "type": "Present",
+                            "subject": "yo"
+                        },
+                        {
+                            "match": "consolidaremos",
+                            "type": "Future",
+                            "subject": "nosotros/as"
+                        },
+                        {
+                            "match": "voy",
+                            "type": "Present",
+                            "subject": "yo"
+                        },
+                        {
+                            "match": "defraudar",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "convoco",
+                            "type": "Present",
+                            "subject": "yo"
+                        },
+                        {
+                            "match": "seguir",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "haciendo",
+                            "type": "Gerund",
+                            "subject": "gerund"
+                        }
+                    ]
+                },
+                {
+                    "text": "¡Que viva México!",
+                    "translation": "Long live Mexico!",
+                    "verbs": [
+                        {
+                            "match": "viva",
+                            "type": "Subjunctive / Wish",
+                            "subject": "él/ella/usted"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "las-mañanitas",
+            "title": "Las Mañanitas - Verb Identification",
+            "primaryLabel": "Lesson focus: Present, Preterite & Commands highlighted prominently; other verb forms muted",
+            "primaryRules": {
+                "types": [
+                    "Present",
+                    "Preterite",
+                    "Command"
+                ],
+                "onlySerForPresent": false
+            },
+            "paragraphs": [
+                {
+                    "text": "Que linda está la mañana, En que vengo a saludarte, Venimos todos con gusto, Y placer a felicitarte",
+                    "translation": "How lovely the morning is, on which I come to greet you; we all come with joy and pleasure to congratulate you.",
+                    "verbs": [
+                        {
+                            "match": "está",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "vengo",
+                            "type": "Present",
+                            "subject": "yo"
+                        },
+                        {
+                            "match": "saludarte",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "Venimos",
+                            "type": "Present",
+                            "subject": "nosotros/as"
+                        },
+                        {
+                            "match": "felicitarte",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        }
+                    ]
+                },
+                {
+                    "text": "El día en que tú naciste, Nacieron todas las flores, En la pila del bautismo, Cantaron los ruiseñores",
+                    "translation": "The day that you were born, all the flowers were born; by the baptismal font, the nightingales sang.",
+                    "verbs": [
+                        {
+                            "match": "naciste",
+                            "type": "Preterite",
+                            "subject": "tú"
+                        },
+                        {
+                            "match": "Nacieron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "Cantaron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        }
+                    ]
+                },
+                {
+                    "text": "Ya viene amaneciendo, Ya la luz del día nos vio, Levántate de mañana, Mira que ya amaneció",
+                    "translation": "Dawn is already breaking, the daylight has already seen us; get up early in the morning, look, it has already dawned.",
+                    "verbs": [
+                        {
+                            "match": "viene",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "amaneciendo",
+                            "type": "Gerund",
+                            "subject": "gerund"
+                        },
+                        {
+                            "match": "vio",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "Levántate",
+                            "type": "Command",
+                            "subject": "tú"
+                        },
+                        {
+                            "match": "Mira",
+                            "type": "Command",
+                            "subject": "tú"
+                        },
+                        {
+                            "match": "amaneció",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted / impersonal"
+                        }
+                    ]
+                },
+                {
+                    "text": "De las estrellas del cielo, Quisiera bajarte dos, Una para saludarte, La otra para decirte adiós",
+                    "translation": "From the stars in the sky, I would like to bring down two for you—one to greet you, the other to say goodbye to you.",
+                    "verbs": [
+                        {
+                            "match": "Quisiera",
+                            "type": "Imperfect Subjunctive",
+                            "subject": "yo"
+                        },
+                        {
+                            "match": "bajarte",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "saludarte",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "decirte",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        }
+                    ]
+                },
+                {
+                    "text": "Volaron cuatro palomas, Por toditas las ciudades, Hoy por ser tu cumpleaños, Te deseamos felicidades",
+                    "translation": "Four doves flew across all the cities; today, because it is your birthday, we wish you happiness.",
+                    "verbs": [
+                        {
+                            "match": "Volaron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "ser",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "deseamos",
+                            "type": "Present",
+                            "subject": "nosotros/as"
+                        }
+                    ]
+                },
+                {
+                    "text": "Con jazmines y flores, Este día voy a adornar, Hoy por ser día de tu santo, Te venimos a cantar",
+                    "translation": "With jasmine and flowers, I am going to adorn this day; today, because it is your saint's day, we come to sing to you.",
+                    "verbs": [
+                        {
+                            "match": "voy",
+                            "type": "Present",
+                            "subject": "yo"
+                        },
+                        {
+                            "match": "adornar",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "ser",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "venimos",
+                            "type": "Present",
+                            "subject": "nosotros/as"
+                        },
+                        {
+                            "match": "cantar",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "malintzin",
+            "title": "Malintzin - Preterite Identification",
+            "primaryLabel": "Lesson focus: Preterite highlighted prominently; other verb forms muted",
+            "primaryRules": {
+                "types": [
+                    "Preterite"
+                ],
+                "onlySerForPresent": false
+            },
+            "paragraphs": [
+                {
+                    "text": "¿Quién fue realmente Malinche? La mujer detrás del mito que cada época quiso construir",
+                    "style": "lead-bold",
+                    "translation": "Who was Malinche really? The woman behind the myth that each era wanted to construct",
+                    "verbs": [
+                        {
+                            "match": "fue",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "quiso",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "construir",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        }
+                    ]
+                },
+                {
+                    "text": "Adaptado del artículo de Pepe Herrera",
+                    "style": "plain",
+                    "translation": "Adapted from the article by Pepe Herrera",
+                    "verbs": []
+                },
+                {
+                    "text": "Malintzin, o la Malinche, fue una intérprete y mediadora fundamental entre los pueblos indígenas y los españoles, en particular Hernán Cortés, y después de la Independencia de México comenzó a ser considerada una traidora a su pueblo.",
+                    "translation": "Malintzin, or La Malinche, was a key interpreter and mediator between Indigenous peoples and the Spaniards, in particular Hernán Cortés, and after Mexico's Independence she began to be considered a traitor to her people.",
+                    "verbs": [
+                        {
+                            "match": "fue",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "comenzó",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "ser",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "considerada",
+                            "type": "Participle",
+                            "subject": "participle"
+                        }
+                    ]
+                },
+                {
+                    "text": "Malinche fue una mujer indígena esclavizada y, según las crónicas, fue entregada a los españoles. Se sabe que conocía el popoloca, el náhuatl, el maya chontal y el maya yucateco, y posteriormente aprendió español. Además, dominaba el lenguaje señorial utilizado en el náhuatl y conocía las reglas políticas que se empleaban ante los gobernantes mexicas. Sus conocimientos lingüísticos y culturales ayudan a explicar por qué pudo desempeñar un papel tan importante como intermediaria.",
+                    "translation": "Malinche was an enslaved Indigenous woman and, according to the chronicles, was given to the Spaniards. It is known that she knew Popoloca, Nahuatl, Chontal Maya, and Yucatec Maya, and later learned Spanish. In addition, she mastered the noble language used in Nahuatl and knew the political rules applied before Mexica rulers. Her linguistic and cultural knowledge helps explain why she was able to play such an important role as an intermediary.",
+                    "verbs": [
+                        {
+                            "match": "fue",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "fue",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "entregada",
+                            "type": "Participle",
+                            "subject": "participle"
+                        },
+                        {
+                            "match": "sabe",
+                            "type": "Present",
+                            "subject": "se / impersonal"
+                        },
+                        {
+                            "match": "conocía",
+                            "type": "Imperfect",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "aprendió",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "dominaba",
+                            "type": "Imperfect",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "utilizado",
+                            "type": "Participle",
+                            "subject": "participle"
+                        },
+                        {
+                            "match": "conocía",
+                            "type": "Imperfect",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "empleaban",
+                            "type": "Imperfect",
+                            "subject": "se / plural"
+                        },
+                        {
+                            "match": "ayudan",
+                            "type": "Present",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "explicar",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "pudo",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "desempeñar",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        }
+                    ]
+                },
+                {
+                    "text": "Marina fue el nombre que recibió al ser bautizada por los españoles. Posteriormente, los hablantes de náhuatl pronunciaron Marina como Malina, ya que el sonido de la “r” no existía en esa lengua, y añadieron el sufijo honorífico “-tzin”. De ahí surgieron los nombres Malintzin y, posteriormente, Malinche.",
+                    "translation": "Marina was the name she received upon being baptized by the Spaniards. Later, Nahuatl speakers pronounced Marina as Malina, since the “r” sound did not exist in that language, and added the honorific suffix “-tzin.” From there emerged the names Malintzin and, later, Malinche.",
+                    "verbs": [
+                        {
+                            "match": "fue",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "recibió",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "ser",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "bautizada",
+                            "type": "Participle",
+                            "subject": "participle"
+                        },
+                        {
+                            "match": "pronunciaron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "existía",
+                            "type": "Imperfect",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "añadieron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "surgieron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        }
+                    ]
+                },
+                {
+                    "text": "Durante el siglo XX Malinche comenzó a convertirse en un símbolo utilizado para interpretar la identidad nacional. Su imagen como traidora durante la Conquista comenzó a utilizarse para representar una actitud más amplia: la preferencia por lo extranjero frente a lo propio. De esta manera surgió y se consolidó el concepto de malinchismo, relacionado con la idea de que una persona o un grupo rechaza o menosprecia lo nacional y valora más aquello que proviene del extranjero.",
+                    "translation": "During the 20th century, Malinche began to become a symbol used to interpret national identity. Her image as a traitor during the Conquest began to be used to represent a broader attitude: the preference for what is foreign over what is one's own. In this way the concept of malinchismo emerged and was consolidated, related to the idea that a person or a group rejects or devalues what is national and values more what comes from abroad.",
+                    "verbs": [
+                        {
+                            "match": "comenzó",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "convertirse",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "utilizado",
+                            "type": "Participle",
+                            "subject": "participle"
+                        },
+                        {
+                            "match": "interpretar",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "comenzó",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "utilizarse",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "representar",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "surgió",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "consolidó",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "rechaza",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "menosprecia",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "valora",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "proviene",
+                            "type": "Present",
+                            "subject": "él/ella/usted"
+                        }
+                    ]
+                },
+                {
+                    "text": "Frente a esta larga tradición que había convertido a Malinche en símbolo de traición y extranjerización, desde finales del siglo XX y durante el XXI, su figura comenzó a ser reivindicada. Movimientos feministas cuestionaron la interpretación tradicional que la presentaba únicamente como una mujer que había traicionado a su pueblo. Desde esta mirada, Malinche podía entenderse como una mujer que sobrevivió en un contexto de violencia y que utilizó sus conocimientos lingüísticos y culturales para desenvolverse dentro de un complejo proceso político.",
+                    "translation": "Faced with this long tradition that had turned Malinche into a symbol of betrayal and foreignization, from the late 20th century and during the 21st, her figure began to be vindicated. Feminist movements questioned the traditional interpretation that presented her solely as a woman who had betrayed her people. From this perspective, Malinche could be understood as a woman who survived in a context of violence and who used her linguistic and cultural knowledge to navigate within a complex political process.",
+                    "verbs": [
+                        {
+                            "match": "había",
+                            "type": "Past Perfect",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "convertido",
+                            "type": "Participle",
+                            "subject": "participle"
+                        },
+                        {
+                            "match": "comenzó",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "ser",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "reivindicada",
+                            "type": "Participle",
+                            "subject": "participle"
+                        },
+                        {
+                            "match": "cuestionaron",
+                            "type": "Preterite",
+                            "subject": "ellos/ellas/ustedes"
+                        },
+                        {
+                            "match": "presentaba",
+                            "type": "Imperfect",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "había",
+                            "type": "Past Perfect",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "traicionado",
+                            "type": "Participle",
+                            "subject": "participle"
+                        },
+                        {
+                            "match": "podía",
+                            "type": "Imperfect",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "entenderse",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        },
+                        {
+                            "match": "sobrevivió",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "utilizó",
+                            "type": "Preterite",
+                            "subject": "él/ella/usted"
+                        },
+                        {
+                            "match": "desenvolverse",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

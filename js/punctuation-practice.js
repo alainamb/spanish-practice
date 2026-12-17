@@ -1,5 +1,5 @@
 // Punctuation Practice - Reusable Module
-// Follows the same pattern as verb-identification.js
+// Follows the same pattern as guided-reading.js
 
 let isRevealed = false;
 let currentActivity = null;

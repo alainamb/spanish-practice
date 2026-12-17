@@ -5,13 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Las Mañanitas</title>
     <link href="../css/styles-uwm.css" rel="stylesheet">
-    <style>
-        mark {
-            background-color: var(--uwm-gold);
-            padding: 2px 4px;
-            border-radius: 3px;
-        }
-    </style>
+    <link href="../css/guided-reading.css" rel="stylesheet">
 </head>
 <body>
     <header class="header">
@@ -51,7 +45,7 @@
                     <div class="instructions-section">
                         <p>This activity features one of many versions of Las Mañanitas. Play the video, then work through the lyrics. Use context clues to translate the text as much as possible. Then identify all of the verbs used within in all of their forms.</p>
 
-                        <p>Whenever you're ready, click the <strong>Reveal</strong> button to display the text with all of the verbs highlighted.</p>
+                        <p>Whenever you're ready, click <strong>Reveal Translation</strong> to view an italicized English translation under each stanza, or click <strong>Identify Verbs</strong> to highlight all verbs with their verb type and subject. Primary lesson focus forms (present, preterite, and commands) are highlighted prominently.</p>
                         <p>Some tips to get you started:</p>
                         <ul>
                             <li>Remember that there are just three verb types: AR, ER, and IR verbs.</li>
@@ -72,8 +66,14 @@
                         <!-- JavaScript will populate this with the speech text -->
                     </div>
 
-                    <div class="button-container" style="text-align: center; margin-top: 1.5rem;">
-                        <button id="revealBtn" class="btn btn-primary" onclick="toggleReveal()">Reveal</button>
+                    <div id="verbLegend" class="verb-legend hidden" aria-live="polite">
+                        <span class="verb-legend-item"><span class="legend-swatch--primary"></span> Lesson focus: Present, Preterite &amp; Commands</span>
+                        <span class="verb-legend-item"><span class="legend-swatch--secondary"></span> Other verb forms (infinitives, gerunds, etc.)</span>
+                    </div>
+
+                    <div class="activity-controls">
+                        <button id="revealTranslationBtn" type="button" class="btn btn-mode-toggle" aria-pressed="false" onclick="toggleTranslation()">Reveal Translation</button>
+                        <button id="identifyVerbsBtn" type="button" class="btn btn-mode-toggle" aria-pressed="false" onclick="toggleVerbs()">Identify Verbs</button>
                     </div>
                 </div>
             </div>
@@ -86,6 +86,6 @@
         </div>
     </footer>
 
-    <script src="../js/verb-identification.js"></script>
+    <script src="../js/guided-reading.js"></script>
 </body>
 </html>

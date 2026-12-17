@@ -5,13 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Malintzin (La Malinche)</title>
     <link href="../css/styles-uwm.css" rel="stylesheet">
-    <style>
-        mark {
-            background-color: var(--uwm-gold);
-            padding: 2px 4px;
-            border-radius: 3px;
-        }
-    </style>
+    <link href="../css/guided-reading.css" rel="stylesheet">
 </head>
 <body>
     <header class="header">
@@ -52,7 +46,7 @@
                         <ol>
                             <li>Read the selection below, which is adapted from the UNAM article. Use context clues and cognates to understand as much as you can.</li>
                             <li>Reflect on the questions about <i>malinchismo</i> in the Discussion section, and if you can, discuss them with a group.</li>
-                            <li>Go back to the selection and identify all of the verbs in the preterite (simple past) tense. When you're ready, click <strong>Reveal</strong> to highlight them.</li>
+                            <li>Go back to the selection and identify all of the verbs in the preterite (simple past) tense. When you're ready, click <strong>Identify Verbs</strong> to highlight all verbs (with preterite verbs highlighted prominently) or <strong>Reveal Translation</strong> for italicized paragraph translations.</li>
                         </ol>
                         <p>Remember:</p>
                         <ul>
@@ -81,8 +75,14 @@
                         <!-- JavaScript will populate this with the speech text -->
                     </div>
 
-                    <div class="button-container" style="text-align: center; margin-top: 1.5rem;">
-                        <button id="revealBtn" class="btn btn-primary" onclick="toggleReveal()">Reveal</button>
+                    <div id="verbLegend" class="verb-legend hidden" aria-live="polite">
+                        <span class="verb-legend-item"><span class="legend-swatch--primary"></span> Lesson focus: Preterite tense</span>
+                        <span class="verb-legend-item"><span class="legend-swatch--secondary"></span> Other verb forms &amp; tenses</span>
+                    </div>
+
+                    <div class="activity-controls">
+                        <button id="revealTranslationBtn" type="button" class="btn btn-mode-toggle" aria-pressed="false" onclick="toggleTranslation()">Reveal Translation</button>
+                        <button id="identifyVerbsBtn" type="button" class="btn btn-mode-toggle" aria-pressed="false" onclick="toggleVerbs()">Identify Verbs</button>
                     </div>
                 </div>
             </div>
@@ -95,6 +95,6 @@
         </div>
     </footer>
 
-    <script src="../js/verb-identification.js"></script>
+    <script src="../js/guided-reading.js"></script>
 </body>
 </html>

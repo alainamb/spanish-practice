@@ -5,13 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sheinbaum Toma de Posesión</title>
     <link href="../css/styles-uwm.css" rel="stylesheet">
-    <style>
-        mark {
-            background-color: var(--uwm-gold);
-            padding: 2px 4px;
-            border-radius: 3px;
-        }
-    </style>
+    <link href="../css/guided-reading.css" rel="stylesheet">
 </head>
 <body>
     <header class="header">
@@ -46,7 +40,7 @@
 
                     <h3>Instructions</h3>
                     <div class="instructions-section">
-                        <p>Watch Sheinbaum's inauguration speech and then identify the present tense conjugated uses of the verb <i>ser</i> and AR verbs in the provided excerpt. When you're ready, you can click Reveal to highlight the conjugated verbs.</p>
+                        <p>Watch Sheinbaum's inauguration speech and then identify the present tense conjugated uses of the verb <i>ser</i> and AR verbs in the provided excerpt. When you're ready, you can click <strong>Reveal Translation</strong> to view italicized paragraph translations or <strong>Identify Verbs</strong> to label all verbs (with present-tense <i>ser</i> highlighted prominently).</p>
                         <p>Remember:</p>
                         <ul>
                             <li>The verb <i>ser</i> means 'to be' and is conjugated in the present tense as: soy, eres, es, somos, sois, son.</li>
@@ -65,8 +59,14 @@
                         <!-- JavaScript will populate this with the speech text -->
                     </div>
 
-                    <div class="button-container" style="text-align: center; margin-top: 1.5rem;">
-                        <button id="revealBtn" class="btn btn-primary" onclick="toggleReveal()">Reveal</button>
+                    <div id="verbLegend" class="verb-legend hidden" aria-live="polite">
+                        <span class="verb-legend-item"><span class="legend-swatch--primary"></span> Lesson focus: Present tense <i>ser</i></span>
+                        <span class="verb-legend-item"><span class="legend-swatch--secondary"></span> Other verbs &amp; tenses</span>
+                    </div>
+
+                    <div class="activity-controls">
+                        <button id="revealTranslationBtn" type="button" class="btn btn-mode-toggle" aria-pressed="false" onclick="toggleTranslation()">Reveal Translation</button>
+                        <button id="identifyVerbsBtn" type="button" class="btn btn-mode-toggle" aria-pressed="false" onclick="toggleVerbs()">Identify Verbs</button>
                     </div>
                 </div>
             </div>
@@ -79,6 +79,6 @@
         </div>
     </footer>
 
-    <script src="../js/verb-identification.js"></script>
+    <script src="../js/guided-reading.js"></script>
 </body>
 </html>

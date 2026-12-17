@@ -14,7 +14,7 @@ async function initializeApp() {
     }
     
     try {
-        const response = await fetch('../data/verb-identification.json');
+        const response = await fetch('../data/guided-reading.json');
         const data = await response.json();
         
         currentActivity = data.activities.find(activity => activity.id === activityId);
