@@ -1,8 +1,8 @@
-// Spanish Commands Practice - Tú, Usted & Ustedes Forms
+// Spanish Commands Practice - Tú, Vos, Usted, Nosotrxs, Vosotrxs & Ustedes Forms
 
 // Global variables
 let currentScenario = null;
-let selectedMode = null; // 'tu', 'usted', or 'ustedes'
+let selectedMode = null; // 'tu', 'vos', 'usted', 'nosotrxs', 'vosotrxs', or 'ustedes'
 let commandsData = [];
 let remainingScenarios = [];
 let isComplete = false;
@@ -12,12 +12,11 @@ async function loadCommandsData() {
     try {
         const response = await fetch('../data/commands.json');
         const data = await response.json();
-        
+
         commandsData = data.commands;
-        
+
         // Initialize the app after data is loaded
         initializeApp();
-        
     } catch (error) {
         console.error('Error loading commands data:', error);
         // Use fallback data if JSON fails to load
@@ -30,31 +29,61 @@ async function loadCommandsData() {
 function useFallbackData() {
     commandsData = [
         {
-            scenario: "Your friend is about to leave for an important job interview but seems nervous.",
-            tú_do_command: "mantén la calma",
-            tú_dont_command: "no dejes que los nervios te ganen",
-            usted_do_command: "mantenga la calma",
-            usted_dont_command: "no deje que los nervios le ganen",
-            ustedes_do_command: "mantengan la calma",
-            ustedes_dont_command: "no dejen que los nervios les ganen"
+            scenario: "Someone you work with is about to leave for an important interview and seems nervous.",
+            ustedes_scenario: "Two colleagues are about to leave for an important presentation and both seem nervous.",
+            nosotrxs_scenario: "You and a coworker are about to go into a high-stakes client meeting and both of you feel nervous.",
+            vosotrxs_scenario: "A group of coworkers is about to leave for an important presentation and all of them seem nervous.",
+            verb_suggestions: "ser",
+            tú_do_command: "sé tranquilo/a/e",
+            tú_dont_command: "no seas nervioso/a/e",
+            usted_do_command: "sea tranquilo/a/e",
+            usted_dont_command: "no sea nervioso/a/e",
+            ustedes_do_command: "sean tranquilos/as/es",
+            ustedes_dont_command: "no sean nerviosos/as/es",
+            vos_do_command: "sé tranquilo/a/e",
+            vos_dont_command: "no seas nervioso/a/e",
+            nosotrxs_do_command: "seamos tranquilos/as/es",
+            nosotrxs_dont_command: "no seamos nerviosos/as/es",
+            vosotrxs_do_command: "sed tranquilos/as/es",
+            vosotrxs_dont_command: "no seáis nerviosos/as/es"
         },
         {
-            scenario: "A family member is rushing out the door without their phone and keys on the table.",
+            scenario: "A family member is rushing out the door and their phone and keys are on the table.",
+            ustedes_scenario: "Two family members are rushing out the door and both of their phones and keys are on the table.",
+            nosotrxs_scenario: "You and your partner are rushing out the door and your phones and keys are still on the table.",
+            vosotrxs_scenario: "Several family members are rushing out the door and their phones and keys are on the table.",
+            verb_suggestions: "do: llevar | don't: olvidar",
             tú_do_command: "lleva tu teléfono y tus llaves",
             tú_dont_command: "no olvides tu teléfono y tus llaves",
             usted_do_command: "lleve su teléfono y sus llaves",
             usted_dont_command: "no olvide su teléfono y sus llaves",
             ustedes_do_command: "lleven sus teléfonos y sus llaves",
-            ustedes_dont_command: "no olviden sus teléfonos y sus llaves"
+            ustedes_dont_command: "no olviden sus teléfonos y sus llaves",
+            vos_do_command: "llevá tu teléfono y tus llaves",
+            vos_dont_command: "no olvides tu teléfono y tus llaves",
+            nosotrxs_do_command: "llevemos nuestros teléfonos y nuestras llaves",
+            nosotrxs_dont_command: "no olvidemos nuestros teléfonos y nuestras llaves",
+            vosotrxs_do_command: "llevad vuestros teléfonos y vuestras llaves",
+            vosotrxs_dont_command: "no olvidéis vuestros teléfonos y vuestras llaves"
         },
         {
-            scenario: "Your roommate is about to put a hot pan directly on the wooden counter.",
-            tú_do_command: "pon la sartén en el salvamanteles",
-            tú_dont_command: "no pongas la sartén en la mesa",
-            usted_do_command: "ponga la sartén en el salvamanteles",
-            usted_dont_command: "no ponga la sartén en la mesa",
-            ustedes_do_command: "pongan la sartén en el salvamanteles",
-            ustedes_dont_command: "no pongan la sartén en la mesa"
+            scenario: "You'd like help putting the clean dishes away in the right place.",
+            ustedes_scenario: "You'd like your roommates to help put the clean dishes away in the right place.",
+            nosotrxs_scenario: "You and your roommate are cleaning the kitchen and need to put the clean dishes away in the right place.",
+            vosotrxs_scenario: "You'd like your housemates to help put the clean dishes away in the right place.",
+            verb_suggestions: "poner",
+            tú_do_command: "pon los platos en el gabinete por favor",
+            tú_dont_command: "no pongas los platos encima de la mesa",
+            usted_do_command: "ponga los platos en el gabinete por favor",
+            usted_dont_command: "no ponga los platos encima de la mesa",
+            ustedes_do_command: "pongan los platos en el gabinete por favor",
+            ustedes_dont_command: "no pongan los platos encima de la mesa",
+            vos_do_command: "poné los platos en el gabinete por favor",
+            vos_dont_command: "no pongas los platos encima de la mesa",
+            nosotrxs_do_command: "pongamos los platos en el gabinete por favor",
+            nosotrxs_dont_command: "no pongamos los platos encima de la mesa",
+            vosotrxs_do_command: "poned los platos en el gabinete por favor",
+            vosotrxs_dont_command: "no pongáis los platos encima de la mesa"
         }
     ];
 }
@@ -62,7 +91,7 @@ function useFallbackData() {
 // Initialize the app
 function initializeApp() {
     console.log('Commands practice app initialized with', commandsData.length, 'scenarios');
-    
+
     // Set initial message
     const scenarioBox = document.getElementById('scenarioBox');
     if (scenarioBox) {
@@ -83,15 +112,15 @@ function shuffleArray(array) {
 // Select practice mode
 function selectMode(mode) {
     selectedMode = mode;
-    
+
     // Update button styles to show selection
     document.querySelectorAll('.category-btn').forEach(btn => {
         btn.classList.remove('selected');
     });
-    
+
     // Find and highlight the clicked button
-    const clickedButton = Array.from(document.querySelectorAll('.category-btn')).find(btn => 
-        btn.getAttribute('onclick').includes(`'${mode}'`)
+    const clickedButton = Array.from(document.querySelectorAll('.category-btn')).find(btn =>
+        btn.getAttribute('onclick') && btn.getAttribute('onclick').includes(`'${mode}'`)
     );
     if (clickedButton) {
         clickedButton.classList.add('selected');
@@ -103,18 +132,32 @@ function selectMode(mode) {
     generateScenario();
 }
 
+// Pick the most appropriate scenario text for the selected mode
+function getScenarioText(scenarioObj, mode) {
+    if (mode === 'ustedes' && scenarioObj.ustedes_scenario) {
+        return scenarioObj.ustedes_scenario;
+    }
+    if (mode === 'nosotrxs' && scenarioObj.nosotrxs_scenario) {
+        return scenarioObj.nosotrxs_scenario;
+    }
+    if (mode === 'vosotrxs' && scenarioObj.vosotrxs_scenario) {
+        return scenarioObj.vosotrxs_scenario;
+    }
+    return scenarioObj.scenario;
+}
+
 // Generate the next scenario from the queue
 function generateScenario() {
     if (!selectedMode) {
         return;
     }
-    
+
     if (commandsData.length === 0) {
         console.error('No commands data available');
         return;
     }
 
-    // If the queue is empty, all scenarios have been shown — celebrate!
+    // If the queue is empty, all scenarios have been shown: celebrate!
     if (remainingScenarios.length === 0) {
         showCompletionMessage();
         return;
@@ -122,20 +165,18 @@ function generateScenario() {
 
     // Draw the next scenario from the front of the queue
     currentScenario = remainingScenarios.shift();
-    
+
     // Display scenario
     const scenarioBox = document.getElementById('scenarioBox');
     if (scenarioBox) {
-        const scenarioText = (selectedMode === 'ustedes' && currentScenario.ustedes_scenario)
-            ? currentScenario.ustedes_scenario
-            : currentScenario.scenario;
+        const scenarioText = getScenarioText(currentScenario, selectedMode);
 
         let scenarioHTML = `
             <p style="font-size: 1.2rem; line-height: 1.6; margin: 0;">
                 <strong>${scenarioText}</strong>
             </p>
         `;
-        
+
         // Add verb suggestions if available
         if (currentScenario.verb_suggestions) {
             scenarioHTML += `
@@ -144,10 +185,10 @@ function generateScenario() {
                 </p>
             `;
         }
-        
+
         scenarioBox.innerHTML = scenarioHTML;
     }
-    
+
     // Reset answer section to placeholder
     const answerBox = document.getElementById('answerBox');
     if (answerBox) {
@@ -155,48 +196,65 @@ function generateScenario() {
     }
 }
 
+// Normalize strings for accurate comparison (case-insensitive, trimmed)
+function normalizeCommand(str) {
+    return (str || '').trim().toLowerCase();
+}
+
 // Show answer function
 function showAnswer(isPositive) {
     if (!currentScenario || !selectedMode) {
         return;
     }
-    
+
     let commandText;
     let commandType;
-    
-    // Determine which command to show based on mode and positive/negative
+    let comparisonNote = '';
+
     if (selectedMode === 'tu') {
-        if (isPositive) {
-            commandText = currentScenario.tú_do_command;
-            commandType = 'Tú — Affirmative Command';
+        commandText = isPositive ? currentScenario.tú_do_command : currentScenario.tú_dont_command;
+        commandType = isPositive ? 'Tú – Affirmative Command' : 'Tú – Negative Command';
+    } else if (selectedMode === 'vos') {
+        commandText = isPositive ? currentScenario.vos_do_command : currentScenario.vos_dont_command;
+        const tuCommand = isPositive ? currentScenario.tú_do_command : currentScenario.tú_dont_command;
+        commandType = isPositive ? 'Vos – Affirmative Command' : 'Vos – Negative Command';
+
+        if (normalizeCommand(commandText) === normalizeCommand(tuCommand)) {
+            comparisonNote = `Same as Tú (${tuCommand})`;
         } else {
-            commandText = currentScenario.tú_dont_command;
-            commandType = 'Tú — Negative Command';
+            comparisonNote = `Different from Tú (Tú: "${tuCommand}")`;
         }
     } else if (selectedMode === 'usted') {
-        if (isPositive) {
-            commandText = currentScenario.usted_do_command;
-            commandType = 'Usted — Affirmative Command';
-        } else {
-            commandText = currentScenario.usted_dont_command;
-            commandType = 'Usted — Negative Command';
-        }
+        commandText = isPositive ? currentScenario.usted_do_command : currentScenario.usted_dont_command;
+        commandType = isPositive ? 'Usted – Affirmative Command' : 'Usted – Negative Command';
+    } else if (selectedMode === 'nosotrxs') {
+        commandText = isPositive ? currentScenario.nosotrxs_do_command : currentScenario.nosotrxs_dont_command;
+        commandType = isPositive ? 'Nosotrxs – Affirmative Command' : 'Nosotrxs – Negative Command';
+    } else if (selectedMode === 'vosotrxs') {
+        commandText = isPositive ? currentScenario.vosotrxs_do_command : currentScenario.vosotrxs_dont_command;
+        commandType = isPositive ? 'Vosotrxs – Affirmative Command' : 'Vosotrxs – Negative Command';
     } else { // ustedes
-        if (isPositive) {
-            commandText = currentScenario.ustedes_do_command;
-            commandType = 'Ustedes — Affirmative Command';
-        } else {
-            commandText = currentScenario.ustedes_dont_command;
-            commandType = 'Ustedes — Negative Command';
-        }
+        commandText = isPositive ? currentScenario.ustedes_do_command : currentScenario.ustedes_dont_command;
+        commandType = isPositive ? 'Ustedes – Affirmative Command' : 'Ustedes – Negative Command';
     }
-    
+
     // Capitalize first letter of command
-    const capitalizedCommand = commandText.charAt(0).toUpperCase() + commandText.slice(1);
-    
+    const capitalizedCommand = commandText
+        ? commandText.charAt(0).toUpperCase() + commandText.slice(1)
+        : '';
+
     // Show answer in answer box
     const answerBox = document.getElementById('answerBox');
     if (answerBox) {
+        let extraHTML = '';
+        if (comparisonNote) {
+            extraHTML = `
+                <p style="margin-top: 0.35rem; margin-bottom: 0; color: #444; font-size: 0.95rem;">
+                    <strong>Tú comparison:</strong> ${comparisonNote}
+                </p>
+            `;
+        }
+
         answerBox.innerHTML = `
             <p style="font-size: 1.2rem; line-height: 1.6; margin: 0;">
                 <strong>${capitalizedCommand}</strong>
@@ -204,6 +262,7 @@ function showAnswer(isPositive) {
             <p style="margin-top: 0.5rem; margin-bottom: 0; font-style: italic; color: #666; font-size: 1rem;">
                 <strong>Command Type:</strong> ${commandType}
             </p>
+            ${extraHTML}
         `;
     }
 }
