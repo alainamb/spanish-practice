@@ -1,0 +1,411 @@
+{
+  "activities": [
+    {
+      "id": "set-the-table",
+      "title": "Armar la escena: Poner la mesa",
+      "subtitle": "Follow imperative tú commands to decorate and set each table scene in Canva, then share your design choices.",
+      "canvaTemplateUrl": "https://canva.link/q9uvzok1d4iflsv",
+      "canvaFileName": "SpanishPractice_SetTheTable",
+      "canvaNotes": "Click 'Open Canva Template' and make your own copy so you don't edit the master background. Search Canva Elements for free/unwatermarked stickers to put on the background, and when you're finished, download as PNG or JPG to share.",
+      "vocabFocus": [
+        "la copa",
+        "los cubiertos",
+        "la cuchara",
+        "el cuchillo",
+        "el florero",
+        "la mesa",
+        "el plato",
+        "la servilleta",
+        "el suelo",
+        "la taza",
+        "el tazón",
+        "el tenedor",
+        "el vaso",
+        "poner la mesa",
+        "quitar la mesa",
+        "el comedor",
+        "la sala",
+        "la sobremesa",
+        "el jardín",
+        "el balcón"
+      ],
+      "sharingPrompt": {
+        "title": "Show & Tell: Comparte tus decisiones de diseño",
+        "instructions": "Ahora, descarga tu imagen de Canva y busca a un compañero o grupo pequeño para mostrarla. Explica por qué elegiste ciertos elementos, qué añadiste o adaptaste, y qué detalles reflejan tu vida real.",
+        "examples": [
+          "Escogí este plato verde porque es mi color favorito. (Para una instrucción como 'Pon un plato en la mesa para ti mismx')",
+          "Decidí colocar un gato porque yo tengo uno. (Para una instrucción como 'Coloca una mascota en la escena')",
+          "En mi familia somos cinco personas, los padres, nuestros hijos y nuestro bebé, así que puse un biberón en la mesa como el vaso del bebé. (Para una instrucción como 'Pon un vaso en la mesa para cada persona con la que cenas')"
+        ]
+      },
+      "modes": [
+        {
+          "id": "solo",
+          "label": "Cena frente a la tele",
+          "spanishLabel": "Para una persona",
+          "summary": "What it looks like when you eat watching tv after work.",
+          "steps": [
+            {
+              "es": "Pon tu plato en el centro de la mesa con lo que vas a comer.",
+              "en": "Put your plate in the center of the table with whatever you're going to eat.",
+              "vocab": "el plato, la mesa"
+            },
+            {
+              "es": "Pon los cubiertos que necesitarás para comer en la mesa.",
+              "en": "Put the silverware that you'll need to eat your meal on the table.",
+              "vocab": "los cubiertos, el tenedor, el cuchillo, la cuchara"
+            },
+            {
+              "es": "Pon algo que te guste beber en la mesa, como un refresco o agua.",
+              "en": "Get something you like to drink on the table, like a soda or water.",
+              "vocab": "el vaso (de agua), la copa (de vino)"
+            },
+            {
+              "es": "Dobla una servilleta y ponla encima de la mesa donde sea fácil de alcanzar.",
+              "en": "Fold a napkin and put it on top of the table where it's easy to reach.",
+              "vocab": "la servilleta, doblar"
+            },
+            {
+              "es": "Coloca una mesita para más cosas en la sala al lado de la mesa.",
+              "en": "Place a small side table for extra things in the livingroom next to the table.",
+              "vocab": "la mesita, la sala"
+            },
+            {
+              "es": "Pon un tazón con una de tus botanas favoritas en la mesita.",
+              "en": "ut a bowl of one of your favorite snacks on the small side table.",
+              "vocab": "el tazón, la mesita"
+            },
+            {
+              "es": "Añade una taza para café o té en la mesita junto con un postrecito.",
+              "en": "Add a mug/cup for coffee or tea on the small side table along with a little dessert.",
+              "vocab": "la taza"
+            },
+            {
+              "es": "Agrega algo para ver o leer mientras comes (como un libro o una serie en la pantalla).",
+              "en": "Add something to watch or read while eating (like a book or a show on the screen).",
+              "vocab": "la sala"
+            },
+            {
+              "es": "Pon una lámpara o enciende una luz suave cerca del espacio.",
+              "en": "Put a lamp or turn on a soft light near the space.",
+              "vocab": "la lámpara, encender"
+            },
+            {
+              "es": "Ensucia el espacio con una servilleta tirada o cubiertos en el suelo.",
+              "en": "Mess up the space with a dropped napkin or silverware on the floor.",
+              "vocab": "ensuciar, la servilleta, los cubiertos, el tenedor, el cuchillo, la cuchara, el suelo"
+            }
+          ]
+        },
+        {
+          "id": "romantic",
+          "label": "Una cena romántica",
+          "spanishLabel": "Para dos personas",
+          "summary": "Set the mood with your table for two.",
+          "steps": [
+            {
+              "es": "En el comedor, pon unas rosas en un florero sobre la mesa y cuelga algo de arte en la pared.",
+              "en": "In the dining room, put some roses in a vase on the table and hang some art on the wall.",
+              "vocab": "el comedor, el florero, la mesa, un cartel, una pintura, un cuadro, la pared"
+            },
+            {
+              "es": "Pon dos copas para brindar, junto con una botella de algo con lo que puedas brindar (como agua con gas).",
+              "en": "Put two glasses for toasting, along with a bottle of something you can cheers with (like sparkling water).",
+              "vocab": "las copas"
+            },
+            {
+              "es": "Agrega algo de música, como una radio para escuchar, un tocadiscos o unas bocinas que se puedan conectar a tu lista de reproducción, y muestra de alguna manera qué está sonando.",
+              "en": "Add some music, like a radio to listen to, a record player, or some speakers that can be hooked up to your playlist. Show us somehow what's playing.",
+              "vocab": "la radio, el tocadiscos, las bocinas"
+            },
+            {
+              "es": "Pon unas aceitunas en un tazón sobre la mesa, junto con palillos para servir y dos platos pequeños para comer.",
+              "en": "Put some olives in a bowl on the table, along with toothpicks for serving, and two small plates to eat from.",
+              "vocab": "el tazón, los palillos, los platos pequeños"
+            },
+            {
+              "es": "Agrega dos vasos con agua además de las copas.",
+              "en": "Add two water glasses in addition to the stemmed glasses.",
+              "vocab": "los vasos, las copas"
+            },
+            {
+              "es": "Pon dos juegos de cubiertos, incluyendo un tenedor de ensalada y una cuchara de postre, frente a frente en la mesa.",
+              "en": "Put two sets of silverware, including a salad fork and a dessert spoon, facing each other on the table.",
+              "vocab": "los cubiertos, un cuchillo, el tenedor de ensalada, la cuchara de postre"
+            },
+            {
+              "es": "Sirve dos ensaladas en platos para ensalada y luego el plato fuerte.",
+              "en": "Set out two salads on salad plates.",
+              "vocab": "los platos para ensalada, el plato fuerte"
+            },
+            {
+              "es": "Pon dos bebidas de postre en la mesa, lo que hayas decidido tomar y lo que quiera tu invitado, y sirve chocolate como postre.",
+              "en": "Put two dessert drinks on the table, whatever you decided to have and whatever your guest wanted, and serve some chocolate for dessert.",
+              "vocab": "la taza de espresso, la copa flauta, la copa de martini, la copa de jerez, la copa de cóctel, el vaso de whisky"
+            },
+            {
+              "es": "Invita a tu invitado al balcón o al jardín para ver las estrellas y seguir disfrutando del postre.",
+              "en": "Invite your guest to the balcony or the garden to look at the stars and continue enjoying dessert.",
+              "vocab": "el balcón, el jardín"
+            },
+            {
+              "es": "Finalmente, cuelga unas cortinas para tener un poco más de privacidad y enciende unas velas.",
+              "en": "Finally, hang some curtains so you can have a little more privacy and light some candles.",
+              "vocab": "las cortinas, las velas, encender"
+            }
+          ]
+        },
+        {
+          "id": "potluck",
+          "label": "Comida potluck",
+          "spanishLabel": "Compartida en grupo",
+          "summary": "Plan a meal among friends, your extended family or your coworkers.",
+          "steps": [
+            {
+              "es": "Decora la pared con banderas de colores, una guirnalda o luces navideñas.",
+              "en": "Decorate the wall with some colorful flags, a banner, or Christmas lights.",
+              "vocab": "la pared, las banderas, la guirnalda, las luces navideñas"
+            },
+            {
+              "es": "Haz una pila de platos desechables de papel en un extremo de la mesa.",
+              "en": "Make a stack of paper plates at one end of the table.",
+              "vocab": "los platos desechables, los platos de papel"
+            },
+            {
+              "es": "Coloca un vaso o recipiente con cubiertos de plástico: tenedores, cucharas y cuchillos.",
+              "en": "Place a cup or container with plastic utensils: forks, spoons, and knives.",
+              "vocab": "los cubiertos de plástico, el tenedor, la cuchara, el cuchillo"
+            },
+            {
+              "es": "Pon un montón de servilletas cerca de la comida.",
+              "en": "Put a stack of napkins near the food.",
+              "vocab": "las servilletas"
+            },
+            {
+              "es": "Agrega dos o tres platos para servir con las guarniciones y las cucharas grandes para servirlas.",
+              "en": "Add two or three serving dishes with side dishes and big serving spoons.",
+              "vocab": "los platos para servir, los platones, las charolas, los tazones grandes"
+            },
+            {
+              "es": "Agrega dos recipientes tapados para servir los guisados para que la comida caliente no se enfríe.",
+              "en": "Add some covered serving containers to serve hot dishes so that the hot food doesn't get cold.",
+              "vocab": "unos recipientes tapados"
+            },
+            {
+              "es": "Pon un tazón de ponche, jarras de agua del día o una cafetera grande con café de olla, las bebidas que quieras tener.",
+              "en": "Add a bowl of punch, pitchers of the agua del dá, or a large coffee pot with café de olla, whatever drinks you want to have.",
+              "vocab": "un tazón de ponche, unas jarras, una cafetera"
+            },
+            {
+              "es": "Pon etiquetas o notas para indicar qué trajo cada quien.",
+              "en": "Put labels or notes to show who brought what.",
+              "vocab": "las etiquetas, las notas"
+            },
+            {
+              "es": "Coloca un bote de basura cerca para recoger los platos usados.",
+              "en": "Place a trash can nearby to collect the used plates.",
+              "vocab": "un bote de basura, los platos usados"
+            },
+            {
+              "es": "Agrega recuerdos de fiesta para los niños, como brujitas pop pop, burbujas, luces de estrella o una piñata.",
+              "en": "Add some party favors for the kids, like party snappers, bubbles, sparklers, or a piñata.",
+              "vocab": "los recuerdos de fiesta"
+            }
+          ]
+        },
+        {
+          "id": "picnic",
+          "label": "Pícnic en la playa",
+          "spanishLabel": "Relax en grupo",
+          "summary": "Picture a picnic on the beach eating over the sand and under a big umbrella.",
+          "steps": [
+            {
+              "es": "Extiende una alfombra, una cobija o unas toallas sobre la arena.",
+              "en": "Spread a rug, blanket, or some towels over the sand.",
+              "vocab": "el suelo"
+            },
+            {
+              "es": "Acomoda la hielera y una parrilla pequeña o una fogata para cocinar.",
+              "en": "Set up the cooler and a small grill or bonfire for cooking.",
+              "vocab": "la hielera, la parrilla, la fogata"
+            },
+            {
+              "es": "Pon platos resistentes o de colores para el grupo.",
+              "en": "Put sturdy or colorful plates for the group.",
+              "vocab": "los platos resistentes, los platos de colores, el grupo"
+            },
+            {
+              "es": "Añade tenedores, cucharas y cuchillos encima de unas servilletas para que la gente los pueda tomar fácilmente.",
+              "en": "Add forks, spoons, and knives on top of napkins so people can easily grab them.",
+              "vocab": "los tenedores, las cucharas, los cuchillos, las servilletas"
+            },
+            {
+              "es": "Coloca vasos con tapa o de plástico para evitar derrames.",
+              "en": "Place cups with lids or plastic cups to avoid spills.",
+              "vocab": "los vasos con tapa, los vasos de plástico, los derrames"
+            },
+            {
+              "es": "Agrega tazones con fruta, ensalada fría y papas o totopos en el centro para compartir.",
+              "en": "Add bowls with fruit, cold salad, and chips in the center to share.",
+              "vocab": "los tazones"
+            },
+            {
+              "es": "Sirve hot dogs, hamburguesas o champiñones asados en un recipiente junto con una espátula o unas pinzas para que la gente se sirva.",
+              "en": "Set out grilled hot dogs, hamburgers, or mushrooms in a container along with a spatula or tongs people can serve themselves with.",
+              "vocab": "un recipiente, la espátula, las pinzas"
+            },
+            {
+              "es": "Pon un termo y unas tazas para café o chocolate caliente en una esquina, y prepara unas brochetas para asar malvaviscos en la fogata.",
+              "en": "Put a thermos and some mugs for coffee or hot chocolate in a corner, and set up some skewers for roasting marshmallows over the fire.",
+              "vocab": "el termo, las tazas"
+            },
+            {
+              "es": "Incluye una mascota o un animal cerca de la mesa.",
+              "en": "Include a pet or an animal near the table.",
+              "vocab": "la mesa"
+            },
+            {
+              "es": "Coloca un basurero para sacar la basura al terminar y no tirar basura en la playa.",
+              "en": "Place a trash can to take out the trash when finished and not litter.",
+              "vocab": "el basurero"
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "label": "La mesa familiar",
+          "spanishLabel": "Vida cotidiana en casa",
+          "summary": "Everyday around the house, everyone has a seat, and there are some great staples on the table.",
+          "steps": [
+            {
+              "es": "Pon un plato para cada persona de la familia.",
+              "en": "Put a plate for each person in the family.",
+              "vocab": "el plato"
+            },
+            {
+              "es": "Coloca un vaso para cada comensal (adapta el del bebé si hay uno).",
+              "en": "Place a glass for each diner (adapt the baby's if there is one).",
+              "vocab": "el vaso, un comensal"
+            },
+            {
+              "es": "Pon un tenedor y una cuchara junto a cada plato.",
+              "en": "Put a fork and a spoon next to each plate.",
+              "vocab": "el tenedor, una cuchara"
+            },
+            {
+              "es": "Añade un cuchillo para cada adulto.",
+              "en": "Add a knife for each adult.",
+              "vocab": "la cuchara"
+            },
+            {
+              "es": "Reparte servilletas para todos en la mesa.",
+              "en": "Hand out napkins for everyone at the table.",
+              "vocab": "repartire, unas servilleta"
+            },
+            {
+              "es": "Pon una taza para el café de los adultos y otros vasos para leche.",
+              "en": "Put a mug for the adults' coffee and another for milk.",
+              "vocab": "la taza, los vasos"
+            },
+            {
+              "es": "Añade una silla extra o una silla alta para niños.",
+              "en": "Add an extra chair or a high chair for kids.",
+              "vocab": "la silla, la mesa"
+            },
+            {
+              "es": "Coloca una mascota cerca de la mesa esperando sobras.",
+              "en": "Place a pet near the table waiting for scraps.",
+              "vocab": "ensuciar, sobras"
+            },
+            {
+              "es": "Pon un plato grande para servir en el centro con una comida típica.",
+              "en": "Put a large serving plate in the center with a typical meal.",
+              "vocab": "poner la mesa"
+            },
+            {
+              "es": "Deja un trapo listo para limpiar la mesa y cualquier derrame pequeño.",
+              "en": "Leave a cloth ready to clean up the table and any small spills.",
+              "vocab": "el trapo, limpiar la mesa"
+            }
+          ]
+        },
+        {
+          "id": "restaurant",
+          "label": "En el restaurante",
+          "spanishLabel": "Una mesa para el grupo",
+          "summary": "For those time that you don't feel like cooking and you want to go out.",
+          "steps": [
+            {
+              "es": "Pon un mantel sobre la mesa y agrega una lámpara de mesa o una vela pequeña.",
+              "en": "Put a tablecloth on the table, and add a table lamp or small candle.",
+              "vocab": "el mantel, la mesa, la lámpara de mesa, la vela"
+            },
+            {
+              "es": "Pon un menú o una tarjeta de mesa en el centro.",
+              "en": "Put a menu or a table card in the center.",
+              "vocab": "los platos"
+            },
+            {
+              "es": "Pon una jarra de agua y luego un vaso de agua para cada persona en la mesa.",
+              "en": "Put a water pitcher and then a water glass for each person on the table.",
+              "vocab": "la jarra, el vaso"
+            },
+            {
+              "es": "Coloca platos para entradas, servilletas y cubiertos para cada persona.",
+              "en": "Set appetizer plates, napkins, and silverware for each person.",
+              "vocab": "los platos para entradas, las servilletas, los cubiertos"
+            },
+            {
+              "es": "Trae una canasta de pan, unos totopos con salsa o cualquier entrada ligera de la casa.",
+              "en": "Bring a basket of bread, some chips and salsa, or whatever light starter is on the house.",
+              "vocab": "la canasta, de la casa"
+            },
+            {
+              "es": "Pon tu platillo favorito para compartir en el centro de la mesa.",
+              "en": "Put your favorite dish to share in the middle of the table.",
+              "vocab": "el platillo"
+            },
+            {
+              "es": "Sirve los demás favoritos que la mesa va a comer y tomar.",
+              "en": "Serve whatever other go-to's that the party will have to eat and drink.",
+              "vocab": "la mesa"
+            },
+            {
+              "es": "Lleva unos vasos extra para rellenar a la mesa; estás ocupado, así que no tienes tiempo de quitar los vasos usados.",
+              "en": "Bring some refill glasses to the table. You're busy, so you don't have time to clear the old glasses.",
+              "vocab": "los vasos, quitar la mesa"
+            },
+            {
+              "es": "Deja o avienta unas servilletas usadas sobre la mesa cuando termines.",
+              "en": "Throw some used napkins on the table when you're done.",
+              "vocab": "las servilletas usadas, la sobremesa"
+            },
+            {
+              "es": "Finalmente, coloca una servilleta doblada en el suelo como si se hubiera caído.",
+              "en": "Finally, place a folded napkin on the floor as if it had fallen.",
+              "vocab": "una servilleta doblada, el suelo"
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "paragraphs": [
+          "Eating is an everyday activity and there are a lot of occasions on which we set the table to eat, and often just as much happens afterward during \"la sobremesa\", the tradition of staying at the table to talk after the meal. In this activity, learn common vocabulary by following instructions to set the table for different occasions",
+          "This activity uses a Canva template of a starting background for each practice mode. Make a copy of the template for yourself, and then follow the instructions by placing \"stickers\" onto the background. For example, if the instructions say \"Pon una servilleta en la mesa,\" search elements for a napkin graphic that you like and put that on the table.",
+          "You can get creative with the activity. If you'd prefer to make your own background in Canva, use a simple PowerPoint slide to make a more minimalistic design, or draw something up with professional tools.",
+          "When you get done with the to-do list for whatever place setting scenario you're working on, share a copy of the picture you made with the group, explaining your choices."
+        ],
+        "exampleLabel": "For example:",
+        "examples": [
+          "Escogí este plato verde porque es mi color favorito.",
+          "Decidí colocar un gato porque yo tengo uno.",
+          "Mi familia tiene cinco personas —los padres, nuestros chicos y nuestro bebé—, entonces puse un baby bottle on the table as the baby's glass (para una orden como \"Pon un vaso en la mesa para cada persona con la que cenas\")."
+        ]
+      },
+      "introImage": {
+        "src": "../images/ForYourself.svg",
+        "alt": "Set the table for yourself background scene with a table, chair, rug, and TV"
+      }
+    }
+  ]
+}

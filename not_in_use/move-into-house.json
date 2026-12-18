@@ -1,0 +1,133 @@
+{
+  "activities": [
+    {
+      "id": "move-into-the-house",
+      "title": "La mudanza: Canva Scene Activity",
+      "subtitle": "Starter template for future house lessons using the same reusable JS and JSON architecture.",
+      "canvaTemplateUrl": "https://canva.link/REPLACE_WITH_MUDANZA_LINK",
+      "canvaFileName": "SpanishPractice_Mudanza",
+      "canvaNotes": "Replace this placeholder link with your Canva template link when ready.",
+      "vocabFocus": [
+        "mudarse",
+        "la vivienda",
+        "la cocina",
+        "el dormitorio",
+        "los muebles",
+        "la cama",
+        "el sofá",
+        "el refrigerador",
+        "hacer la cama",
+        "limpiar la casa"
+      ],
+      "sharingPrompt": {
+        "title": "Show & Tell: Comparte tu mudanza",
+        "instructions": "Muestra tu escena a un compañero y explica qué pusiste primero, qué cambiaste de lugar y por qué.",
+        "examples": [
+          "Puse el sofá en la sala porque hay mucha luz.",
+          "Decidí organizar la cocina primero para poder cocinar."
+        ]
+      },
+      "modes": [
+        {
+          "id": "move-in",
+          "label": "Move into the house",
+          "spanishLabel": "Mudarse a la casa",
+          "summary": "Unpack boxes and place major furniture in the right rooms.",
+          "steps": [
+            {
+              "es": "Pon el sofá y una alfombra en la sala.",
+              "en": "Put the sofa and a rug in the living room.",
+              "vocab": "el sofá, la alfombra, la sala"
+            },
+            {
+              "es": "Coloca la cama y una mesita de noche en el dormitorio.",
+              "en": "Place the bed and a nightstand in the bedroom.",
+              "vocab": "la cama, la mesita de noche, el dormitorio"
+            },
+            {
+              "es": "Pon el refrigerador y la estufa en la cocina.",
+              "en": "Put the refrigerator and stove in the kitchen.",
+              "vocab": "el refrigerador, la estufa, la cocina"
+            },
+            {
+              "es": "Añade una lámpara cerca de la entrada.",
+              "en": "Add a lamp near the entrance.",
+              "vocab": "la lámpara, la entrada"
+            },
+            {
+              "es": "Pon un cuadro en la pared del comedor.",
+              "en": "Put a picture on the dining room wall.",
+              "vocab": "el cuadro, la pared, el comedor"
+            }
+          ]
+        },
+        {
+          "id": "organize-kitchen",
+          "label": "Organize the kitchen",
+          "spanishLabel": "Organizar la cocina",
+          "summary": "Arrange appliances, dishes, and daily essentials.",
+          "steps": [
+            {
+              "es": "Pon la cafetera y la tostadora cerca del mostrador.",
+              "en": "Put the coffee maker and toaster near the counter.",
+              "vocab": "la cafetera, la tostadora"
+            },
+            {
+              "es": "Coloca los platos y las tazas en el estante o armario.",
+              "en": "Place the plates and cups on the shelf or in the cabinet.",
+              "vocab": "el plato, la taza, el estante, el armario"
+            },
+            {
+              "es": "Deja el lavaplatos y el horno de microondas listos.",
+              "en": "Leave the dishwasher and microwave ready.",
+              "vocab": "el lavaplatos, el horno de microondas"
+            },
+            {
+              "es": "Pon un bote para sacar la basura cerca de la puerta.",
+              "en": "Put a bin to take out the trash near the door.",
+              "vocab": "sacar la basura"
+            },
+            {
+              "es": "Añade una planta o un paño para limpiar.",
+              "en": "Add a plant or a cloth to clean.",
+              "vocab": "lavar los platos"
+            }
+          ]
+        },
+        {
+          "id": "clean-bedroom",
+          "label": "Clean up the bedroom",
+          "spanishLabel": "Limpiar el dormitorio",
+          "summary": "Make the bed, clear clutter, and set up a calm space.",
+          "steps": [
+            {
+              "es": "Haz la cama y acomoda la almohada y la manta.",
+              "en": "Make the bed and arrange the pillow and blanket.",
+              "vocab": "hacer la cama, la almohada, la manta"
+            },
+            {
+              "es": "Guarda la ropa en el armario o en la cómoda.",
+              "en": "Put clothes away in the closet or dresser.",
+              "vocab": "el armario, la cómoda"
+            },
+            {
+              "es": "Corre las cortinas para dejar entrar la luz.",
+              "en": "Draw the curtains to let the light in.",
+              "vocab": "las cortinas, la luz"
+            },
+            {
+              "es": "Quita el polvo de la mesita de noche.",
+              "en": "Dust the nightstand.",
+              "vocab": "quitar el polvo, la mesita de noche"
+            },
+            {
+              "es": "Pasa la aspiradora por la alfombra.",
+              "en": "Vacuum the rug.",
+              "vocab": "pasar la aspiradora, la alfombra"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
