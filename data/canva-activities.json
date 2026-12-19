@@ -415,10 +415,7 @@
       "canvaFileName": "SpanishPractice_LaMudanza",
       "canvaNotes": "Click 'Open Canva Template' and make your own copy so you don't edit the master background. Search Canva Elements for free/unwatermarked stickers to place furniture and appliances, and download as PNG or JPG when finished.",
       "vocabFocus": [
-        "la vivienda", "mudarse",
-        "el balcón", "la cocina", "el comedor", "el dormitorio", "la entrada", "la escalera", "el garaje", "el jardín", "la oficina", "el pasillo", "el patio", "la sala", "el sótano",
-        "la alfombra", "la almohada", "el armario", "el cartel", "la cómoda", "las cortinas", "el cuadro", "el estante", "la lámpara", "la luz", "la manta", "la mesita", "la mesita de noche", "los muebles", "la pared", "la pintura", "el sillón", "el sofá",
-        "la cafetera", "la estufa", "el congelador", "el electrodoméstico", "el horno (de microondas)", "la lavadora", "el lavaplatos", "el refrigerador", "la secadora", "la tostadora"
+        "la vivienda", "mudarse", "amueblar", "los muebles", "la alfombra", "la almohada", "el armario", "el balcón", "la cafetera", "la cama", "la cobija", "la cocina", "el comedor", "la cómoda", "el congelador", "el dormitorio", "el electrodoméstico", "la entrada", "la escalera, las escaleras", "el escritorio", "la estufa", "el horno (de microondas)", "el jardín", "la lámpara", "la lavadora", "el lavaplatos", "la luz", "la manta", "la mesa", "la oficina", "la pared", "el pasillo", "el patio", "el piso", "el refrigerador", "la sala", "la secadora", "la silla", "el sofá", "la tostadora"
       ],
       "sharingPrompt": {
         "title": "Show & Tell: Comparte tus decisiones de layout",
@@ -440,7 +437,7 @@
             { "es": "Arma tu cocineta con un refrigerador pequeño.", "en": "Set up your kitchenette area with a mini-fridge.", "vocab": "la cocina, el refrigerador" },
             { "es": "Mueve tu horno de microondas y una tetera eléctrica a la cocineta.", "en": "Move your microwave and an electric kettle into the kitchenette.", "vocab": "la cocina, el horno (de microondas)" },
             { "es": "Mete un sofá cama donde puedas descansar y dormir.", "en": "Move in your sofa bed that you'll relax and sleep on.", "vocab": "el sofá, la cama, el dormitorio" },
-            { "es": "Desempaca tu cobija o manta y dos almohadas.", "en": "Unpack your blanket and two pillows.", "vocab": "la, cobija, la manta, las almohadas" },
+            { "es": "Desempaca tu cobija o manta y dos almohadas.", "en": "Unpack your blanket and two pillows.", "vocab": "la cobija, la manta, las almohadas" },
             { "es": "Agrega un armario para tu ropa.", "en": "Add an armario for your clothes.", "vocab": "el armario" },
             { "es": "Añade una mesa pequeña multiusos y dos sillas para comer y trabajar.", "en": "Add a small multipurpose table and two chairs for eating and working.", "vocab": "la mesa, las sillas, el comedor, la oficina" },
             { "es": "Coloca una mesita en una esquina con una televisión.", "en": "Add an end table in a corner with a television.", "vocab": "la mesita, la sala" },
@@ -461,7 +458,7 @@
             { "es": "Acomoda la cama, una cómoda y una mesita de noche en el dormitorio.", "en": "Arrange the bed, a dresser, and a nightstand in the bedroom.", "vocab": "el dormitorio, la cómoda, la mesita de noche" },
             { "es": "Marca los lugares donde piensas colgar cuadros o pinturas en la pared.", "en": "Mark the spots where you plan to hang pictures or paintings on the wall.", "vocab": "el cuadro, la pintura, la pared" },
             { "es": "Pon una lámpara junto a la cama para leer.", "en": "Put a lamp next to the bed for reading.", "vocab": "la lámpara" },
-            { "es": "Amuebla el balcón que da al dormitorio con sillas y una mesita.", "en": "Furnish the balcony off the bedroom with chairs and a small table.", "vocab": "el balcón, la mesita, las sillas" },
+            { "es": "Amuebla el balcón que da al dormitorio con sillas y una mesita.", "en": "Furnish the balcony off the bedroom with chairs and a small table.", "vocab": "amueblar, el balcón, la mesita, las sillas" },
             { "es": "Saca una cobija o una manta extra para las noches frescas.", "en": "Bring out an extra blanket for cool nights.", "vocab": "la cobija, la manta" },
             { "es": "Agrega una planta en el exterior para darle vida al balcón.", "en": "Add a plant outside to liven up the balcony.", "vocab": "el balcón" }
           ]
