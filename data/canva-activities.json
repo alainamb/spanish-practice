@@ -406,6 +406,123 @@
         "src": "../images/ForYourself.svg",
         "alt": "Set the table for yourself background scene with a table, chair, rug, and TV"
       }
+    },
+    {
+      "id": "la-mudanza",
+      "title": "Armar la escena: La mudanza",
+      "subtitle": "Follow imperative tú commands to furnish and move into each home in Canva, then explain your layout choices.",
+      "canvaTemplateUrl": "https://canva.link/fao3ewzuewzo6bm",
+      "canvaFileName": "SpanishPractice_LaMudanza",
+      "canvaNotes": "Click 'Open Canva Template' and make your own copy so you don't edit the master background. Search Canva Elements for free/unwatermarked stickers to place furniture and appliances, and download as PNG or JPG when finished.",
+      "vocabFocus": [
+        "la vivienda", "mudarse",
+        "el balcón", "la cocina", "el comedor", "el dormitorio", "la entrada", "la escalera", "el garaje", "el jardín", "la oficina", "el pasillo", "el patio", "la sala", "el sótano",
+        "la alfombra", "la almohada", "el armario", "el cartel", "la cómoda", "las cortinas", "el cuadro", "el estante", "la lámpara", "la luz", "la manta", "la mesita", "la mesita de noche", "los muebles", "la pared", "la pintura", "el sillón", "el sofá",
+        "la cafetera", "la estufa", "el congelador", "el electrodoméstico", "el horno (de microondas)", "la lavadora", "el lavaplatos", "el refrigerador", "la secadora", "la tostadora"
+      ],
+      "sharingPrompt": {
+        "title": "Show & Tell: Comparte tus decisiones de layout",
+        "instructions": "Descarga tu imagen de Canva y compártela con un compañero o grupo pequeño. Explica qué cupo, qué se quedó afuera, cómo organizaste los cuartos y qué refleja tu estilo de vida.",
+        "examples": [
+          "Puse la alfombra un poco más hacia un lado para marcar mejor la diferencia entre la sala y la cocineta.",
+          "Dejé el sillón afuera en el pasillo del departamento porque no cabe por la puerta.",
+          "En la casa pequeña puse la cocina en el piso con patio-balcón para tener una vista y poder cenar afuera fácilmente, y dejé el jardín para convivir."
+        ]
+      },
+      "modes": [
+        {
+          "id": "studio",
+          "label": "Departamento estudio",
+          "spanishLabel": "Solo lo esencial",
+          "summary": "Floor plan of a compact studio where only the essentials fit, and one oversized piece doesn't make it past the door.",
+          "steps": [
+            { "es": "Pon una alfombra en el suelo para delimitar el espacio principal.", "en": "Put an area rug down on the floor.", "vocab": "la alfombra, el suelo" },
+            { "es": "Arma tu cocineta con un refrigerador pequeño.", "en": "Set up your kitchenette area with a mini-fridge.", "vocab": "la cocina, el refrigerador" },
+            { "es": "Mueve tu horno de microondas y una tetera eléctrica a la cocineta.", "en": "Move your microwave and an electric kettle into the kitchenette.", "vocab": "la cocina, el horno (de microondas)" },
+            { "es": "Mete un sofá cama donde puedas descansar y dormir.", "en": "Move in your sofa bed that you'll relax and sleep on.", "vocab": "el sofá, la cama, el dormitorio" },
+            { "es": "Desempaca tu cobija o manta y dos almohadas.", "en": "Unpack your blanket and two pillows.", "vocab": "la, cobija, la manta, las almohadas" },
+            { "es": "Agrega un armario para tu ropa.", "en": "Add an armario for your clothes.", "vocab": "el armario" },
+            { "es": "Añade una mesa pequeña multiusos y dos sillas para comer y trabajar.", "en": "Add a small multipurpose table and two chairs for eating and working.", "vocab": "la mesa, las sillas, el comedor, la oficina" },
+            { "es": "Coloca una mesita en una esquina con una televisión.", "en": "Add an end table in a corner with a television.", "vocab": "la mesita, la sala" },
+            { "es": "Desempaca dos lámparas en el espacio (de pie o de mesa).", "en": "Unpack two lamps into the space (floor or table lamps).", "vocab": "la lámpara, la luz" },
+            { "es": "Pon un sillón justo afuera de la puerta del departamento porque es demasiado grande para entrar.", "en": "Put an armchair just outside the apartment door because it's too big to get in.", "vocab": "el sillón, la entrada" }
+          ]
+        },
+        {
+          "id": "one-bedroom",
+          "label": "Departamento - un dormitorio",
+          "spanishLabel": "Espacio pequeño con balcón",
+          "summary": "The floor plan is still compact, but now you have a separate bedroom and a balcony to furnish.",
+          "steps": [
+            { "es": "Define la entrada con un estante o perchero y una luz.", "en": "Define the entryway with a shelf or coat rack and a light.", "vocab": "la entrada, el estante, la luz" },
+            { "es": "Coloca el sofá y una alfombra en la sala.", "en": "Place the sofa and a rug in the living room.", "vocab": "el sofá, la alfombra, la sala" },
+            { "es": "Instala la estufa, el refrigerador y la cafetera en la cocina.", "en": "Set up the stove, fridge, and coffee maker in the kitchen.", "vocab": "la estufa, el refrigerador, la cafetera, la cocina" },
+            { "es": "Añade una mesa de comedor compacta cerca de la cocina.", "en": "Add a compact dining table near the kitchen.", "vocab": "el comedor, una mesa de comedor" },
+            { "es": "Acomoda la cama, una cómoda y una mesita de noche en el dormitorio.", "en": "Arrange the bed, a dresser, and a nightstand in the bedroom.", "vocab": "el dormitorio, la cómoda, la mesita de noche" },
+            { "es": "Marca los lugares donde piensas colgar cuadros o pinturas en la pared.", "en": "Mark the spots where you plan to hang pictures or paintings on the wall.", "vocab": "el cuadro, la pintura, la pared" },
+            { "es": "Pon una lámpara junto a la cama para leer.", "en": "Put a lamp next to the bed for reading.", "vocab": "la lámpara" },
+            { "es": "Amuebla el balcón que da al dormitorio con sillas y una mesita.", "en": "Furnish the balcony off the bedroom with chairs and a small table.", "vocab": "el balcón, la mesita, las sillas" },
+            { "es": "Saca una cobija o una manta extra para las noches frescas.", "en": "Bring out an extra blanket for cool nights.", "vocab": "la cobija, la manta" },
+            { "es": "Agrega una planta en el exterior para darle vida al balcón.", "en": "Add a plant outside to liven up the balcony.", "vocab": "el balcón" }
+          ]
+        },
+        {
+          "id": "three-bedroom",
+          "label": "Tres dormitorios",
+          "spanishLabel": "Dos habitaciones y una oficina",
+          "summary": "The floor plan shows a space with two good-sized bedrooms with closets and a third smaller room for an office.",
+          "steps": [
+            { "es": "Organiza la área de sala con un sofá, una mesa de centro y una alfombra grande.", "en": "Set up the living room area with a sofa, a coffee table, and a large rug.", "vocab": "la sala, el sofá, una mesa de centro, la alfombra" },
+            { "es": "Equipa la cocina con refrigerado, lavaplatos y tostadora.", "en": "Equip the kitchen with a stove, a dishwasher, toaster, and freezer.", "vocab": "la cocina, el lavaplatos, la tostadora, el congelador" },
+            { "es": "Busca un lugar para guardar la mesa y las sillas plegables que tienes para cuando comen en grupo.", "en": "Find a place to store the foldable table and chair you have for when you eat as a group.", "vocab": "el comedor, la mesa, las sillas" },
+            { "es": "Empieza a amueblar el primer dormitorio grande con armario, cómoda y almohadas.", "en": "Start furnishing the first large bedroom with a closet, a dresser, and your pillows.", "vocab": "amueblar, el dormitorio, el armario, la cómoda, la almohada" },
+            { "es": "Empieza a preparar el segundo dormitorio con su propio armario y lámpara.", "en": "Start setting up the second bedroom with its own closet and lamp.", "vocab": "amueblar, el dormitorio, el armario, la lámpara" },
+            { "es": "Convierte el tercer dormitorio pequeño en una oficina con escritorio y estante.", "en": "Turn the third small bedroom into an office with a desk and shelf.", "vocab": "la oficina, el escritorio, el estante" },
+            { "es": "Coloca una decoración en el pasillo para conectar los cuartos.", "en": "Put a decoration in the hallway to connect the rooms.", "vocab": "el pasillo, la decoración" },
+            { "es": "En el baño, ubica una lavadora y dos lavabos, uno para lavarte las manos y otro grande de lavadero.", "en": "Place a washer and two sinks in the bathroom. One sink is for washing your hands and the other is a utility sink.", "vocab": "la lavadora, el lavabo, el lavadero, un electrodoméstico" },
+            { "es": "Coloca un tendedero para secar ropa en el patio que da a la cocina, en vez de usar una secadora, y agrega una planta pequeña para decorar el espacio.", "en": "Put up a drying rack or some clothesline on the patio off the kitchen instead of using a dryer, and add a small plant to decorate the space.", "vocab": "el patio, la cocina, un tendedero, la secadora" },
+            { "es": "Cuelga cortinas en las habitaciones para controlar la luz.", "en": "Hang curtains in the bedrooms to control the light.", "vocab": "las cortinas, la luz" },
+            { "es": "Agrega una silla de patio en el balcón para esos momentos en que solo necesitas sentarte, relajarte y no hacer nada más que ver cómo se seca la ropa.", "en": "Add a patio chair on the balcony for those times when you just need to sit down, relax, and do nothing more than watch the clothes drying.", "vocab": "el balcón, una silla, el tendedero" }
+          ]
+        },
+        {
+          "id": "small-house",
+          "label": "Casa pequeña",
+          "spanishLabel": "Cuatro cuartos con un jardín",
+          "summary": "Front, elevation view of a house with ~4 main spaces (bedroom on top!), plus a garden to design.",
+          "steps": [
+            { "es": "Coloca el dormitorio en el piso superior con una cama y un sillón.", "en": "Put the bedroom on the top floor with a bed and an armchair.", "vocab": "el dormitorio, la cama, el sillón" },
+            { "es": "Añade un armario o cómoda y una mesita en el piso de arriba.", "en": "Add a closet or a dresser and a side table upstairs.", "vocab": "el armario, la cómoda, una mesita" },
+            { "es": "Decide dónde ubicar la sala y pon un sofá, una mesa de centro y una televisión de pantalla grande.", "en": "Decide where to put the living room and add a sofa, a coffee table and a tv with a big screen.", "vocab": "la sala, el sofá, la mesa de centro, la televisión" },
+            { "es": "Coloca la cocina con estufa, refrigerador, cafetera y una arrocera.", "en": "Place the kitchen with stove, fridge, coffee maker, and a rice maker.", "vocab": "la cocina, la estufa, el refrigerador, la cafetera, la arrocera" },
+            { "es": "Integra el baño o área de aseo en su lugar correspondiente.", "en": "Integrate the bathroom/wash area in its spot.", "vocab": "la vivienda, el baño" },
+            { "es": "Marca dónde está la puerta principal y coloca la entrada y las escaleras para conectar los niveles.", "en": "Mark where the front door is, and place the entrance and stairs connecting the levels.", "vocab": "la entrada, la escalera, las escaleras" },
+            { "es": "Cuelga cortinas y un cuadro en las ventanas o paredes visibles.", "en": "Hang curtains and a picture on visible windows or walls.", "vocab": "las cortinas, el cuadro, la pared" },
+            { "es": "Diseña el jardín con una mesa y sillas para comer afuera.", "en": "Design the garden with a table and chairs for eating outside.", "vocab": "el jardín, el comedor" },
+            { "es": "Agrega luces exteriores o una lámpara en el jardín.", "en": "Add outdoor lights or a lamp in the garden.", "vocab": "la luz, la lámpara, el jardín" },
+            { "es": "Pon un cartel de bienvenida cerca del sendero del jardín.", "en": "Put a welcome sign up near the garden path.", "vocab": "el cartel, el jardín, el sendero" }
+          ]
+        },
+        {
+          "id": "big-house",
+          "label": "Casa grande",
+          "spanishLabel": "Hasta nueve espacios seperados",
+          "backgroundImage": "5.jpg",
+          "summary": "Front grid view of ~9 rooms to assign for family, kids, roommates, work, or storage.",
+          "steps": [
+            { "es": "Asigna la sala principal y la cocina en la planta baja y destina un espacio para el garaje o entrada de autos.", "en": "Assign the main living room and the kitchen on the ground floor, and decide on the space for the garage or vehicle entry.", "vocab": "la sala, la cocina, el garaje, la entrada" },
+            { "es": "Equipa la cocina completa con todos los electrodomésticos principales y agrega un gabinete o una alacena para guardar alimentos.", "en": "Equip the full kitchen with main appliances, and add a pantry cupboard or closet.", "vocab": "la cocina, el electrodoméstico, un gabinete, una alacena" },
+            { "es": "Pon el comedor en el cuarto del primer piso (el que en inglés de EE. UU. suele llamarse 'second floor') justo arriba de la cocina, y agrega una mesa de comedor ahí.", "en": "Put the dining room in the room on the second floor ('first floor' in Spanish/Mexico, since the floor below it is 'planta baja'), right above the kitchen, and add a dining table there.", "vocab": "el piso, una mesa de comedor, la cocina" },
+            { "es": "Decide cómo se conectarán los cuartos y los pisos agregando varias escaleras y entradas, y mantén ciertos espacios privados con una sola entrada.", "en": "Decide how the rooms and floors will connect, adding multiple staircases and entrances while also keeping certain spaces private (with just one entrance).", "vocab": "la escalera, las escaleras, la entrada, el pasillo" },
+            { "es": "Reserva por lo menos dos espacios para los baños y colócalos estratégicamente para que todxs en la casa puedan llegar fácilmente a uno.", "en": "Block off at least two spaces for bathrooms, placing them strategically so that everyone in the house can easily get to one.", "vocab": "el baño, los baños, la casa" },
+            { "es": "Agrega una terraza en la azotea, coloca tu lavadora y tu secadora bajo un techo allá arriba y cuelga un tendedero. Añade algunas plantas y una mesa de patio con sillas.", "en": "Add a terrace on the roof, put your washer and dryer under a roof up there, and hang some clotheslines. Add some plants and a patio table and chairs.", "vocab": "la terraza, la azotea, la lavadora, la secadora, el tendedero, una mesa de patio" },
+            { "es": "Prepara las habitaciones según las personas con las que vives. Añade una cama, una mesita de noche, una cómoda, una puerta de clóset y un escritorio pequeño con silla en cada habitación, además de un objeto extra que refleje la personalidad de quien la ocupa.", "en": "Set up the bedrooms for the people you live with. Add a bed, nightstand, dresser, closet door, and small desk and chair in each bedroom, plus one extra item that reflects the person's personality.", "vocab": "la habitación, la cama, la cómoda, el escritorio, la silla, el clóset" },
+            { "es": "Reserva un cuarto extra o por lo menos un espacio como oficina o sala de estudio.", "en": "Reserve an extra room or at least a space as an office or study.", "vocab": "la oficina, la sala de estudio" },
+            { "es": "Equipa la sala principal con un sofá, un sillón de dos plazas, una mesa de centro, una televisión grande y una consola de videojuegos.", "en": "Deck out the main living room with a couch, a love seat, a coffee table, a big TV, and a video game console.", "vocab": "la sala, el sofá, la mesa de centro, la televisión, la consola de videojuegos" },
+            { "es": "Añade los últimos toques, como un electrodoméstico pequeño que te guste tener, iluminación, algunas plantas o decoraciones.", "en": "Add some finishing touches, like a small appliance you like to have, lighting, some plants, or decorations.", "vocab": "el electrodoméstico, la iluminación, la decoración" }
+          ]
+        }
+      ]
     }
   ]
 }
