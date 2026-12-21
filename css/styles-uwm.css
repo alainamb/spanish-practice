@@ -265,6 +265,14 @@ h4 {
     margin-bottom: 1rem;
 }
 
+/* Vocab chart image */
+.vocab-chart-image {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
 /* Category buttons - 4x3 grid */
 .category-buttons {
     display: grid;

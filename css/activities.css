@@ -1,0 +1,48 @@
+/* Activities section & cards */
+.activities-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.activity-card {
+    background-color: var(--uwm-bg-gray);
+    border: 2px solid var(--uwm-border);
+    border-left: 4px solid var(--uwm-gold);
+    border-radius: 6px;
+    padding: 1.5rem;
+}
+
+.activity-card h4 {
+    margin-top: 0;
+}
+
+.activity-card ul {
+    margin: 0.75rem 0 0;
+    padding-left: 1.25rem;
+    line-height: 1.6;
+}
+
+.activity-card li + li {
+    margin-top: 0.4rem;
+}
+
+.activity-card a {
+    color: var(--uwm-blue-accessible);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.activity-card a:hover,
+.activity-card a:focus {
+    color: #1e5a7a;
+    text-decoration: underline;
+}
+
+.activity-card code {
+    background-color: var(--uwm-gray-lightest);
+    border-radius: 4px;
+    padding: 0.1rem 0.35rem;
+    font-size: 0.9em;
+}

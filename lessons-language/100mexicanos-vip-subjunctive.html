@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanish Practice - 100 Mexicanos VIP: Subjunctive</title>
+    <link href="../css/styles-uwm.css" rel="stylesheet">
+    <link href="../css/100mexicanos.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-title-section">
+                <h1 class="nav-title">Spanish Practice</h1>
+                <p class="nav-tagline">Improve your Spanish with practice activities</p>
+            </div>
+            <div class="nav-items">
+                <a href="../index.html" class="nav-item">Home</a>
+                <a href="../lessons-language.html" class="nav-item">Language Lessons</a>
+                <a href="../lessons-culture.html" class="nav-item">Elements of Culture</a>
+                <a href="../resources.html" class="nav-item">Helpful Resources</a>
+                <a href="../about.html" class="nav-item">About</a>
+                <a href="../contact.html" class="nav-item">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main>
+            <div id="home" class="page active">
+                <div class="activity-container">
+                    <h2>100 Mexicanos VIP: Present Subjunctive Practice</h2>
+
+                    <h3>Introduction</h3>
+                    <div class="introduction-section">
+                        <p>Welcome back to <strong>100 Mexicanos VIP</strong>! This time, we're tackling one of Spanish's most important (and sometimes challenging) verb moods: <strong>the present subjunctive</strong>.</p>
+                        
+                        <p>The subjunctive appears constantly in everyday Spanish, especially when people give advice, make recommendations, or express what they want others to do. You'll hear it from doctors ("Es importante que duermas bien"), teachers ("Sugiero que estudien más"), and even from terrible bosses making unreasonable demands!</p>
+                        
+                        <p><strong>Grammar Focus:</strong> In this activity, you'll practice the present subjunctive with:</p>
+                        <ul>
+                            <li><strong>Impersonal expressions:</strong> Es importante que, Es necesario que, Es mejor que, Es urgente que, Es bueno que, Es malo que</li>
+                            <li><strong>Verbs of will and influence:</strong> recomendar, sugerir, aconsejar, pedir, insistir en, mandar, prohibir, preferir, querer, desear, necesitar, importar</li>
+                        </ul>
+                        
+                        <p><strong>About the answer format:</strong> Notice that the survey questions ask "¿Qué les recomendaron/pidieron/sugirieron...?" but the answers start with just "Que..." This is natural in Spanish conversation—once the context is established in the question, you don't need to repeat "Es importante que" or "Recomiendan que" in every answer. The "que" alone signals we're continuing with subjunctive mood.</p>
+                    </div>
+
+                    <h3>How to Play</h3>
+                    <div class="instructions-section">
+                        <p>Your mission: guess the top 5 subjunctive answers that people gave in response to each survey question.</p>
+                        <ul>
+                            <li>Read each survey question carefully</li>
+                            <li>You'll see 10 possible answers (5 are correct, 5 are decoys)</li>
+                            <li>Click an answer button to make your guess</li>
+                            <li>Correct answers appear on the board with a satisfying flip animation</li>
+                            <li>Wrong answers give you an X (strike) - three strikes and the round ends</li>
+                            <li>Try to reveal all 5 top answers before getting 3 strikes!</li>
+                            <li>Click "Next Question" to move to the next scenario</li>
+                        </ul>
+                        <p><strong>Pro tip:</strong> Pay attention to the verb conjugations! All answers use present subjunctive forms.</p>
+                    </div>
+
+                    <h3>Game Board</h3>
+                    <div class="game-container">
+                        <!-- Question Display -->
+                        <div class="question-display">
+                            <p class="question-text" id="questionText">Click "Start Game" to begin!</p>
+                        </div>
+
+                        <!-- Answer Board -->
+                        <div class="answer-board">
+                            <div class="answer-slot" id="slot1">
+                                <span class="slot-number">1</span>
+                                <span class="slot-answer">Top Answer 1</span>
+                            </div>
+                            <div class="answer-slot" id="slot2">
+                                <span class="slot-number">2</span>
+                                <span class="slot-answer">Top Answer 2</span>
+                            </div>
+                            <div class="answer-slot" id="slot3">
+                                <span class="slot-number">3</span>
+                                <span class="slot-answer">Top Answer 3</span>
+                            </div>
+                            <div class="answer-slot" id="slot4">
+                                <span class="slot-number">4</span>
+                                <span class="slot-answer">Top Answer 4</span>
+                            </div>
+                            <div class="answer-slot" id="slot5">
+                                <span class="slot-number">5</span>
+                                <span class="slot-answer">Top Answer 5</span>
+                            </div>
+                        </div>
+
+                        <!-- Strikes Display -->
+                        <div class="strikes-container">
+                            <div class="strike" id="strike1">✗</div>
+                            <div class="strike" id="strike2">✗</div>
+                            <div class="strike" id="strike3">✗</div>
+                        </div>
+
+                        <!-- Answer Buttons -->
+                        <div class="answer-buttons" id="answerButtons">
+                            <!-- Buttons will be generated by JavaScript -->
+                        </div>
+
+                        <!-- Game Controls -->
+                        <div class="game-controls">
+                            <button class="btn btn-primary" id="startBtn" onclick="startGame()">Start Game</button>
+                            <button class="btn btn-primary hidden" id="nextBtn" onclick="nextQuestion()">Next Question</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Developed for the Spanish courses taught at UW-Milwaukee's School of Continuing Education by Alaina Brandt</p>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="../js/100mexicanos-vip.js" data-json-file="../data/100mexicanos-vip-subjunctive.json"></script>
+</body>
+</html>
