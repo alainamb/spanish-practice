@@ -22,13 +22,13 @@
                         },
                         {
                             "match": "es",
-                            "type": "Present",
-                            "subject": "3rd person impersonal"
+                            "type": "Present impersonal",
+                            "subject": "3rd person (singular)"
                         },
                         {
                             "match": "es",
-                            "type": "Present",
-                            "subject": "3rd person impersonal"
+                            "type": "Present impersonal",
+                            "subject": "3rd person (singular)"
                         }
                     ]
                 },
@@ -48,8 +48,8 @@
                         },
                         {
                             "match": "es",
-                            "type": "Present",
-                            "subject": "3rd person impersonal"
+                            "type": "Present impersonal",
+                            "subject": "3rd person (singular)"
                         },
                         {
                             "match": "llegamos",
@@ -160,7 +160,7 @@
                         {
                             "match": "se conoce",
                             "type": "Impersonal se / present",
-                            "subject": "3rd person"
+                            "subject": "3rd person (singular)"
                         },
                         {
                             "match": "es",
@@ -288,7 +288,7 @@
                     "verbs": [
                         {
                             "match": "viva",
-                            "type": "Subjunctive / Wish",
+                            "type": "Subjunctive (wish)",
                             "subject": "Named 3rd-person subject"
                         }
                     ]
@@ -569,7 +569,7 @@
                         {
                             "match": "Se sabe",
                             "type": "Passive se / present",
-                            "subject": "3rd person"
+                            "subject": "3rd person (singular)"
                         },
                         {
                             "match": "conocía",
@@ -599,7 +599,7 @@
                         {
                             "match": "se empleaban",
                             "type": "Passive se / imperfect",
-                            "subject": "3rd person"
+                            "subject": "3rd person (plural)"
                         },
                         {
                             "match": "ayudan",
@@ -791,8 +791,8 @@
                         },
                         {
                             "match": "podía",
-                            "type": "Imperfect",
-                            "subject": "3rd person impersonal"
+                            "type": "Imperfect impersonal",
+                            "subject": "3rd person (singular)"
                         },
                         {
                             "match": "entenderse",
@@ -813,6 +813,172 @@
                             "match": "desenvolverse",
                             "type": "Infinitive / reflexive se",
                             "subject": "para + infinitive"
+                        }
+                    ]
+                }
+            ]
+        },
+                {
+            "id": "himno-nacional",
+            "title": "Himno Nacional Mexicano - Vosotros Commands & Future Subjunctive",
+            "primaryLabel": "Lesson focus: Vosotros commands (aprestad, empapad) & future subjunctive (osare) highlighted prominently; other verb forms muted",
+            "primaryRules": {
+                "types": [
+                    "Command",
+                    "Future Subjunctive"
+                ],
+                "onlySerForPresent": false,
+                "onlyVosotrosCommands": true
+            },
+            "paragraphs": [
+                {
+                    "text": "Estribillo: Mexicanos, al grito de guerra el acero aprestad y el bridón, y retiemble en sus centros la tierra al sonoro rugir del cañón.",
+                    "style": "lead-bold",
+                    "translation": "Chorus: Mexicans, at the cry of war, ready thy steel and thy steed, and may the earth tremble to its core at the resonant roar of the cannons.",
+                    "verbs": [
+                        {
+                            "match": "aprestad",
+                            "type": "Command",
+                            "subject": "vosotros/as/es"
+                        },
+                        {
+                            "match": "retiemble",
+                            "type": "Subjunctive (wish)",
+                            "subject": "Named 3rd-person subject"
+                        }
+                    ]
+                },
+                {
+                    "text": "I. Ciña ¡oh Patria! tus sienes de oliva de la paz el arcángel divino, que en el cielo tu eterno destino por el dedo de Dios se escribió. Mas si osare un extraño enemigo profanar con su planta tu suelo, piensa ¡oh Patria querida! que el cielo un soldado en cada hijo te dio.",
+                    "translation": "Stanza I: May the divine archangel of peace crown thy brow with olive leaves, O Homeland, for in heaven thy eternal destiny was written by the hand of God. Yet if a foreign enemy should dare to profane thy ground with its tread, remember, O beloved Homeland, that in every child heaven gave thee a soldier to be found.",
+                    "verbs": [
+                        {
+                            "match": "Ciña",
+                            "type": "Subjunctive (wish)",
+                            "subject": "Named 3rd-person subject"
+                        },
+                        {
+                            "match": "escribió",
+                            "type": "Preterite",
+                            "subject": "Named 3rd-person subject"
+                        },
+                        {
+                            "match": "osare",
+                            "type": "Future Subjunctive",
+                            "subject": "Named 3rd-person subject"
+                        },
+                        {
+                            "match": "profanar",
+                            "type": "Infinitive",
+                            "subject": "verb + infinitive"
+                        },
+                        {
+                            "match": "piensa",
+                            "type": "Command",
+                            "subject": "tú"
+                        },
+                        {
+                            "match": "dio",
+                            "type": "Preterite",
+                            "subject": "Named 3rd-person subject"
+                        }
+                    ]
+                },
+                {
+                    "text": "V. ¡Guerra, guerra sin tregua al que intente de la patria manchar los blasones! ¡Guerra, guerra! Los patrios pendones en las olas de sangre empapad. ¡Guerra, guerra! En el monte, en el valle, los cañones horrísonos truenen, y los ecos sonoros resuenen con las voces de ¡Unión! ¡Libertad!",
+                    "translation": "Stanza V: War, unrelenting war on whoever would attempt to stain thy coat of arms! War, war! Drench thy banners in surging waves of blood. War, war! On the mountain, in the valley, may the dread cannons roar and ringing echoes resound with the cries of Union! Liberty!",
+                    "verbs": [
+                        {
+                            "match": "intente",
+                            "type": "Subjunctive",
+                            "subject": "Named 3rd-person subject"
+                        },
+                        {
+                            "match": "manchar",
+                            "type": "Infinitive",
+                            "subject": "verb + infinitive"
+                        },
+                        {
+                            "match": "empapad",
+                            "type": "Command",
+                            "subject": "vosotros/as/es"
+                        },
+                        {
+                            "match": "truenen",
+                            "type": "Subjunctive (wish)",
+                            "subject": "Named 3rd-person subject"
+                        },
+                        {
+                            "match": "resuenen",
+                            "type": "Subjunctive (wish)",
+                            "subject": "Named 3rd-person subject"
+                        }
+                    ]
+                },
+                {
+                    "text": "VI. Antes, Patria, que inermes tus hijos bajo el yugo su cuello dobleguen, tus campiñas con sangre se rieguen, sobre sangre se estampe su pie. Y tus templos, palacios y torres se derrumben con hórrido estruendo, y sus ruinas existan diciendo: de mil héroes la Patria aquí fue.",
+                    "translation": "Stanza VI: Before thy defenseless children ever bow their necks beneath the yoke, O Homeland, let thy fields be drenched with blood and their footprints stamped upon them. Let thy temples, palaces, and towers collapse with a terrible crash, and let thy ruins endure, declaring: here was the Homeland of a thousand heroes.",
+                    "verbs": [
+                        {
+                            "match": "dobleguen",
+                            "type": "Subjunctive",
+                            "subject": "Named 3rd-person subject"
+                        },
+                        {
+                            "match": "se rieguen",
+                            "type": "Passive se / Subjunctive (wish)",
+                            "subject": "3rd person (plural)"
+                        },
+                        {
+                            "match": "estampe",
+                            "type": "Subjunctive (wish)",
+                            "subject": "Named 3rd-person subject"
+                        },
+                        {
+                            "match": "derrumben",
+                            "type": "Subjunctive (wish)",
+                            "subject": "Named 3rd-person subject"
+                        },
+                        {
+                            "match": "existan",
+                            "type": "Subjunctive (wish)",
+                            "subject": "Named 3rd-person subject"
+                        },
+                        {
+                            "match": "diciendo",
+                            "type": "Gerund",
+                            "subject": "IR gerund"
+                        },
+                        {
+                            "match": "fue",
+                            "type": "Preterite",
+                            "subject": "Named 3rd-person subject"
+                        }
+                    ]
+                },
+                {
+                    "text": "X. ¡Patria! ¡Patria! Tus hijos te juran exhalar en tus aras su aliento, si el clarín con su bélico acento los convoca a lidiar con valor. ¡Para ti las guirnaldas de oliva! ¡Un recuerdo para ellos de gloria! ¡Un laurel para ti de victoria! ¡Un sepulcro para ellos de honor!",
+                    "translation": "Stanza X: Mexico! Mexico! Thy children have vowed that their last courageous, breath will be on thy altar should they be summoned to the fight by the bugle's war call. Let the garland of olive be thine! Unto them, deathless glory! Let the laurels of victory be thine! Unto them, the tomb with honored name!",
+                    "verbs": [
+                        {
+                            "match": "juran",
+                            "type": "Present",
+                            "subject": "Named 3rd-person subject"
+                        },
+                        {
+                            "match": "exhalar",
+                            "type": "Infinitive",
+                            "subject": "verb + infinitive"
+                        },
+                        {
+                            "match": "convoca",
+                            "type": "Present",
+                            "subject": "él/ella/elle/usted"
+                        },
+                        {
+                            "match": "lidiar",
+                            "type": "Infinitive",
+                            "subject": "infinitive"
                         }
                     ]
                 }
