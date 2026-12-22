@@ -159,7 +159,7 @@
                         },
                         {
                             "match": "se conoce",
-                            "type": "Impersonal se / present",
+                            "type": "Passive se / present",
                             "subject": "3rd person (singular)"
                         },
                         {
@@ -204,7 +204,7 @@
                         },
                         {
                             "match": "se convirtió",
-                            "type": "Reflexive se / preterite",
+                            "type": "Becoming se / preterite",
                             "subject": "él"
                         }
                     ]
