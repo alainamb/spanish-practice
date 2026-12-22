@@ -245,9 +245,11 @@ h4 {
     overflow: auto;
 }
 
-.introduction-section img {
+.introduction-section ul { list-style-position: inside; padding-left: 0; overflow: hidden; }
+
+.introduction-section > img {
     float: left;
-    width: 350px;  /* adjust to your preferred size */
+    width: 350px;
     height: auto;
     margin-right: 20px;
     margin-bottom: 10px;
@@ -256,13 +258,103 @@ h4 {
     transition: transform 0.2s ease;
 }
 
-/* Instructions section */
+.introduction-section .slideshow {
+    float: left;
+    width: 260px;
+    max-width: 100%;
+    margin: 0 20px 12px 0;
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    background-color: var(--uwm-bg-gray);
+    line-height: 0; /* eliminates any baseline gap inside the frame */
+}
+
+.slideshow .slides {
+    width: 100%;
+    aspect-ratio: 3 / 4; /* lock the frame ratio on the wrapper */
+    position: relative;
+}
+
+.slideshow .slide {
+    display: none;
+    width: 100%;
+    height: 100%; /* fills the 3:4 frame edge-to-edge */
+    object-fit: cover;
+    object-position: center; /* valid CSS keyword (replaces `middle`) */
+}
+
+.slideshow .slide.active {
+    display: block;
+}
+
+.slideshow .slide-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: var(--uwm-bg-white);
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.slideshow .slide-btn:hover,
+.slideshow .slide-btn:focus {
+    background: var(--uwm-gold);
+    color: var(--uwm-black);
+}
+
+.slideshow .prev { left: 10px; }
+.slideshow .next { right: 10px; }
+
+.slideshow .slide-dots {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 6px;
+    padding: 5px 8px;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(2px);
+}
+
+.slideshow .slide-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.45);
+    cursor: pointer;
+}
+
+.slideshow .slide-dot.active {
+    background: var(--uwm-gold);
+    border-color: var(--uwm-gold);
+}
+
+@media (max-width: 768px) {
+    .introduction-section .slideshow {
+        float: none;
+        width: min(100%, 340px);
+        margin: 0 auto 1rem auto;
+    }
+}
+
 .instructions-section {
     background-color: var(--uwm-bg-gray);
     border: 2px solid var(--uwm-border);
     padding: 1.5rem;
     border-radius: 6px;
     margin-bottom: 1rem;
+    overflow: auto;
 }
 
 /* Vocab chart image */
