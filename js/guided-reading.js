@@ -50,6 +50,9 @@ function isPrimaryVerb(verb, rules) {
         const serPresentForms = ['soy', 'eres', 'es', 'somos', 'sois', 'son'];
         return serPresentForms.includes(normalized);
     }
+    if (rules.onlyVosotrosCommands && verb.type === 'Command') {
+        return /\bvosotros\b/i.test(verb.subject || '');
+    }
     return true;
 }
 

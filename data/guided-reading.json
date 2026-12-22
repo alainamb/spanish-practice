@@ -18,17 +18,17 @@
                         {
                             "match": "dijo",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "es",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "3rd person impersonal"
                         },
                         {
                             "match": "es",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "3rd person impersonal"
                         }
                     ]
                 },
@@ -39,27 +39,27 @@
                         {
                             "match": "inicia",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "tenemos",
                             "type": "Present",
-                            "subject": "nosotros/as"
+                            "subject": "nosotros/as/es"
                         },
                         {
                             "match": "es",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "3rd person impersonal"
                         },
                         {
                             "match": "llegamos",
                             "type": "Present",
-                            "subject": "nosotros/as"
+                            "subject": "nosotras"
                         },
                         {
                             "match": "conducir",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "verb + a + infinitive"
                         },
                         {
                             "match": "Digo",
@@ -69,7 +69,7 @@
                         {
                             "match": "llegamos",
                             "type": "Present",
-                            "subject": "nosotros/as"
+                            "subject": "nosotras"
                         },
                         {
                             "match": "llego",
@@ -79,7 +79,7 @@
                         {
                             "match": "llegamos",
                             "type": "Present",
-                            "subject": "nosotros/as"
+                            "subject": "nosotras"
                         }
                     ]
                 },
@@ -90,122 +90,122 @@
                         {
                             "match": "es",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "somos",
                             "type": "Present",
-                            "subject": "nosotros/as"
+                            "subject": "nosotros/as/es"
                         },
                         {
                             "match": "crecieron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "dieron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "construyeron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "entendieron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "dieron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "siguen",
                             "type": "Present",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "dando",
                             "type": "Gerund",
-                            "subject": "gerund"
+                            "subject": "AR gerund"
                         },
                         {
                             "match": "tejieron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "tejen",
                             "type": "Present",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "entrelazan",
                             "type": "Present",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "ellas"
                         },
                         {
                             "match": "crearon",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "creó",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
-                            "match": "conoce",
-                            "type": "Present",
-                            "subject": "se / impersonal"
+                            "match": "se conoce",
+                            "type": "Impersonal se / present",
+                            "subject": "3rd person"
                         },
                         {
                             "match": "es",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "dio",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "inició",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "él"
                         },
                         {
                             "match": "fueron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "ellos"
                         },
                         {
                             "match": "demandaban",
                             "type": "Imperfect",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "ellos"
                         },
                         {
                             "match": "abolió",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "él"
                         },
                         {
                             "match": "supo",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "él"
                         },
                         {
                             "match": "conducir",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "verb + infinitive"
                         },
                         {
-                            "match": "convirtió",
-                            "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "match": "se convirtió",
+                            "type": "Reflexive se / preterite",
+                            "subject": "él"
                         }
                     ]
                 },
@@ -253,7 +253,7 @@
                         {
                             "match": "consolidaremos",
                             "type": "Future",
-                            "subject": "nosotros/as"
+                            "subject": "nosotros/as/es"
                         },
                         {
                             "match": "voy",
@@ -263,7 +263,7 @@
                         {
                             "match": "defraudar",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "ir + a + infinitive"
                         },
                         {
                             "match": "convoco",
@@ -273,12 +273,12 @@
                         {
                             "match": "seguir",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "verb + a + infinitive"
                         },
                         {
                             "match": "haciendo",
                             "type": "Gerund",
-                            "subject": "gerund"
+                            "subject": "ER gerund"
                         }
                     ]
                 },
@@ -289,7 +289,7 @@
                         {
                             "match": "viva",
                             "type": "Subjunctive / Wish",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         }
                     ]
                 }
@@ -315,7 +315,7 @@
                         {
                             "match": "está",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "vengo",
@@ -324,18 +324,18 @@
                         },
                         {
                             "match": "saludarte",
-                            "type": "Infinitive",
-                            "subject": "infinitive"
+                            "type": "Infinitive / direct object pronoun",
+                            "subject": "verb + a + infinitive"
                         },
                         {
                             "match": "Venimos",
                             "type": "Present",
-                            "subject": "nosotros/as"
+                            "subject": "nosotros/as/es"
                         },
                         {
                             "match": "felicitarte",
-                            "type": "Infinitive",
-                            "subject": "infinitive"
+                            "type": "Infinitive / direct object pronoun",
+                            "subject": "verb + a + infinitive"
                         }
                     ]
                 },
@@ -351,12 +351,12 @@
                         {
                             "match": "Nacieron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "Cantaron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         }
                     ]
                 },
@@ -367,17 +367,17 @@
                         {
                             "match": "viene",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "amaneciendo",
                             "type": "Gerund",
-                            "subject": "gerund"
+                            "subject": "ER gerund"
                         },
                         {
                             "match": "vio",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "Levántate",
@@ -392,7 +392,7 @@
                         {
                             "match": "amaneció",
                             "type": "Preterite",
-                            "subject": "él/ella/usted / impersonal"
+                            "subject": "Named 3rd-person subject"
                         }
                     ]
                 },
@@ -402,23 +402,23 @@
                     "verbs": [
                         {
                             "match": "Quisiera",
-                            "type": "Imperfect Subjunctive",
+                            "type": "Past Subjunctive",
                             "subject": "yo"
                         },
                         {
                             "match": "bajarte",
-                            "type": "Infinitive",
-                            "subject": "infinitive"
+                            "type": "Infinitive / direct object pronoun",
+                            "subject": "verb + infinitive"
                         },
                         {
                             "match": "saludarte",
-                            "type": "Infinitive",
-                            "subject": "infinitive"
+                            "type": "Infinitive / direct object pronoun",
+                            "subject": "para + infinitive"
                         },
                         {
                             "match": "decirte",
-                            "type": "Infinitive",
-                            "subject": "infinitive"
+                            "type": "Infinitive / direct object pronoun",
+                            "subject": "para + infinitive"
                         }
                     ]
                 },
@@ -429,17 +429,17 @@
                         {
                             "match": "Volaron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "ser",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "por + infinitive"
                         },
                         {
                             "match": "deseamos",
                             "type": "Present",
-                            "subject": "nosotros/as"
+                            "subject": "nosotros/as/es"
                         }
                     ]
                 },
@@ -455,22 +455,22 @@
                         {
                             "match": "adornar",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "ir + a + infinitive"
                         },
                         {
                             "match": "ser",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "bare infinitive"
                         },
                         {
                             "match": "venimos",
                             "type": "Present",
-                            "subject": "nosotros/as"
+                            "subject": "por + infinitive"
                         },
                         {
                             "match": "cantar",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "verb + a + infinitive"
                         }
                     ]
                 }
@@ -495,17 +495,17 @@
                         {
                             "match": "fue",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "quiso",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "construir",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "verb + infinitive"
                         }
                     ]
                 },
@@ -513,7 +513,13 @@
                     "text": "Adaptado del artículo de Pepe Herrera",
                     "style": "plain",
                     "translation": "Adapted from an article by Pepe Herrera",
-                    "verbs": []
+                    "verbs": [
+                        {
+                            "match": "Adaptado",
+                            "type": "Past participle as adjective",
+                            "subject": "implied \"texto\""
+                        }
+                    ]
                 },
                 {
                     "text": "Malintzin, o la Malinche, fue una intérprete y mediadora fundamental entre los pueblos indígenas y los españoles, en particular Hernán Cortés, y después de la Independencia de México comenzó a ser considerada una traidora a su pueblo.",
@@ -522,22 +528,22 @@
                         {
                             "match": "fue",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "comenzó",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "ser",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "verb + a + infinitive"
                         },
                         {
                             "match": "considerada",
-                            "type": "Participle",
-                            "subject": "participle"
+                            "type": "Past participle",
+                            "subject": "ella"
                         }
                     ]
                 },
@@ -548,72 +554,72 @@
                         {
                             "match": "fue",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "fue",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "entregada",
-                            "type": "Participle",
-                            "subject": "participle"
+                            "type": "Past participle as adjective",
+                            "subject": "ella"
                         },
                         {
-                            "match": "sabe",
-                            "type": "Present",
-                            "subject": "se / impersonal"
+                            "match": "Se sabe",
+                            "type": "Passive se / present",
+                            "subject": "3rd person"
                         },
                         {
                             "match": "conocía",
                             "type": "Imperfect",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "aprendió",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "dominaba",
                             "type": "Imperfect",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "utilizado",
-                            "type": "Participle",
-                            "subject": "participle"
+                            "type": "Past participle as adjective",
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "conocía",
                             "type": "Imperfect",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
-                            "match": "empleaban",
-                            "type": "Imperfect",
-                            "subject": "se / plural"
+                            "match": "se empleaban",
+                            "type": "Passive se / imperfect",
+                            "subject": "3rd person"
                         },
                         {
                             "match": "ayudan",
                             "type": "Present",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "explicar",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "verb + a + infinitive"
                         },
                         {
                             "match": "pudo",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "desempeñar",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "verb + infinitive"
                         }
                     ]
                 },
@@ -624,42 +630,42 @@
                         {
                             "match": "fue",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "recibió",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "ser",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "al + infinitive"
                         },
                         {
                             "match": "bautizada",
-                            "type": "Participle",
-                            "subject": "participle"
+                            "type": "Past participle as adjective",
+                            "subject": "ella"
                         },
                         {
                             "match": "pronunciaron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "ellos"
                         },
                         {
                             "match": "existía",
                             "type": "Imperfect",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "añadieron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "ellos"
                         },
                         {
                             "match": "surgieron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         }
                     ]
                 },
@@ -670,67 +676,67 @@
                         {
                             "match": "comenzó",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "convertirse",
-                            "type": "Infinitive",
-                            "subject": "infinitive"
+                            "type": "Infinitive / reflexive se",
+                            "subject": "verb + a + infinitive"
                         },
                         {
                             "match": "utilizado",
-                            "type": "Participle",
-                            "subject": "participle"
+                            "type": "Past participle as adjective",
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "interpretar",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "para + infinitive"
                         },
                         {
                             "match": "comenzó",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "utilizarse",
-                            "type": "Infinitive",
-                            "subject": "infinitive"
+                            "type": "Infinitive / passive se",
+                            "subject": "verb + a + infinitive"
                         },
                         {
                             "match": "representar",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "para + infinitive"
                         },
                         {
                             "match": "surgió",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
-                            "match": "consolidó",
-                            "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "match": "se consolidó",
+                            "type": "Passive se / preterite",
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "rechaza",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "menosprecia",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "valora",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "proviene",
                             "type": "Present",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         }
                     ]
                 },
@@ -740,73 +746,73 @@
                     "verbs": [
                         {
                             "match": "había",
-                            "type": "Past Perfect",
-                            "subject": "él/ella/usted"
+                            "type": "Past perfect",
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "convertido",
-                            "type": "Participle",
-                            "subject": "participle"
+                            "type": "Past participle",
+                            "subject": "haber + past participle"
                         },
                         {
                             "match": "comenzó",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "ser",
                             "type": "Infinitive",
-                            "subject": "infinitive"
+                            "subject": "verb + a + infinitive"
                         },
                         {
                             "match": "reivindicada",
-                            "type": "Participle",
-                            "subject": "participle"
+                            "type": "Past participle as adjective",
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "cuestionaron",
                             "type": "Preterite",
-                            "subject": "ellos/ellas/ustedes"
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "presentaba",
                             "type": "Imperfect",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "había",
-                            "type": "Past Perfect",
-                            "subject": "él/ella/usted"
+                            "type": "Past perfect",
+                            "subject": "Named 3rd-person subject"
                         },
                         {
                             "match": "traicionado",
-                            "type": "Participle",
-                            "subject": "participle"
+                            "type": "Past participle",
+                            "subject": "haber + past participle"
                         },
                         {
                             "match": "podía",
                             "type": "Imperfect",
-                            "subject": "él/ella/usted"
+                            "subject": "3rd person impersonal"
                         },
                         {
                             "match": "entenderse",
-                            "type": "Infinitive",
-                            "subject": "infinitive"
+                            "type": "Infinitive / impersonal se",
+                            "subject": "verb + infinitive"
                         },
                         {
                             "match": "sobrevivió",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "utilizó",
                             "type": "Preterite",
-                            "subject": "él/ella/usted"
+                            "subject": "ella"
                         },
                         {
                             "match": "desenvolverse",
-                            "type": "Infinitive",
-                            "subject": "infinitive"
+                            "type": "Infinitive / reflexive se",
+                            "subject": "para + infinitive"
                         }
                     ]
                 }
