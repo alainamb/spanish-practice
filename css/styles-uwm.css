@@ -247,6 +247,15 @@ h4 {
 
 .introduction-section ul { list-style-position: inside; padding-left: 0; overflow: hidden; }
 
+.introduction-section ul,
+.instructions-section ul {
+    list-style-type: disc;
+    list-style-position: outside;
+    padding-left: 1.5rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
 .introduction-section > img {
     float: left;
     width: 350px;
@@ -355,6 +364,13 @@ h4 {
     border-radius: 6px;
     margin-bottom: 1rem;
     overflow: auto;
+}
+
+/* Full width image */
+.full-width-image {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 6px;
 }
 
 /* Vocab chart image */
