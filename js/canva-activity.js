@@ -231,7 +231,7 @@ function copyModeInstructions() {
     if (!mode) return;
 
     const lines = [
-        `${currentActivity.title} — ${mode.label} (${mode.spanishLabel || ''})`,
+        `${currentActivity.title} – ${mode.label} (${mode.spanishLabel || ''})`,
         `Canva Template: ${currentActivity.canvaTemplateUrl} (${currentActivity.canvaFileName})`,
         '',
         ...(mode.steps || []).map((s, i) => `${i + 1}. ${s.es}`)

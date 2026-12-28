@@ -1,4 +1,4 @@
-// pronombres.js — Subject Pronouns & Ser activity
+// pronombres.js – Subject Pronouns & Ser activity
 
 // ── State ──────────────────────────────────────────────────────────────────
 
@@ -183,7 +183,7 @@ function setFilter(btn) {
         } else if (value === 'about') {
             rowGender.style.display = '';
         }
-        // 'all' — secondary filters stay hidden
+        // 'all' – secondary filters stay hidden
     }
 
     // When region changes under "Talking to someone", show gender only for Spain
