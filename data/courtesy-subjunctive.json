@@ -1,0 +1,44 @@
+{
+    "scenarios": [
+        {
+            "scenario": "Someone tells you they're sick.",
+            "helper": "sentirse mejor",
+            "responses": "tú/vos: Que te sientas mejor | usted: Que se sienta mejor | ustedes: Que se sientan mejor"
+        },
+        {
+            "scenario": "You're saying goodnight at the end of an evening.",
+            "helper": "tener buena noche",
+            "responses": "tú/vos: Que tengas buena noche | usted: Que tenga buena noche | ustedes: Que tengan buena noche"
+        },
+        {
+            "scenario": "Someone is heading to bed after a long, exhausting day.",
+            "helper": "descansar bien",
+            "responses": "tú/vos: Que descanses bien | usted: Que descanse bien | ustedes: Que descansen bien"
+        },
+        {
+            "scenario": "Someone is about to drive home in heavy rain.",
+            "helper": "ir con cuidado",
+            "responses": "tú/vos: Que vayas con cuidado | usted: Que vaya con cuidado | ustedes: Que vayan con cuidado"
+        },
+        {
+            "scenario": "It's Friday afternoon and people are wrapping up for the weekend.",
+            "helper": "disfrutar el fin de semana",
+            "responses": "tú/vos: Que disfrutes el fin de semana | usted: Que disfrute el fin de semana | ustedes: Que disfruten el fin de semana"
+        },
+        {
+            "scenario": "Someone mentions they're recovering from a cold.",
+            "helper": "sentirse mejor pronto",
+            "responses": "tú/vos: Que te sientas mejor pronto | usted: Que se sienta mejor pronto | ustedes: Que se sientan mejor pronto"
+        },
+        {
+            "scenario": "Someone is about to take an important exam or interview.",
+            "helper": "tener mucho éxito",
+            "responses": "tú/vos: Que tengas mucho éxito | usted: Que tenga mucho éxito | ustedes: Que tengan mucho éxito"
+        },
+        {
+            "scenario": "You're wrapping up a phone call or chat on a busy workday.",
+            "helper": "tener buen día",
+            "responses": "tú/vos: Que tengas buen día | usted: Que tenga buen día | ustedes: Que tengan buen día"
+        }
+    ]
+}

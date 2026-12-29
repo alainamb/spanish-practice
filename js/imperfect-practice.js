@@ -14,6 +14,7 @@ let usedScenarios = [];
 const subjects = [
     { pronoun: "yo", display: "yo" },
     { pronoun: "tú", display: "tú" },
+    { pronoun: "vos", display: "vos" },
     { pronoun: "él", display: "él" },
     { pronoun: "ella", display: "ella" },
     { pronoun: "elle", display: "elle" },
@@ -23,6 +24,7 @@ const subjects = [
     { pronoun: "nosotres", display: "nosotres" },
     { pronoun: "vosotros", display: "vosotros" },
     { pronoun: "vosotras", display: "vosotras" },
+    { pronoun: "vosotres", display: "vosotres" },
     { pronoun: "ellos", display: "ellos" },
     { pronoun: "ellas", display: "ellas" },
     { pronoun: "elles", display: "elles" },
