@@ -67,7 +67,7 @@
       "topAnswers": [
         "Nos dirían qué sienten realmente",
         "Pedirían mejor comida",
-        "Quejarían sobre toda la basura",
+        "Se quejarían de toda la basura",
         "Contarían chismes del vecindario",
         "Nos darían los mejores consejos"
       ]
@@ -205,15 +205,15 @@
       ]
     },
     {
-      "id": "estuviera-de-vacaciones-yo",
-      "question": "Si yo estuviera de vacaciones ahora mismo...",
-      "grammarNote": "Estuviera (1st person singular past subjunctive of estar from estuvieron) + conditional (-ría) for what I'd do.",
+      "id": "estuviéramos-de-vacaciones-nosotrxs",
+      "question": "Si estuviéramos de vacaciones ahora mismo...",
+      "grammarNote": "Estuviéramos (1st person plural past subjunctive of estar from estuvieron) + conditional (-ríamos) for what we'd do.",
       "topAnswers": [
-        "No revisaría el correo ni los mensajes",
-        "Despertaría sin alarma",
-        "Tomaría unas bebidas en la playa",
-        "Probaría comida local sin prisa",
-        "Descansaría por completo"
+        "No revisaríamos el correo ni los mensajes",
+        "Despertaríamos sin alarma",
+        "Tomaríamos unas bebidas en la playa (o por lo menos en el sofá)",
+        "Probaríamos comida local sin prisa",
+        "Descansaríamos por completo"
       ]
     },
     {
